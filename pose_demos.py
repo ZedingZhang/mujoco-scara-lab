@@ -51,13 +51,13 @@ def episode(i):
     return rng.uniform(-1, 1, 3) * [16, 14, 24], rng.uniform(-1, 1, 3) * [7, 6, 10]
 
 
-def collect(indices):
-    m, shot = prepare("scara")
+def collect(indices, *, robot="scara", scenario=episode):
+    m, shot = prepare(robot)
     records = []
     with p.mj.Renderer(m, 480, 640) as v:
         for i in indices:
-            pose, drift = episode(i)
-            a = p.Branch(m, "scara", shot, pose)
+            pose, drift = scenario(i)
+            a = p.Branch(m, robot, shot, pose)
             for stage, z in enumerate((p.HEIGHT, p.RELEASE)):
                 label = p.estimate(render(m, a.d, v, marked=True), z)
                 if label is None:

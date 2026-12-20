@@ -1,0 +1,14 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "steps": 240,
+  "target_batch": 64,
+  "joint_source_batch": 64,
+  "lr": 0.0003,
+  "base_sha256": "ba0bbe2edc5b950d4e0e10b31bd5c1e4bbe3cc700be0daac5156749706837f8b",
+  "so101_sha256": "f67ffecfe7d570446d517d5da5d4f913262a6a2757308f3ac20c3a93bbc9f4ef",
+  "scara_sha256": "869bf1f6fac3fae3548961708c994819be2d96f782a8957b3a47809ba76f0480",
+  "peak_mib": 1324.0,
+  "seconds": 54.387
+}

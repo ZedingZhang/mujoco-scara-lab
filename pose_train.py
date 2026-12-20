@@ -163,10 +163,10 @@ def train(variant, data):
 
 
 class Predictor:
-    def __init__(self, variant):
+    def __init__(self, variant, *, weights=None):
         self.variant = variant
         self.net = PoseCNN()
-        with np.load(OUT / (variant + ".npz"), allow_pickle=False) as f:
+        with np.load(weights or OUT / (variant + ".npz"), allow_pickle=False) as f:
             self.net.load_state_dict({k: torch.from_numpy(f[k]) for k in f.files})
         self.net.eval()
 

@@ -41,9 +41,9 @@ def policies():
 
 def evaluate(m, robot, shot, v, i, spec, nets, record=None, inspect=None, methods=METHODS):
     domain, _initial, _drift, optics = spec
-    m.geom("workpiece").rgba[1] = 0.54 if domain == "amber" else 0.35
+    m.geom("workpiece").rgba[1] = 0.54 if domain in ("amber", "combined") else 0.35
     walls = (m.geom_bodyid == m.body("slot").id) & (m.geom_type == p.mj.mjtGeom.mjGEOM_MESH)
-    mu = 1.15 if domain == "stress" else 0.5
+    mu = 1.15 if domain in ("stress", "combined") else 0.5
     m.geom_friction[walls, 0] = mu
     for method in methods:
         routes = []

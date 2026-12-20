@@ -50,16 +50,23 @@ def replay():
 
 
 def comparison(m, d, frames, results, names, out, title_text, subtitle, headline):
-    """Side-by-side physical replay of three approaches, from hover to settlement."""
+    """Side-by-side physical replay of three or four approaches, from hover to settlement."""
     camera = mj.MjvCamera()
     camera.lookat[:] = [0.112, -0.040, 0.040]
     camera.azimuth, camera.elevation, camera.distance = 90, -54, 0.147
-    sheet = Figure(790)
+    count = len(names)
+    if count not in (3, 4):
+        raise ValueError("Expected three or four columns")
+    width = 16 + 496 * count
+    pitch = 386 if count == 3 else 290
+    img_w, img_h = (744, 570) if count == 3 else (552, 424)
+    row_h = img_h // 2 + 38
+    sheet = Figure(144 + 2 * row_h)
     sheet.label(28, 34, title_text, 25, bold=True)
     sheet.label(28, 74, subtitle, 17, MUTED)
     writer = ffmpeg.write_frames(
         str(out / "pose.mp4"),
-        (1504, 608),
+        (width, 608),
         fps=25,
         codec="libx264",
         quality=8,
@@ -78,32 +85,32 @@ def comparison(m, d, frames, results, names, out, title_text, subtitle, headline
 
         try:
             for j, (name, title) in enumerate(names.items()):
-                x = 28 + 386 * j
+                x = 28 + pitch * j
                 r = results[name]
                 color = GREEN if r["outcome"] == "ok" else RED
                 sheet.label(x, 119, title, 20, bold=True)
                 for k, t in enumerate((-497, -1)):
                     img = render(name, t)
                     sheet.image.paste(
-                        img.resize((744, 570), Image.Resampling.LANCZOS), (x * 2, 280 + 646 * k)
+                        img.resize((img_w, img_h), Image.Resampling.LANCZOS), (x * 2, 280 + 2 * row_h * k)
                     )
                 sheet.label(
-                    x, 443, f"松爪偏差   {r['xy_mm']:.2f} mm    /    {r['yaw_deg']:.2f}°", 17, MUTED
+                    x, 120 + row_h, f"松爪偏差   {r['xy_mm']:.2f} mm    /    {r['yaw_deg']:.2f}°", 17, MUTED
                 )
                 sheet.label(
-                    x, 766, "稳定落座" if r["outcome"] == "ok" else "未落座", 18, color, bold=True
+                    x, 120 + 2 * row_h, "稳定落座" if r["outcome"] == "ok" else "未落座", 18, color, bold=True
                 )
             sheet.image.save(out / "placement.png", optimize=True)
             for t in range(3, duration, 4):
-                canvas = Image.new("RGB", (1504, 608), "#10263A")
+                canvas = Image.new("RGB", (width, 608), "#10263A")
                 draw = ImageDraw.Draw(canvas)
 
                 def label(x, y, text, size=12, color="white", anchor="lm", draw=draw):
                     draw.text((x, y), text, font=font(size, True), fill=color, anchor=anchor)
 
                 label(20, 35, headline, 14)
-                label(1484, 35, f"悬停后 {(t + 1) * 0.005:.2f} s     ·     0.5×", 12, "#A4CDDD", "rm")
-                draw.line((20, 68, 20 + 1464 * (t + 1) / duration, 68), fill="#59DEBD", width=4)
+                label(width - 20, 35, f"悬停后 {(t + 1) * 0.005:.2f} s     ·     0.5×", 12, "#A4CDDD", "rm")
+                draw.line((20, 68, 20 + (width - 40) * (t + 1) / duration, 68), fill="#59DEBD", width=4)
                 for j, (name, title) in enumerate(names.items()):
                     x = 16 + 496 * j
                     r = results[name]
