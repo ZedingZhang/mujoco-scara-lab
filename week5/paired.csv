@@ -1,0 +1,16 @@
+domain,baseline,wins,losses,delta_pp,lo,hi
+nominal,warm,0,0,0.0,0.0,0.0
+nominal,aug,0,0,0.0,0.0,0.0
+nominal,fallback,0,0,0.0,0.0,0.0
+optics,warm,3,0,3.75,0.0,8.75
+optics,aug,0,1,-1.25,-3.75,0.0
+optics,fallback,0,1,-1.25,-3.75,0.0
+mixed,warm,8,1,8.75,2.46875,16.25
+mixed,aug,2,3,-1.25,-6.25,3.75
+mixed,fallback,5,2,3.75,-2.5,10.0
+unseen,warm,12,1,13.75,5.0,22.5
+unseen,aug,1,4,-3.75,-10.0,1.25
+unseen,fallback,9,4,6.25,-2.5,15.0
+all,warm,23,2,6.5625,2.8125,10.625
+all,aug,3,8,-1.5625,-4.6875,0.9375
+all,fallback,14,7,2.1875,-1.5625,5.9375
