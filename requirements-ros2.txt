@@ -1,0 +1,5 @@
+# Install into .venv/ros7 with --target, separate from the simulation environment.
+ros-jazzy-rclpy[fastrtps]==7.1.6
+ros-jazzy-sensor-msgs==5.3.6
+ros-jazzy-std-msgs==5.3.6
+numpy==2.3.5

@@ -2,6 +2,7 @@
 import argparse
 import math
 import os
+from collections import deque
 from dataclasses import dataclass, asdict
 from itertools import product
 from concurrent.futures import ProcessPoolExecutor
@@ -39,11 +40,11 @@ def smooth(u):
     return u**3 * (10-15*u+6*u*u)
 
 
-def position(scene, tick):
+def position(scene, tick, after_offset=0):
     """Scripted motion of the mocap fixture. Never passed to the controller."""
     return (scene.start + scene.early*smooth((tick-500)/230)
             + scene.late*smooth((tick-810)/80)
-            + scene.after*smooth((tick-1030)/60))
+            + scene.after*smooth((tick-1030-after_offset)/60))
 
 
 def occluder_at(scene, time):
@@ -110,8 +111,14 @@ def decide_residual(policy, stage, target, residual):
 
 
 def rollout(m, sensor, scene, policy, *, record=None, observe=None, hover=None, transform=None,
-            red_green_ratio=1.6, audit=False, before_open=None):
-    """Same hover schedule and scoring window. Only a post-descent retry adds time."""
+            red_green_ratio=1.6, audit=False, before_open=None, delay=0, paced=False):
+    """Run servo commands through an optional FIFO and retain the 1 s scoring window."""
+    # Queue the two 550 ms hover commands. Delay is in simulated 5 ms ticks.
+    if not 0 <= delay < 110 or (delay and policy != "servo"):
+        raise ValueError("Expected a servo delay of 0..109 ticks")
+    gap = delay if paced else 0
+    eyes = [t+i*gap for i, t in enumerate(EYES)]
+    extension = 2*gap+delay
     if hover is not None and policy != "servo":
         raise ValueError("A learned hover residual requires the servo schedule")
     if policy not in POLICIES:
@@ -148,7 +155,7 @@ def rollout(m, sensor, scene, policy, *, record=None, observe=None, hover=None, 
         return marker, part
 
     def step(tick, command):
-        d.mocap_pos[0, 0] = DROP + position(scene, tick)/1000
+        d.mocap_pos[0, 0] = DROP + position(scene, tick, extension)/1000
         d.ctrl[:] = command
         mj.mj_step(m, d, nstep=substeps)
         if record and tick % 8 == 0:
@@ -168,14 +175,17 @@ def rollout(m, sensor, scene, policy, *, record=None, observe=None, hover=None, 
         if tick == EYES[0]:
             break
 
+    queue = deque([d.ctrl.copy()]*delay)
+
     def adjust(tick, prev, goal):
-        for j in range(1, 111):
+        for j in range(1, 111+gap):
             x = prev + (goal-prev)*smooth(j/80)
-            step(tick+j, ik(DROP+x/1000, .083, CLOSED))
+            queue.append(ik(DROP+x/1000, .083, CLOSED))
+            step(tick+j, queue.popleft())
 
     rejected = False
     reference = None
-    for i, tick in enumerate(EYES):
+    for i, tick in enumerate(eyes):
         prev = target
         feedback = policy in ("servo", "guarded") or (i == 0 and policy in ("refresh", "relative"))
         if not rejected and feedback:
@@ -221,14 +231,17 @@ def rollout(m, sensor, scene, policy, *, record=None, observe=None, hover=None, 
                        part_mm=None)
         return accept
 
-    release_tick = 1170
+    # Let outstanding targets finish while the final go/no-go travels back.
+    for j, cmd in enumerate(queue, 1):
+        step(eyes[-1]+j, cmd)
+    release_tick = 1170+extension
     recovered = False
     hold = ik(DROP+target/1000, .083, CLOSED)
     if rejected:
-        for t in range(1021, release_tick+1):
+        for t in range(1021+extension, release_tick+1):
             step(t, hold)
     else:
-        release_tick = descend(1020)
+        release_tick = descend(1020+extension)
         if policy == "guarded" and not still_aligned(release_tick):
             # One bounded retry. Never translate sideways at release height.
             recovered = True
