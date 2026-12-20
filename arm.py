@@ -14,10 +14,13 @@ OPEN, CLOSED = .026, .015
 WALLS = (0, 4, 8)
 
 
-def build(flare, dt_ms=1.0):
+def build(flare, dt_ms=1.0, *, knee_mm=8):
+    """Keep the 32 mm throat and 18 mm rail height fixed across designs."""
+    if not (0 <= flare < 16 and 0 < knee_mm < 18):
+        raise ValueError("Expected 0 <= flare < 16 and 0 < knee_mm < 18")
     section = [(16, 0), (32, 0), (32, 18), (16 + flare, 18)]
     if flare:
-        section.append((16, 8))
+        section.append((16, knee_mm))
     assets, geoms = [], []
     for side, name in ((1, "east"), (-1, "west")):
         vertices = " ".join(f"{side*x} {y} {z}" for x, z in section for y in (-40, 40))
@@ -29,6 +32,18 @@ def build(flare, dt_ms=1.0):
     model = mj.MjModel.from_xml_string(xml)
     model.opt.timestep = dt_ms / 1000
     return model
+
+
+def fixture(flare, knee, rail_mu, table_mu, dt):
+    if not all(.2 <= mu <= 1.5 for mu in (rail_mu, table_mu)):
+        raise ValueError("Surface friction must be in [0.2, 1.5]")
+    m = build(flare, dt, knee_mm=knee)
+    # Keep the part below both surfaces. Check actual pair values in the asset audit.
+    m.geom("workpiece").friction[0] = .2
+    m.geom("table").friction[0] = table_mu
+    rails = m.geom_bodyid == m.body("slot").id
+    m.geom_friction[rails & (m.geom_type == mj.mjtGeom.mjGEOM_MESH), 0] = rail_mu
+    return m
 
 
 def ik(x, z, gap):
@@ -140,10 +155,14 @@ def sweep(filename, dt_ms):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--offset", type=int, choices=range(-10, 11), default=6, help="fixture shift (mm)")
-    parser.add_argument("--flare", type=int, choices=WALLS, default=4, help="lead-in per side (mm)")
+    parser.add_argument("--offset", type=float, default=6, help="fixture shift (mm)")
+    parser.add_argument("--flare", type=int, choices=range(16), default=4, help="lead-in per side (mm)")
+    parser.add_argument("--knee-mm", type=int, choices=range(1, 18), default=8,
+                        help="height of straight wall below lead-in")
+    parser.add_argument("--rail-mu", type=float, default=.5)
+    parser.add_argument("--table-mu", type=float, default=.5)
     parser.add_argument("--mode", choices=["fixed", "rgb", "bias"], default="rgb")
-    parser.add_argument("--dt-ms", type=float, choices=(.25,.5,1.), default=1., help="physics step in ms")
+    parser.add_argument("--dt-ms", type=float, choices=(.125,.25,.5,1.), default=1., help="physics step in ms")
     parser.add_argument("--bias-mm", type=float, help="X calibration error for a single bias trial (default +3 mm)")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--sweep", type=Path, metavar="CSV", help="run all 189 cases")
@@ -151,15 +170,21 @@ def main():
     group.add_argument("--video", type=Path, metavar="MP4", help="export side-by-side comparison")
     parser.add_argument("--once", action="store_true", help="close the viewer after one episode")
     args = parser.parse_args()
+    if not -10 <= args.offset <= 10:
+        parser.error("--offset requires a value from -10 to 10 mm")
     if args.once and not args.view:
         parser.error("--once requires --view")
     if args.bias_mm is not None and (args.sweep or args.video or args.mode != "bias"
                                      or not math.isfinite(args.bias_mm) or abs(args.bias_mm) > 9):
         parser.error("--bias-mm requires a single --mode bias trial and a finite value from -9 to 9")
     if args.sweep:
+        if (args.flare, args.knee_mm, args.rail_mu, args.table_mu) != (4, 8, .5, .5):
+            parser.error("--sweep has fixed geometry and friction. Use optimize.py for a design scan.")
         sweep(args.sweep, args.dt_ms)
         return
-    m = build(args.flare, args.dt_ms)
+    if not all(.2 <= mu <= 1.5 for mu in (args.rail_mu, args.table_mu)):
+        parser.error("Surface friction must be in [0.2, 1.5]")
+    m = fixture(args.flare, args.knee_mm, args.rail_mu, args.table_mu, args.dt_ms)
     if args.video:
         from comparison import record
         record(m, args.flare, args.offset, args.video, trial)

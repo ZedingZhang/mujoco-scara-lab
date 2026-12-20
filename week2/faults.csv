@@ -1,0 +1,9 @@
+injected,detected
+part_dimensions,part_dimensions|table_collision|pad_l_collision|pad_r_collision|east_collision|west_collision
+part_mass,part_mass
+part_inertia,part_inertia
+joint_range,joint_range
+pad_l_collision,pad_l_collision
+initial_overlap,initial_overlap
+east_geometry,east_geometry|east_collision
+east_friction,table_friction|east_friction|west_friction
