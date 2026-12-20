@@ -1,0 +1,4 @@
+method,seed,steps,batch,selected,seconds,peak_mib,parameters,gpu,torch,cuda
+mlp,1511,4000,128,4000,5.279,19.73,84912,NVIDIA GeForce RTX 3060,2.8.0+cu128,12.8
+act,1511,4000,128,4000,38.511,60.71,171091,NVIDIA GeForce RTX 3060,2.8.0+cu128,12.8
+flow,1511,16000,128,16000,21.756,20.0,95856,NVIDIA GeForce RTX 3060,2.8.0+cu128,12.8

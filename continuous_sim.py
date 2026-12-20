@@ -29,7 +29,7 @@ def pose(row, name):
     return np.array([float(row[name + "_" + axis]) for axis in ("x", "y", "yaw")])
 
 
-def run(m, robot, shot, spec, goal, actions, record=None):
+def run(m, robot, shot, spec, goal, actions, record=None, *, transport=None):
     a = p.Branch(m, robot, shot, p.ZERO, record)
     data.setup(m, a.d, spec)
     target = np.array([p.DROP, p.arm.Y]) + goal[:2] / 1000
@@ -48,7 +48,10 @@ def run(m, robot, shot, spec, goal, actions, record=None):
             break
         command = np.clip(a.pose + delta, data.LOW, data.HIGH)
         if i == 0:
-            a.move(320, pose=command, wait=36)
+            if transport is None:
+                a.move(320, pose=command, wait=36)
+            else:
+                transport(a, command)
             a.move(168, z=p.RELEASE, wait=32)
         else:
             a.move(60, z=38, wait=20)

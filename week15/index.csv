@@ -1,0 +1,2561 @@
+id,method,robot,frame,scene,split,slot,instruction,choice,track_mm,track_deg
+0,mlp,scara,352,352,test,0,把零件送到红色位置。,0,0.011873,0.001721
+1,mlp,scara,352,352,test,3,把零件送到绿色位置。,3,0.004037,0.002435
+2,mlp,scara,352,352,test,2,把零件送到蓝色位置。,2,0.003086,0.001765
+3,mlp,scara,352,352,test,1,把零件送到黄色位置。,1,0.015981,0.002114
+4,mlp,scara,353,353,test,0,Move it to the red slot.,0,0.01619,0.000742
+5,mlp,scara,353,353,test,3,Move it to the green slot.,3,0.008485,0.004135
+6,mlp,scara,353,353,test,2,Move it to the blue slot.,2,0.002425,0.003693
+7,mlp,scara,353,353,test,1,Move it to the yellow slot.,1,0.024927,0.004111
+8,mlp,scara,354,354,test,0,把零件送到红色位置。,0,0.01399,0.00249
+9,mlp,scara,354,354,test,3,把零件送到绿色位置。,3,0.007642,0.004287
+10,mlp,scara,354,354,test,2,把零件送到蓝色位置。,2,0.006955,0.0015
+11,mlp,scara,354,354,test,1,把零件送到黄色位置。,1,0.006132,0.004756
+12,mlp,scara,355,355,test,0,Move it to the red slot.,0,0.012575,0.002333
+13,mlp,scara,355,355,test,3,Move it to the green slot.,3,0.002634,0.002725
+14,mlp,scara,355,355,test,2,Move it to the blue slot.,2,0.00331,0.001523
+15,mlp,scara,355,355,test,1,Move it to the yellow slot.,1,0.011645,0.000366
+16,mlp,scara,356,356,test,0,把零件送到红色位置。,0,0.008674,8.8e-05
+17,mlp,scara,356,356,test,3,把零件送到绿色位置。,3,0.022866,0.003249
+18,mlp,scara,356,356,test,2,把零件送到蓝色位置。,1,0.004929,0.001036
+19,mlp,scara,356,356,test,1,把零件送到黄色位置。,1,0.004929,0.001036
+20,mlp,scara,357,357,test,0,Move it to the red slot.,0,0.009532,0.00108
+21,mlp,scara,357,357,test,3,Move it to the green slot.,3,0.031882,0.006582
+22,mlp,scara,357,357,test,2,Move it to the blue slot.,2,0.009233,0.001227
+23,mlp,scara,357,357,test,1,Move it to the yellow slot.,1,0.006657,0.001338
+24,mlp,scara,358,358,test,0,把零件送到红色位置。,0,0.016715,0.002491
+25,mlp,scara,358,358,test,3,把零件送到绿色位置。,3,0.007546,0.000937
+26,mlp,scara,358,358,test,2,把零件送到蓝色位置。,2,0.005227,0.000529
+27,mlp,scara,358,358,test,1,把零件送到黄色位置。,1,0.035656,0.004371
+28,mlp,scara,359,359,test,0,Move it to the red slot.,0,0.018483,0.000447
+29,mlp,scara,359,359,test,3,Move it to the green slot.,3,0.00658,0.001935
+30,mlp,scara,359,359,test,2,Move it to the blue slot.,2,0.005582,1.8e-05
+31,mlp,scara,359,359,test,1,Move it to the yellow slot.,1,0.031998,0.00626
+32,mlp,scara,360,360,test,1,Move it to the red slot.,1,0.005175,0.001468
+33,mlp,scara,360,360,test,0,Move it to the green slot.,0,0.005667,0.001557
+34,mlp,scara,360,360,test,3,Move it to the blue slot.,3,0.020975,0.00262
+35,mlp,scara,360,360,test,2,Move it to the yellow slot.,2,0.015073,0.002609
+36,mlp,scara,361,361,test,1,把零件送到红色位置。,1,0.007831,0.000814
+37,mlp,scara,361,361,test,0,把零件送到绿色位置。,0,0.014482,0.002539
+38,mlp,scara,361,361,test,3,把零件送到蓝色位置。,3,0.001667,0.002141
+39,mlp,scara,361,361,test,2,把零件送到黄色位置。,2,0.00556,1.1e-05
+40,mlp,scara,362,362,test,1,Move it to the red slot.,1,0.0016,0.003406
+41,mlp,scara,362,362,test,0,Move it to the green slot.,0,0.011886,0.000317
+42,mlp,scara,362,362,test,3,Move it to the blue slot.,3,0.006764,0.001143
+43,mlp,scara,362,362,test,2,Move it to the yellow slot.,2,0.003874,0.000631
+44,mlp,scara,363,363,test,1,把零件送到红色位置。,1,0.002902,0.001352
+45,mlp,scara,363,363,test,0,把零件送到绿色位置。,0,0.012062,0.004439
+46,mlp,scara,363,363,test,3,把零件送到蓝色位置。,3,0.000909,0.003847
+47,mlp,scara,363,363,test,2,把零件送到黄色位置。,2,0.006144,0.000672
+48,mlp,scara,364,364,test,1,Move it to the red slot.,1,0.004052,0.000777
+49,mlp,scara,364,364,test,0,Move it to the green slot.,0,0.010657,0.00055
+50,mlp,scara,364,364,test,3,Move it to the blue slot.,3,0.02618,0.004686
+51,mlp,scara,364,364,test,2,Move it to the yellow slot.,2,0.008588,0.000195
+52,mlp,scara,365,365,test,1,把零件送到红色位置。,1,0.016069,0.001851
+53,mlp,scara,365,365,test,0,把零件送到绿色位置。,2,0.001005,0.001019
+54,mlp,scara,365,365,test,3,把零件送到蓝色位置。,3,0.003511,0.000537
+55,mlp,scara,365,365,test,2,把零件送到黄色位置。,2,0.001005,0.001019
+56,mlp,scara,366,366,test,1,Move it to the red slot.,1,0.007981,0.006602
+57,mlp,scara,366,366,test,0,Move it to the green slot.,0,0.003226,0.001804
+58,mlp,scara,366,366,test,3,Move it to the blue slot.,3,0.019733,0.003707
+59,mlp,scara,366,366,test,2,Move it to the yellow slot.,2,0.019439,0.001839
+60,mlp,scara,367,367,test,1,把零件送到红色位置。,1,0.001795,0.001087
+61,mlp,scara,367,367,test,0,把零件送到绿色位置。,0,0.012498,0.001803
+62,mlp,scara,367,367,test,3,把零件送到蓝色位置。,3,0.010215,0.004318
+63,mlp,scara,367,367,test,2,把零件送到黄色位置。,2,0.002018,0.001764
+64,mlp,scara,368,368,test,2,把零件送到红色位置。,2,0.002833,0.001844
+65,mlp,scara,368,368,test,1,把零件送到绿色位置。,1,0.028148,0.004284
+66,mlp,scara,368,368,test,0,把零件送到蓝色位置。,0,0.021833,0.001091
+67,mlp,scara,368,368,test,3,把零件送到黄色位置。,3,0.004192,0.003334
+68,mlp,scara,369,369,test,2,Move it to the red slot.,2,0.005159,0.00117
+69,mlp,scara,369,369,test,1,Move it to the green slot.,1,0.006677,0.00605
+70,mlp,scara,369,369,test,0,Move it to the blue slot.,0,0.016259,0.004992
+71,mlp,scara,369,369,test,3,Move it to the yellow slot.,3,0.006389,0.004853
+72,mlp,scara,370,370,test,2,把零件送到红色位置。,2,0.003245,0.001596
+73,mlp,scara,370,370,test,1,把零件送到绿色位置。,1,0.00585,0.001409
+74,mlp,scara,370,370,test,0,把零件送到蓝色位置。,0,0.014176,0.001138
+75,mlp,scara,370,370,test,3,把零件送到黄色位置。,3,0.002434,0.002768
+76,mlp,scara,371,371,test,2,Move it to the red slot.,2,0.007644,0.001032
+77,mlp,scara,371,371,test,1,Move it to the green slot.,1,0.002003,7.4e-05
+78,mlp,scara,371,371,test,0,Move it to the blue slot.,0,0.01092,0.002073
+79,mlp,scara,371,371,test,3,Move it to the yellow slot.,3,0.011515,0.002687
+80,mlp,scara,372,372,test,2,把零件送到红色位置。,2,0.006268,0.001233
+81,mlp,scara,372,372,test,1,把零件送到绿色位置。,1,0.005686,0.003004
+82,mlp,scara,372,372,test,0,把零件送到蓝色位置。,0,0.015428,0.002186
+83,mlp,scara,372,372,test,3,把零件送到黄色位置。,3,0.003373,0.004122
+84,mlp,scara,373,373,test,2,Move it to the red slot.,2,0.006743,0.003322
+85,mlp,scara,373,373,test,1,Move it to the green slot.,1,0.000367,0.00117
+86,mlp,scara,373,373,test,0,Move it to the blue slot.,0,0.006646,0.003011
+87,mlp,scara,373,373,test,3,Move it to the yellow slot.,3,0.033773,0.007447
+88,mlp,scara,374,374,test,2,把零件送到红色位置。,2,0.002447,0.002433
+89,mlp,scara,374,374,test,1,把零件送到绿色位置。,1,0.012218,0.001523
+90,mlp,scara,374,374,test,0,把零件送到蓝色位置。,0,0.014633,0.002416
+91,mlp,scara,374,374,test,3,把零件送到黄色位置。,3,0.005138,0.002887
+92,mlp,scara,375,375,test,2,Move it to the red slot.,2,0.002378,0.001307
+93,mlp,scara,375,375,test,1,Move it to the green slot.,1,0.014449,0.001151
+94,mlp,scara,375,375,test,0,Move it to the blue slot.,0,0.007058,0.003538
+95,mlp,scara,375,375,test,3,Move it to the yellow slot.,3,0.00387,0.003368
+96,mlp,scara,376,376,test,3,Move it to the red slot.,3,0.016371,0.005049
+97,mlp,scara,376,376,test,2,Move it to the green slot.,2,0.004128,0.001823
+98,mlp,scara,376,376,test,1,Move it to the blue slot.,1,0.015483,0.003056
+99,mlp,scara,376,376,test,0,Move it to the yellow slot.,0,0.01036,0.001324
+100,mlp,scara,377,377,test,3,把零件送到红色位置。,3,0.002399,0.002389
+101,mlp,scara,377,377,test,2,把零件送到绿色位置。,2,0.005506,0.000382
+102,mlp,scara,377,377,test,1,把零件送到蓝色位置。,1,0.001761,0.00219
+103,mlp,scara,377,377,test,0,把零件送到黄色位置。,0,0.01396,0.000233
+104,mlp,scara,378,378,test,3,Move it to the red slot.,3,0.004405,0.002946
+105,mlp,scara,378,378,test,2,Move it to the green slot.,2,0.004647,0.003759
+106,mlp,scara,378,378,test,1,Move it to the blue slot.,1,0.001005,0.001516
+107,mlp,scara,378,378,test,0,Move it to the yellow slot.,0,0.003665,0.000418
+108,mlp,scara,379,379,test,3,把零件送到红色位置。,3,0.005603,0.002024
+109,mlp,scara,379,379,test,2,把零件送到绿色位置。,2,0.004488,0.003029
+110,mlp,scara,379,379,test,1,把零件送到蓝色位置。,1,0.007512,0.001567
+111,mlp,scara,379,379,test,0,把零件送到黄色位置。,0,0.00455,0.000342
+112,mlp,scara,380,380,test,3,Move it to the red slot.,3,0.014989,0.005076
+113,mlp,scara,380,380,test,2,Move it to the green slot.,2,0.004916,0.001229
+114,mlp,scara,380,380,test,1,Move it to the blue slot.,1,0.018645,0.002059
+115,mlp,scara,380,380,test,0,Move it to the yellow slot.,0,0.000722,0.00386
+116,mlp,scara,381,381,test,3,把零件送到红色位置。,3,0.001883,0.002618
+117,mlp,scara,381,381,test,2,把零件送到绿色位置。,2,0.001616,0.001415
+118,mlp,scara,381,381,test,1,把零件送到蓝色位置。,1,0.003013,0.002012
+119,mlp,scara,381,381,test,0,把零件送到黄色位置。,0,0.003931,0.001062
+120,mlp,scara,382,382,test,3,Move it to the red slot.,3,0.012872,0.005685
+121,mlp,scara,382,382,test,2,Move it to the green slot.,0,0.017869,0.003052
+122,mlp,scara,382,382,test,1,Move it to the blue slot.,1,0.03857,0.000188
+123,mlp,scara,382,382,test,0,Move it to the yellow slot.,0,0.017869,0.003052
+124,mlp,scara,383,383,test,3,把零件送到红色位置。,3,0.00397,0.002323
+125,mlp,scara,383,383,test,2,把零件送到绿色位置。,2,0.006431,0.000105
+126,mlp,scara,383,383,test,1,把零件送到蓝色位置。,1,0.006632,0.003195
+127,mlp,scara,383,383,test,0,把零件送到黄色位置。,0,0.013961,0.002602
+128,mlp,scara,384,384,shift,0,把零件送到红色位置。,0,0.00345,0.002512
+129,mlp,scara,384,384,shift,3,把零件送到绿色位置。,3,0.029702,0.005432
+130,mlp,scara,384,384,shift,2,把零件送到蓝色位置。,2,0.014786,0.005155
+131,mlp,scara,384,384,shift,1,把零件送到黄色位置。,1,0.00981,0.003568
+132,mlp,scara,385,385,shift,0,Move it to the red slot.,0,0.002274,0.001019
+133,mlp,scara,385,385,shift,3,Move it to the green slot.,3,0.032479,0.007034
+134,mlp,scara,385,385,shift,2,Move it to the blue slot.,2,0.021177,0.003828
+135,mlp,scara,385,385,shift,1,Move it to the yellow slot.,1,0.014405,0.004117
+136,mlp,scara,386,386,shift,0,把零件送到红色位置。,1,0.013871,0.000241
+137,mlp,scara,386,386,shift,3,把零件送到绿色位置。,3,0.032985,0.009489
+138,mlp,scara,386,386,shift,2,把零件送到蓝色位置。,2,0.007106,0.007941
+139,mlp,scara,386,386,shift,1,把零件送到黄色位置。,1,0.013871,0.000241
+140,mlp,scara,387,387,shift,0,Move it to the red slot.,0,0.016485,0.004791
+141,mlp,scara,387,387,shift,3,Move it to the green slot.,3,0.017925,0.004656
+142,mlp,scara,387,387,shift,2,Move it to the blue slot.,2,0.018075,0.001594
+143,mlp,scara,387,387,shift,1,Move it to the yellow slot.,1,0.043724,0.004017
+144,mlp,scara,388,388,shift,0,把零件送到红色位置。,0,0.006612,0.006303
+145,mlp,scara,388,388,shift,3,把零件送到绿色位置。,3,0.036787,0.00944
+146,mlp,scara,388,388,shift,2,把零件送到蓝色位置。,2,0.002217,0.006078
+147,mlp,scara,388,388,shift,1,把零件送到黄色位置。,1,0.004917,0.001223
+148,mlp,scara,389,389,shift,0,Move it to the red slot.,0,0.008055,0.001454
+149,mlp,scara,389,389,shift,3,Move it to the green slot.,3,0.032453,0.009819
+150,mlp,scara,389,389,shift,2,Move it to the blue slot.,2,0.015235,0.007045
+151,mlp,scara,389,389,shift,1,Move it to the yellow slot.,1,0.02477,0.000345
+152,mlp,scara,390,390,shift,0,把零件送到红色位置。,0,0.009243,0.002152
+153,mlp,scara,390,390,shift,3,把零件送到绿色位置。,3,0.03574,0.012195
+154,mlp,scara,390,390,shift,2,把零件送到蓝色位置。,1,0.026708,0.002785
+155,mlp,scara,390,390,shift,1,把零件送到黄色位置。,1,0.026708,0.002785
+156,mlp,scara,391,391,shift,0,Move it to the red slot.,0,0.004254,0.001405
+157,mlp,scara,391,391,shift,3,Move it to the green slot.,3,0.024371,0.007073
+158,mlp,scara,391,391,shift,2,Move it to the blue slot.,2,0.010743,0.004643
+159,mlp,scara,391,391,shift,1,Move it to the yellow slot.,1,0.02897,0.001209
+160,mlp,scara,392,392,shift,1,Move it to the red slot.,1,0.009744,0.000586
+161,mlp,scara,392,392,shift,0,Move it to the green slot.,0,0.011752,0.006696
+162,mlp,scara,392,392,shift,3,Move it to the blue slot.,3,0.040184,0.011432
+163,mlp,scara,392,392,shift,2,Move it to the yellow slot.,2,0.00446,0.009553
+164,mlp,scara,393,393,shift,1,把零件送到红色位置。,1,0.033715,0.000107
+165,mlp,scara,393,393,shift,0,把零件送到绿色位置。,2,0.010301,0.003755
+166,mlp,scara,393,393,shift,3,把零件送到蓝色位置。,3,0.024394,0.007275
+167,mlp,scara,393,393,shift,2,把零件送到黄色位置。,2,0.010301,0.003755
+168,mlp,scara,394,394,shift,1,Move it to the red slot.,1,0.02638,2.6e-05
+169,mlp,scara,394,394,shift,0,Move it to the green slot.,0,0.01387,0.000688
+170,mlp,scara,394,394,shift,3,Move it to the blue slot.,3,0.032621,0.010458
+171,mlp,scara,394,394,shift,2,Move it to the yellow slot.,2,0.0124,0.000114
+172,mlp,scara,395,395,shift,1,把零件送到红色位置。,1,0.019893,0.002061
+173,mlp,scara,395,395,shift,0,把零件送到绿色位置。,0,0.005702,0.001765
+174,mlp,scara,395,395,shift,3,把零件送到蓝色位置。,3,0.040582,0.012631
+175,mlp,scara,395,395,shift,2,把零件送到黄色位置。,2,0.017129,0.005184
+176,mlp,scara,396,396,shift,1,Move it to the red slot.,1,0.020755,0.000255
+177,mlp,scara,396,396,shift,0,Move it to the green slot.,0,0.00521,9.3e-05
+178,mlp,scara,396,396,shift,3,Move it to the blue slot.,3,0.013684,0.004315
+179,mlp,scara,396,396,shift,2,Move it to the yellow slot.,2,0.006339,0.001526
+180,mlp,scara,397,397,shift,1,把零件送到红色位置。,1,0.008488,0.002507
+181,mlp,scara,397,397,shift,0,把零件送到绿色位置。,0,0.002538,0.001469
+182,mlp,scara,397,397,shift,3,把零件送到蓝色位置。,3,0.03566,0.008424
+183,mlp,scara,397,397,shift,2,把零件送到黄色位置。,2,0.006671,0.004506
+184,mlp,scara,398,398,shift,1,Move it to the red slot.,1,0.020499,0.003251
+185,mlp,scara,398,398,shift,0,Move it to the green slot.,0,0.003292,0.000897
+186,mlp,scara,398,398,shift,3,Move it to the blue slot.,3,0.031254,0.007657
+187,mlp,scara,398,398,shift,2,Move it to the yellow slot.,2,0.023609,0.004788
+188,mlp,scara,399,399,shift,1,把零件送到红色位置。,1,0.039951,0.003615
+189,mlp,scara,399,399,shift,0,把零件送到绿色位置。,0,0.015127,0.005486
+190,mlp,scara,399,399,shift,3,把零件送到蓝色位置。,2,0.016788,0.000195
+191,mlp,scara,399,399,shift,2,把零件送到黄色位置。,2,0.016788,0.000195
+192,mlp,scara,400,400,shift,2,把零件送到红色位置。,2,0.017665,0.004032
+193,mlp,scara,400,400,shift,1,把零件送到绿色位置。,1,0.036013,0.002738
+194,mlp,scara,400,400,shift,0,把零件送到蓝色位置。,0,0.014885,0.003037
+195,mlp,scara,400,400,shift,3,把零件送到黄色位置。,3,0.024714,0.006663
+196,mlp,scara,401,401,shift,2,Move it to the red slot.,2,0.003395,0.005249
+197,mlp,scara,401,401,shift,1,Move it to the green slot.,1,0.003561,0.000823
+198,mlp,scara,401,401,shift,0,Move it to the blue slot.,0,0.003174,0.005361
+199,mlp,scara,401,401,shift,3,Move it to the yellow slot.,3,0.00853,0.000766
+200,mlp,scara,402,402,shift,2,把零件送到红色位置。,2,0.001575,0.006728
+201,mlp,scara,402,402,shift,1,把零件送到绿色位置。,2,0.001575,0.006728
+202,mlp,scara,402,402,shift,0,把零件送到蓝色位置。,0,0.01427,0.004716
+203,mlp,scara,402,402,shift,3,把零件送到黄色位置。,3,0.002153,0.004065
+204,mlp,scara,403,403,shift,2,Move it to the red slot.,2,0.023799,0.010166
+205,mlp,scara,403,403,shift,1,Move it to the green slot.,1,0.032408,0.001232
+206,mlp,scara,403,403,shift,0,Move it to the blue slot.,0,0.003238,0.002188
+207,mlp,scara,403,403,shift,3,Move it to the yellow slot.,3,0.032857,0.008994
+208,mlp,scara,404,404,shift,2,把零件送到红色位置。,2,0.011028,0.00494
+209,mlp,scara,404,404,shift,1,把零件送到绿色位置。,1,0.004115,0.001299
+210,mlp,scara,404,404,shift,0,把零件送到蓝色位置。,0,0.008702,0.005781
+211,mlp,scara,404,404,shift,3,把零件送到黄色位置。,3,0.037261,0.010022
+212,mlp,scara,405,405,shift,2,Move it to the red slot.,2,0.005688,0.003705
+213,mlp,scara,405,405,shift,1,Move it to the green slot.,1,0.01093,0.001164
+214,mlp,scara,405,405,shift,0,Move it to the blue slot.,0,0.003173,0.004672
+215,mlp,scara,405,405,shift,3,Move it to the yellow slot.,3,0.038719,0.01052
+216,mlp,scara,406,406,shift,2,把零件送到红色位置。,2,0.014663,0.004238
+217,mlp,scara,406,406,shift,1,把零件送到绿色位置。,1,0.013937,0.00261
+218,mlp,scara,406,406,shift,0,把零件送到蓝色位置。,0,0.001951,0.002052
+219,mlp,scara,406,406,shift,3,把零件送到黄色位置。,3,0.029962,0.005724
+220,mlp,scara,407,407,shift,2,Move it to the red slot.,2,0.021927,0.004806
+221,mlp,scara,407,407,shift,1,Move it to the green slot.,1,0.012595,0.003163
+222,mlp,scara,407,407,shift,0,Move it to the blue slot.,0,0.004343,0.000364
+223,mlp,scara,407,407,shift,3,Move it to the yellow slot.,3,0.032498,0.006537
+224,mlp,scara,408,408,shift,3,Move it to the red slot.,3,0.033033,0.01073
+225,mlp,scara,408,408,shift,2,Move it to the green slot.,2,0.010565,0.001327
+226,mlp,scara,408,408,shift,1,Move it to the blue slot.,1,0.018853,0.000879
+227,mlp,scara,408,408,shift,0,Move it to the yellow slot.,0,0.010764,0.000908
+228,mlp,scara,409,409,shift,3,把零件送到红色位置。,3,0.031727,0.008535
+229,mlp,scara,409,409,shift,2,把零件送到绿色位置。,2,0.001612,0.001364
+230,mlp,scara,409,409,shift,1,把零件送到蓝色位置。,1,0.006957,0.001173
+231,mlp,scara,409,409,shift,0,把零件送到黄色位置。,0,0.005328,0.001927
+232,mlp,scara,410,410,shift,3,Move it to the red slot.,3,0.007151,0.001185
+233,mlp,scara,410,410,shift,2,Move it to the green slot.,2,0.003139,0.023481
+234,mlp,scara,410,410,shift,1,Move it to the blue slot.,1,0.00685,0.000715
+235,mlp,scara,410,410,shift,0,Move it to the yellow slot.,0,0.007093,0.005774
+236,mlp,scara,411,411,shift,3,把零件送到红色位置。,3,0.019197,0.005758
+237,mlp,scara,411,411,shift,2,把零件送到绿色位置。,2,0.018573,0.001652
+238,mlp,scara,411,411,shift,1,把零件送到蓝色位置。,0,0.016281,0.002038
+239,mlp,scara,411,411,shift,0,把零件送到黄色位置。,0,0.016281,0.002038
+240,mlp,scara,412,412,shift,3,Move it to the red slot.,3,0.015677,0.004756
+241,mlp,scara,412,412,shift,2,Move it to the green slot.,2,0.016387,0.001352
+242,mlp,scara,412,412,shift,1,Move it to the blue slot.,1,0.025362,0.001222
+243,mlp,scara,412,412,shift,0,Move it to the yellow slot.,0,0.014355,0.000224
+244,mlp,scara,413,413,shift,3,把零件送到红色位置。,3,0.033643,0.010263
+245,mlp,scara,413,413,shift,2,把零件送到绿色位置。,2,0.020213,0.007974
+246,mlp,scara,413,413,shift,1,把零件送到蓝色位置。,1,0.018026,0.0008
+247,mlp,scara,413,413,shift,0,把零件送到黄色位置。,0,0.003483,0.001558
+248,mlp,scara,414,414,shift,3,Move it to the red slot.,3,0.008256,0.000249
+249,mlp,scara,414,414,shift,2,Move it to the green slot.,2,0.002485,0.018773
+250,mlp,scara,414,414,shift,1,Move it to the blue slot.,1,0.009421,0.007326
+251,mlp,scara,414,414,shift,0,Move it to the yellow slot.,0,0.017599,0.007173
+252,mlp,scara,415,415,shift,3,把零件送到红色位置。,3,0.028066,0.007972
+253,mlp,scara,415,415,shift,2,把零件送到绿色位置。,2,0.026647,0.005949
+254,mlp,scara,415,415,shift,1,把零件送到蓝色位置。,1,0.025923,0.002333
+255,mlp,scara,415,415,shift,0,把零件送到黄色位置。,0,0.000978,0.000699
+256,mlp,so101,416,352,test,0,把零件送到红色位置。,1,0.015951,0.002104
+257,mlp,so101,416,352,test,3,把零件送到绿色位置。,3,0.004043,0.002438
+258,mlp,so101,416,352,test,2,把零件送到蓝色位置。,2,0.003234,0.001717
+259,mlp,so101,416,352,test,1,把零件送到黄色位置。,1,0.015951,0.002104
+260,mlp,so101,417,353,test,0,Move it to the red slot.,0,0.016178,0.000704
+261,mlp,so101,417,353,test,3,Move it to the green slot.,3,0.008486,0.004135
+262,mlp,so101,417,353,test,2,Move it to the blue slot.,2,0.002284,0.00359
+263,mlp,so101,417,353,test,1,Move it to the yellow slot.,1,0.024979,0.004135
+264,mlp,so101,418,354,test,0,把零件送到红色位置。,1,0.006119,0.004765
+265,mlp,so101,418,354,test,3,把零件送到绿色位置。,3,0.007656,0.004287
+266,mlp,so101,418,354,test,2,把零件送到蓝色位置。,2,0.006597,0.001476
+267,mlp,so101,418,354,test,1,把零件送到黄色位置。,1,0.006119,0.004765
+268,mlp,so101,419,355,test,0,Move it to the red slot.,0,0.012631,0.002322
+269,mlp,so101,419,355,test,3,Move it to the green slot.,3,0.002631,0.002725
+270,mlp,so101,419,355,test,2,Move it to the blue slot.,2,0.00339,0.00146
+271,mlp,so101,419,355,test,1,Move it to the yellow slot.,1,0.01144,0.000305
+272,mlp,so101,420,356,test,0,把零件送到红色位置。,1,0.004933,0.000992
+273,mlp,so101,420,356,test,3,把零件送到绿色位置。,3,0.022851,0.003246
+274,mlp,so101,420,356,test,2,把零件送到蓝色位置。,1,0.004933,0.000992
+275,mlp,so101,420,356,test,1,把零件送到黄色位置。,1,0.004933,0.000992
+276,mlp,so101,421,357,test,0,Move it to the red slot.,0,0.009086,0.001027
+277,mlp,so101,421,357,test,3,Move it to the green slot.,3,0.031881,0.00658
+278,mlp,so101,421,357,test,2,Move it to the blue slot.,2,0.010292,0.0007
+279,mlp,so101,421,357,test,1,Move it to the yellow slot.,1,0.006641,0.001316
+280,mlp,so101,422,358,test,0,把零件送到红色位置。,1,0.035584,0.004435
+281,mlp,so101,422,358,test,3,把零件送到绿色位置。,3,0.00755,0.00094
+282,mlp,so101,422,358,test,2,把零件送到蓝色位置。,2,0.005289,0.00052
+283,mlp,so101,422,358,test,1,把零件送到黄色位置。,1,0.035584,0.004435
+284,mlp,so101,423,359,test,0,Move it to the red slot.,0,0.018353,0.000345
+285,mlp,so101,423,359,test,3,Move it to the green slot.,3,0.006578,0.001938
+286,mlp,so101,423,359,test,2,Move it to the blue slot.,2,0.005646,3.6e-05
+287,mlp,so101,423,359,test,1,Move it to the yellow slot.,1,0.031713,0.006209
+288,mlp,so101,424,360,test,1,Move it to the red slot.,1,0.00512,0.001578
+289,mlp,so101,424,360,test,0,Move it to the green slot.,0,0.005623,0.001449
+290,mlp,so101,424,360,test,3,Move it to the blue slot.,3,0.020968,0.002618
+291,mlp,so101,424,360,test,2,Move it to the yellow slot.,2,0.013686,0.00199
+292,mlp,so101,425,361,test,1,把零件送到红色位置。,1,0.007827,0.000821
+293,mlp,so101,425,361,test,0,把零件送到绿色位置。,0,0.014553,0.002235
+294,mlp,so101,425,361,test,3,把零件送到蓝色位置。,3,0.001667,0.002143
+295,mlp,so101,425,361,test,2,把零件送到黄色位置。,2,0.005559,3.8e-05
+296,mlp,so101,426,362,test,1,Move it to the red slot.,1,0.001571,0.003416
+297,mlp,so101,426,362,test,0,Move it to the green slot.,0,0.011789,0.000208
+298,mlp,so101,426,362,test,3,Move it to the blue slot.,3,0.006759,0.001144
+299,mlp,so101,426,362,test,2,Move it to the yellow slot.,2,0.003473,0.000686
+300,mlp,so101,427,363,test,1,把零件送到红色位置。,1,0.002912,0.001407
+301,mlp,so101,427,363,test,0,把零件送到绿色位置。,0,0.012379,0.00459
+302,mlp,so101,427,363,test,3,把零件送到蓝色位置。,3,0.000909,0.003847
+303,mlp,so101,427,363,test,2,把零件送到黄色位置。,2,0.006203,0.000693
+304,mlp,so101,428,364,test,1,Move it to the red slot.,1,0.004012,0.000786
+305,mlp,so101,428,364,test,0,Move it to the green slot.,0,0.010209,0.000454
+306,mlp,so101,428,364,test,3,Move it to the blue slot.,3,0.02617,0.004684
+307,mlp,so101,428,364,test,2,Move it to the yellow slot.,2,0.008376,0.000571
+308,mlp,so101,429,365,test,1,把零件送到红色位置。,1,0.016067,0.001839
+309,mlp,so101,429,365,test,0,把零件送到绿色位置。,0,0.018609,0.002174
+310,mlp,so101,429,365,test,3,把零件送到蓝色位置。,3,0.003511,0.000539
+311,mlp,so101,429,365,test,2,把零件送到黄色位置。,2,0.000969,0.001025
+312,mlp,so101,430,366,test,1,Move it to the red slot.,1,0.008049,0.006672
+313,mlp,so101,430,366,test,0,Move it to the green slot.,0,0.003439,0.001756
+314,mlp,so101,430,366,test,3,Move it to the blue slot.,3,0.019741,0.003708
+315,mlp,so101,430,366,test,2,Move it to the yellow slot.,2,0.012276,0.003491
+316,mlp,so101,431,367,test,1,把零件送到红色位置。,1,0.001797,0.001049
+317,mlp,so101,431,367,test,0,把零件送到绿色位置。,0,0.012413,0.001941
+318,mlp,so101,431,367,test,3,把零件送到蓝色位置。,3,0.010216,0.004318
+319,mlp,so101,431,367,test,2,把零件送到黄色位置。,2,0.002232,0.001762
+320,mlp,so101,432,368,test,2,把零件送到红色位置。,2,0.002903,0.001807
+321,mlp,so101,432,368,test,1,把零件送到绿色位置。,1,0.027612,0.004275
+322,mlp,so101,432,368,test,0,把零件送到蓝色位置。,0,0.021757,0.000998
+323,mlp,so101,432,368,test,3,把零件送到黄色位置。,3,0.004194,0.003335
+324,mlp,so101,433,369,test,2,Move it to the red slot.,2,0.005115,0.001222
+325,mlp,so101,433,369,test,1,Move it to the green slot.,1,0.006441,0.006074
+326,mlp,so101,433,369,test,0,Move it to the blue slot.,0,0.016285,0.005037
+327,mlp,so101,433,369,test,3,Move it to the yellow slot.,3,0.006393,0.004855
+328,mlp,so101,434,370,test,2,把零件送到红色位置。,2,0.0033,0.001575
+329,mlp,so101,434,370,test,1,把零件送到绿色位置。,1,0.005518,0.001481
+330,mlp,so101,434,370,test,0,把零件送到蓝色位置。,0,0.01417,0.00113
+331,mlp,so101,434,370,test,3,把零件送到黄色位置。,3,0.002432,0.002767
+332,mlp,so101,435,371,test,2,Move it to the red slot.,2,0.006509,0.001269
+333,mlp,so101,435,371,test,1,Move it to the green slot.,1,0.00175,2.6e-05
+334,mlp,so101,435,371,test,0,Move it to the blue slot.,0,0.010821,0.002056
+335,mlp,so101,435,371,test,3,Move it to the yellow slot.,3,0.011507,0.002686
+336,mlp,so101,436,372,test,2,把零件送到红色位置。,2,0.006358,0.001273
+337,mlp,so101,436,372,test,1,把零件送到绿色位置。,1,0.00572,0.003035
+338,mlp,so101,436,372,test,0,把零件送到蓝色位置。,1,0.00572,0.003035
+339,mlp,so101,436,372,test,3,把零件送到黄色位置。,3,0.00338,0.004124
+340,mlp,so101,437,373,test,2,Move it to the red slot.,2,0.002292,0.004787
+341,mlp,so101,437,373,test,1,Move it to the green slot.,1,0.000225,0.001194
+342,mlp,so101,437,373,test,0,Move it to the blue slot.,0,0.006334,0.002908
+343,mlp,so101,437,373,test,3,Move it to the yellow slot.,3,0.033775,0.007448
+344,mlp,so101,438,374,test,2,把零件送到红色位置。,2,0.002172,0.00238
+345,mlp,so101,438,374,test,1,把零件送到绿色位置。,1,0.011832,0.001384
+346,mlp,so101,438,374,test,0,把零件送到蓝色位置。,0,0.014728,0.002409
+347,mlp,so101,438,374,test,3,把零件送到黄色位置。,3,0.005136,0.002888
+348,mlp,so101,439,375,test,2,Move it to the red slot.,2,0.002496,0.001262
+349,mlp,so101,439,375,test,1,Move it to the green slot.,1,0.014275,0.001104
+350,mlp,so101,439,375,test,0,Move it to the blue slot.,0,0.00732,0.003517
+351,mlp,so101,439,375,test,3,Move it to the yellow slot.,3,0.003884,0.003369
+352,mlp,so101,440,376,test,3,Move it to the red slot.,3,0.016365,0.005046
+353,mlp,so101,440,376,test,2,Move it to the green slot.,2,0.003559,0.001892
+354,mlp,so101,440,376,test,1,Move it to the blue slot.,1,0.015591,0.003079
+355,mlp,so101,440,376,test,0,Move it to the yellow slot.,0,0.010549,0.001343
+356,mlp,so101,441,377,test,3,把零件送到红色位置。,3,0.002397,0.002388
+357,mlp,so101,441,377,test,2,把零件送到绿色位置。,2,0.005487,0.000431
+358,mlp,so101,441,377,test,1,把零件送到蓝色位置。,1,0.001854,0.002187
+359,mlp,so101,441,377,test,0,把零件送到黄色位置。,0,0.013968,0.000256
+360,mlp,so101,442,378,test,3,Move it to the red slot.,3,0.004405,0.002945
+361,mlp,so101,442,378,test,2,Move it to the green slot.,2,0.004602,0.003836
+362,mlp,so101,442,378,test,1,Move it to the blue slot.,1,0.000955,0.001574
+363,mlp,so101,442,378,test,0,Move it to the yellow slot.,0,0.00355,0.000435
+364,mlp,so101,443,379,test,3,把零件送到红色位置。,1,0.007596,0.001555
+365,mlp,so101,443,379,test,2,把零件送到绿色位置。,2,0.004459,0.002994
+366,mlp,so101,443,379,test,1,把零件送到蓝色位置。,1,0.007596,0.001555
+367,mlp,so101,443,379,test,0,把零件送到黄色位置。,0,0.004695,0.00033
+368,mlp,so101,444,380,test,3,Move it to the red slot.,3,0.01501,0.005081
+369,mlp,so101,444,380,test,2,Move it to the green slot.,2,0.003969,0.001001
+370,mlp,so101,444,380,test,1,Move it to the blue slot.,1,0.01858,0.002067
+371,mlp,so101,444,380,test,0,Move it to the yellow slot.,0,0.0006,0.003786
+372,mlp,so101,445,381,test,3,把零件送到红色位置。,3,0.001885,0.002616
+373,mlp,so101,445,381,test,2,把零件送到绿色位置。,2,0.001565,0.001387
+374,mlp,so101,445,381,test,1,把零件送到蓝色位置。,1,0.002971,0.002038
+375,mlp,so101,445,381,test,0,把零件送到黄色位置。,0,0.00432,0.00094
+376,mlp,so101,446,382,test,3,Move it to the red slot.,3,0.012875,0.005685
+377,mlp,so101,446,382,test,2,Move it to the green slot.,2,0.008098,0.002653
+378,mlp,so101,446,382,test,1,Move it to the blue slot.,1,0.038645,0.000284
+379,mlp,so101,446,382,test,0,Move it to the yellow slot.,0,0.018078,0.00309
+380,mlp,so101,447,383,test,3,把零件送到红色位置。,1,0.006521,0.003053
+381,mlp,so101,447,383,test,2,把零件送到绿色位置。,2,0.006468,0.000163
+382,mlp,so101,447,383,test,1,把零件送到蓝色位置。,1,0.006521,0.003053
+383,mlp,so101,447,383,test,0,把零件送到黄色位置。,0,0.014034,0.002641
+384,mlp,so101,448,384,shift,0,把零件送到红色位置。,1,0.009706,0.003532
+385,mlp,so101,448,384,shift,3,把零件送到绿色位置。,3,0.029674,0.00542
+386,mlp,so101,448,384,shift,2,把零件送到蓝色位置。,1,0.009706,0.003532
+387,mlp,so101,448,384,shift,1,把零件送到黄色位置。,1,0.009706,0.003532
+388,mlp,so101,449,385,shift,0,Move it to the red slot.,0,0.002215,0.001016
+389,mlp,so101,449,385,shift,3,Move it to the green slot.,3,0.03244,0.007009
+390,mlp,so101,449,385,shift,2,Move it to the blue slot.,2,0.020371,0.003
+391,mlp,so101,449,385,shift,1,Move it to the yellow slot.,1,0.013971,0.003961
+392,mlp,so101,450,386,shift,0,把零件送到红色位置。,1,0.013834,0.000311
+393,mlp,so101,450,386,shift,3,把零件送到绿色位置。,3,0.032961,0.009482
+394,mlp,so101,450,386,shift,2,把零件送到蓝色位置。,2,0.007473,0.007559
+395,mlp,so101,450,386,shift,1,把零件送到黄色位置。,1,0.013834,0.000311
+396,mlp,so101,451,387,shift,0,Move it to the red slot.,0,0.01626,0.004618
+397,mlp,so101,451,387,shift,3,Move it to the green slot.,3,0.017934,0.004659
+398,mlp,so101,451,387,shift,2,Move it to the blue slot.,2,0.016467,0.001214
+399,mlp,so101,451,387,shift,1,Move it to the yellow slot.,1,0.043603,0.00411
+400,mlp,so101,452,388,shift,0,把零件送到红色位置。,1,0.004836,0.001265
+401,mlp,so101,452,388,shift,3,把零件送到绿色位置。,3,0.03677,0.00943
+402,mlp,so101,452,388,shift,2,把零件送到蓝色位置。,1,0.004836,0.001265
+403,mlp,so101,452,388,shift,1,把零件送到黄色位置。,3,0.03677,0.00943
+404,mlp,so101,453,389,shift,0,Move it to the red slot.,0,0.007955,0.001498
+405,mlp,so101,453,389,shift,3,Move it to the green slot.,3,0.032405,0.009798
+406,mlp,so101,453,389,shift,2,Move it to the blue slot.,2,0.013532,0.006056
+407,mlp,so101,453,389,shift,1,Move it to the yellow slot.,1,0.024677,0.000447
+408,mlp,so101,454,390,shift,0,把零件送到红色位置。,1,0.025985,0.002834
+409,mlp,so101,454,390,shift,3,把零件送到绿色位置。,3,0.035713,0.012179
+410,mlp,so101,454,390,shift,2,把零件送到蓝色位置。,1,0.025985,0.002834
+411,mlp,so101,454,390,shift,1,把零件送到黄色位置。,1,0.025985,0.002834
+412,mlp,so101,455,391,shift,0,Move it to the red slot.,0,0.004167,0.001347
+413,mlp,so101,455,391,shift,3,Move it to the green slot.,3,0.024356,0.007068
+414,mlp,so101,455,391,shift,2,Move it to the blue slot.,2,0.009241,0.003898
+415,mlp,so101,455,391,shift,1,Move it to the yellow slot.,1,0.028269,0.000986
+416,mlp,so101,456,392,shift,1,Move it to the red slot.,1,0.009209,0.000651
+417,mlp,so101,456,392,shift,0,Move it to the green slot.,0,0.012116,0.006476
+418,mlp,so101,456,392,shift,3,Move it to the blue slot.,3,0.040149,0.011414
+419,mlp,so101,456,392,shift,2,Move it to the yellow slot.,2,0.006078,0.009704
+420,mlp,so101,457,393,shift,1,把零件送到红色位置。,3,0.024412,0.007281
+421,mlp,so101,457,393,shift,0,把零件送到绿色位置。,2,0.009686,0.003578
+422,mlp,so101,457,393,shift,3,把零件送到蓝色位置。,3,0.024412,0.007281
+423,mlp,so101,457,393,shift,2,把零件送到黄色位置。,2,0.009686,0.003578
+424,mlp,so101,458,394,shift,1,Move it to the red slot.,1,0.025916,0.000144
+425,mlp,so101,458,394,shift,0,Move it to the green slot.,0,0.013379,0.000479
+426,mlp,so101,458,394,shift,3,Move it to the blue slot.,3,0.032601,0.010449
+427,mlp,so101,458,394,shift,2,Move it to the yellow slot.,2,0.01121,0.000505
+428,mlp,so101,459,395,shift,1,把零件送到红色位置。,1,0.019276,0.002041
+429,mlp,so101,459,395,shift,0,把零件送到绿色位置。,0,0.005623,0.001768
+430,mlp,so101,459,395,shift,3,把零件送到蓝色位置。,3,0.040525,0.012596
+431,mlp,so101,459,395,shift,2,把零件送到黄色位置。,2,0.016753,0.004593
+432,mlp,so101,460,396,shift,1,Move it to the red slot.,1,0.020969,0.000329
+433,mlp,so101,460,396,shift,0,Move it to the green slot.,0,0.005364,0.000225
+434,mlp,so101,460,396,shift,3,Move it to the blue slot.,3,0.01368,0.004314
+435,mlp,so101,460,396,shift,2,Move it to the yellow slot.,2,0.005671,0.001254
+436,mlp,so101,461,397,shift,1,把零件送到红色位置。,1,0.008147,0.002386
+437,mlp,so101,461,397,shift,0,把零件送到绿色位置。,0,0.00267,0.00148
+438,mlp,so101,461,397,shift,3,把零件送到蓝色位置。,3,0.035637,0.00841
+439,mlp,so101,461,397,shift,2,把零件送到黄色位置。,2,0.009988,0.005434
+440,mlp,so101,462,398,shift,1,Move it to the red slot.,1,0.019462,0.003159
+441,mlp,so101,462,398,shift,0,Move it to the green slot.,0,0.002917,0.000863
+442,mlp,so101,462,398,shift,3,Move it to the blue slot.,3,0.031224,0.007645
+443,mlp,so101,462,398,shift,2,Move it to the yellow slot.,2,0.022261,0.003876
+444,mlp,so101,463,399,shift,1,把零件送到红色位置。,1,0.039414,0.003724
+445,mlp,so101,463,399,shift,0,把零件送到绿色位置。,1,0.039414,0.003724
+446,mlp,so101,463,399,shift,3,把零件送到蓝色位置。,3,0.022784,0.007123
+447,mlp,so101,463,399,shift,2,把零件送到黄色位置。,2,0.015413,0.000531
+448,mlp,so101,464,400,shift,2,把零件送到红色位置。,2,0.016259,0.00354
+449,mlp,so101,464,400,shift,1,把零件送到绿色位置。,1,0.034588,0.003026
+450,mlp,so101,464,400,shift,0,把零件送到蓝色位置。,1,0.034588,0.003026
+451,mlp,so101,464,400,shift,3,把零件送到黄色位置。,3,0.024694,0.006655
+452,mlp,so101,465,401,shift,2,Move it to the red slot.,2,0.003472,0.005207
+453,mlp,so101,465,401,shift,1,Move it to the green slot.,1,0.003843,0.000937
+454,mlp,so101,465,401,shift,0,Move it to the blue slot.,0,0.003187,0.005757
+455,mlp,so101,465,401,shift,3,Move it to the yellow slot.,3,0.008527,0.000764
+456,mlp,so101,466,402,shift,2,把零件送到红色位置。,2,0.001634,0.006208
+457,mlp,so101,466,402,shift,1,把零件送到绿色位置。,1,0.018017,0.015345
+458,mlp,so101,466,402,shift,0,把零件送到蓝色位置。,1,0.018017,0.015345
+459,mlp,so101,466,402,shift,3,把零件送到黄色位置。,3,0.002151,0.004064
+460,mlp,so101,467,403,shift,2,Move it to the red slot.,2,0.022274,0.00909
+461,mlp,so101,467,403,shift,1,Move it to the green slot.,1,0.030982,0.001517
+462,mlp,so101,467,403,shift,0,Move it to the blue slot.,0,0.003672,0.002062
+463,mlp,so101,467,403,shift,3,Move it to the yellow slot.,3,0.032819,0.008977
+464,mlp,so101,468,404,shift,2,把零件送到红色位置。,2,0.005186,0.006626
+465,mlp,so101,468,404,shift,1,把零件送到绿色位置。,1,0.003741,0.00134
+466,mlp,so101,468,404,shift,0,把零件送到蓝色位置。,0,0.009014,0.005787
+467,mlp,so101,468,404,shift,3,把零件送到黄色位置。,3,0.037228,0.010006
+468,mlp,so101,469,405,shift,2,Move it to the red slot.,2,0.002066,0.004618
+469,mlp,so101,469,405,shift,1,Move it to the green slot.,1,0.010224,0.001154
+470,mlp,so101,469,405,shift,0,Move it to the blue slot.,0,0.003101,0.004628
+471,mlp,so101,469,405,shift,3,Move it to the yellow slot.,3,0.0387,0.010511
+472,mlp,so101,470,406,shift,2,把零件送到红色位置。,2,0.015371,0.003911
+473,mlp,so101,470,406,shift,1,把零件送到绿色位置。,1,0.013394,0.002419
+474,mlp,so101,470,406,shift,0,把零件送到蓝色位置。,1,0.013394,0.002419
+475,mlp,so101,470,406,shift,3,把零件送到黄色位置。,3,0.029949,0.005719
+476,mlp,so101,471,407,shift,2,Move it to the red slot.,2,0.02161,0.003978
+477,mlp,so101,471,407,shift,1,Move it to the green slot.,1,0.011918,0.002847
+478,mlp,so101,471,407,shift,0,Move it to the blue slot.,0,0.004205,0.000387
+479,mlp,so101,471,407,shift,3,Move it to the yellow slot.,3,0.032477,0.006522
+480,mlp,so101,472,408,shift,3,Move it to the red slot.,3,0.033032,0.010729
+481,mlp,so101,472,408,shift,2,Move it to the green slot.,2,0.009815,0.000883
+482,mlp,so101,472,408,shift,1,Move it to the blue slot.,1,0.018613,0.000946
+483,mlp,so101,472,408,shift,0,Move it to the yellow slot.,0,0.010721,0.000961
+484,mlp,so101,473,409,shift,3,把零件送到红色位置。,3,0.03172,0.008535
+485,mlp,so101,473,409,shift,2,把零件送到绿色位置。,2,0.00105,0.001623
+486,mlp,so101,473,409,shift,1,把零件送到蓝色位置。,1,0.007155,0.00118
+487,mlp,so101,473,409,shift,0,把零件送到黄色位置。,0,0.005689,0.001923
+488,mlp,so101,474,410,shift,3,Move it to the red slot.,3,0.007151,0.001186
+489,mlp,so101,474,410,shift,2,Move it to the green slot.,2,0.003224,0.023691
+490,mlp,so101,474,410,shift,1,Move it to the blue slot.,1,0.007237,0.000777
+491,mlp,so101,474,410,shift,0,Move it to the yellow slot.,0,0.005827,0.006905
+492,mlp,so101,475,411,shift,3,把零件送到红色位置。,3,0.019196,0.005758
+493,mlp,so101,475,411,shift,2,把零件送到绿色位置。,2,0.017543,0.001575
+494,mlp,so101,475,411,shift,1,把零件送到蓝色位置。,1,0.038278,0.001688
+495,mlp,so101,475,411,shift,0,把零件送到黄色位置。,0,0.015764,0.001654
+496,mlp,so101,476,412,shift,3,Move it to the red slot.,3,0.015678,0.004757
+497,mlp,so101,476,412,shift,2,Move it to the green slot.,2,0.01503,0.001059
+498,mlp,so101,476,412,shift,1,Move it to the blue slot.,1,0.025761,0.001293
+499,mlp,so101,476,412,shift,0,Move it to the yellow slot.,0,0.014621,0.000345
+500,mlp,so101,477,413,shift,3,把零件送到红色位置。,3,0.033644,0.010264
+501,mlp,so101,477,413,shift,2,把零件送到绿色位置。,2,0.018457,0.006983
+502,mlp,so101,477,413,shift,1,把零件送到蓝色位置。,1,0.017637,0.000844
+503,mlp,so101,477,413,shift,0,把零件送到黄色位置。,0,0.003474,0.001623
+504,mlp,so101,478,414,shift,3,Move it to the red slot.,3,0.008255,0.000249
+505,mlp,so101,478,414,shift,2,Move it to the green slot.,2,0.002513,0.018716
+506,mlp,so101,478,414,shift,1,Move it to the blue slot.,1,0.009215,0.007511
+507,mlp,so101,478,414,shift,0,Move it to the yellow slot.,0,0.018004,0.007504
+508,mlp,so101,479,415,shift,3,把零件送到红色位置。,3,0.028029,0.007956
+509,mlp,so101,479,415,shift,2,把零件送到绿色位置。,2,0.024567,0.005006
+510,mlp,so101,479,415,shift,1,把零件送到蓝色位置。,1,0.0254,0.002398
+511,mlp,so101,479,415,shift,0,把零件送到黄色位置。,0,0.000946,0.000691
+512,act,scara,352,352,test,0,把零件送到红色位置。,0,0.011951,0.002705
+513,act,scara,352,352,test,3,把零件送到绿色位置。,3,0.009413,0.002696
+514,act,scara,352,352,test,2,把零件送到蓝色位置。,2,0.006134,0.0009
+515,act,scara,352,352,test,1,把零件送到黄色位置。,1,0.006341,0.003799
+516,act,scara,353,353,test,0,Move it to the red slot.,0,0.010726,0.005447
+517,act,scara,353,353,test,3,Move it to the green slot.,3,0.007937,0.000329
+518,act,scara,353,353,test,2,Move it to the blue slot.,2,0.002457,0.005935
+519,act,scara,353,353,test,1,Move it to the yellow slot.,1,0.006751,0.007545
+520,act,scara,354,354,test,0,把零件送到红色位置。,0,0.000486,0.009426
+521,act,scara,354,354,test,3,把零件送到绿色位置。,3,0.008289,0.005175
+522,act,scara,354,354,test,2,把零件送到蓝色位置。,2,0.005468,0.008155
+523,act,scara,354,354,test,1,把零件送到黄色位置。,1,0.012001,0.006462
+524,act,scara,355,355,test,0,Move it to the red slot.,0,0.004713,0.002333
+525,act,scara,355,355,test,3,Move it to the green slot.,3,0.013682,0.014307
+526,act,scara,355,355,test,2,Move it to the blue slot.,2,0.006484,0.001105
+527,act,scara,355,355,test,1,Move it to the yellow slot.,1,0.005149,0.004566
+528,act,scara,356,356,test,0,把零件送到红色位置。,0,0.00597,0.00382
+529,act,scara,356,356,test,3,把零件送到绿色位置。,3,0.03058,0.019729
+530,act,scara,356,356,test,2,把零件送到蓝色位置。,1,0.00646,0.008447
+531,act,scara,356,356,test,1,把零件送到黄色位置。,1,0.00646,0.008447
+532,act,scara,357,357,test,0,Move it to the red slot.,0,0.003592,0.000943
+533,act,scara,357,357,test,3,Move it to the green slot.,3,0.096068,0.029768
+534,act,scara,357,357,test,2,Move it to the blue slot.,2,0.030714,0.007563
+535,act,scara,357,357,test,1,Move it to the yellow slot.,1,0.000765,0.011217
+536,act,scara,358,358,test,0,把零件送到红色位置。,0,0.072959,0.010967
+537,act,scara,358,358,test,3,把零件送到绿色位置。,3,0.007074,0.017406
+538,act,scara,358,358,test,2,把零件送到蓝色位置。,2,0.007278,0.005286
+539,act,scara,358,358,test,1,把零件送到黄色位置。,1,0.026001,0.003007
+540,act,scara,359,359,test,0,Move it to the red slot.,0,0.014701,0.005105
+541,act,scara,359,359,test,3,Move it to the green slot.,3,0.005694,0.014676
+542,act,scara,359,359,test,2,Move it to the blue slot.,2,0.004818,0.004469
+543,act,scara,359,359,test,1,Move it to the yellow slot.,1,0.016848,0.001445
+544,act,scara,360,360,test,1,Move it to the red slot.,1,0.011471,0.009785
+545,act,scara,360,360,test,0,Move it to the green slot.,0,0.006327,0.005202
+546,act,scara,360,360,test,3,Move it to the blue slot.,3,0.0275,0.01592
+547,act,scara,360,360,test,2,Move it to the yellow slot.,2,0.023353,0.008284
+548,act,scara,361,361,test,1,把零件送到红色位置。,1,0.004568,0.007253
+549,act,scara,361,361,test,0,把零件送到绿色位置。,0,0.004703,0.011728
+550,act,scara,361,361,test,3,把零件送到蓝色位置。,3,0.006437,0.012436
+551,act,scara,361,361,test,2,把零件送到黄色位置。,2,0.006878,0.010016
+552,act,scara,362,362,test,1,Move it to the red slot.,1,0.004964,0.003887
+553,act,scara,362,362,test,0,Move it to the green slot.,0,0.006161,0.008044
+554,act,scara,362,362,test,3,Move it to the blue slot.,3,0.011652,0.008453
+555,act,scara,362,362,test,2,Move it to the yellow slot.,2,0.003346,0.001339
+556,act,scara,363,363,test,1,把零件送到红色位置。,1,0.008479,0.008436
+557,act,scara,363,363,test,0,把零件送到绿色位置。,0,0.012512,0.005237
+558,act,scara,363,363,test,3,把零件送到蓝色位置。,3,0.01334,0.014785
+559,act,scara,363,363,test,2,把零件送到黄色位置。,2,0.005528,0.003697
+560,act,scara,364,364,test,1,Move it to the red slot.,1,0.004967,0.008993
+561,act,scara,364,364,test,0,Move it to the green slot.,0,0.002121,0.003914
+562,act,scara,364,364,test,3,Move it to the blue slot.,3,0.041331,0.004431
+563,act,scara,364,364,test,2,Move it to the yellow slot.,2,0.006937,0.004896
+564,act,scara,365,365,test,1,把零件送到红色位置。,1,0.006816,0.003955
+565,act,scara,365,365,test,0,把零件送到绿色位置。,2,0.0088,0.006206
+566,act,scara,365,365,test,3,把零件送到蓝色位置。,3,0.012888,0.002675
+567,act,scara,365,365,test,2,把零件送到黄色位置。,2,0.0088,0.006206
+568,act,scara,366,366,test,1,Move it to the red slot.,1,0.007989,0.005729
+569,act,scara,366,366,test,0,Move it to the green slot.,0,0.003046,0.0064
+570,act,scara,366,366,test,3,Move it to the blue slot.,3,0.013792,0.020372
+571,act,scara,366,366,test,2,Move it to the yellow slot.,2,0.066197,0.006788
+572,act,scara,367,367,test,1,把零件送到红色位置。,1,0.006886,0.006596
+573,act,scara,367,367,test,0,把零件送到绿色位置。,0,0.006337,0.009309
+574,act,scara,367,367,test,3,把零件送到蓝色位置。,3,0.007256,0.004474
+575,act,scara,367,367,test,2,把零件送到黄色位置。,2,0.003641,0.00985
+576,act,scara,368,368,test,2,把零件送到红色位置。,2,0.005289,0.004349
+577,act,scara,368,368,test,1,把零件送到绿色位置。,1,0.010352,0.011908
+578,act,scara,368,368,test,0,把零件送到蓝色位置。,0,0.013362,0.008687
+579,act,scara,368,368,test,3,把零件送到黄色位置。,3,0.00903,0.000274
+580,act,scara,369,369,test,2,Move it to the red slot.,2,0.003127,0.000824
+581,act,scara,369,369,test,1,Move it to the green slot.,1,0.016621,0.0102
+582,act,scara,369,369,test,0,Move it to the blue slot.,0,0.009292,0.013496
+583,act,scara,369,369,test,3,Move it to the yellow slot.,3,0.014928,0.005925
+584,act,scara,370,370,test,2,把零件送到红色位置。,2,0.005702,0.002506
+585,act,scara,370,370,test,1,把零件送到绿色位置。,1,0.006738,0.008137
+586,act,scara,370,370,test,0,把零件送到蓝色位置。,0,0.002139,0.006932
+587,act,scara,370,370,test,3,把零件送到黄色位置。,3,0.007216,0.012813
+588,act,scara,371,371,test,2,Move it to the red slot.,2,0.004226,0.010933
+589,act,scara,371,371,test,1,Move it to the green slot.,1,0.002784,0.00618
+590,act,scara,371,371,test,0,Move it to the blue slot.,0,0.010566,0.001598
+591,act,scara,371,371,test,3,Move it to the yellow slot.,3,0.008205,0.013486
+592,act,scara,372,372,test,2,把零件送到红色位置。,2,0.008395,0.00466
+593,act,scara,372,372,test,1,把零件送到绿色位置。,1,0.014392,0.009673
+594,act,scara,372,372,test,0,把零件送到蓝色位置。,0,0.003026,0.010013
+595,act,scara,372,372,test,3,把零件送到黄色位置。,3,0.016822,0.009863
+596,act,scara,373,373,test,2,Move it to the red slot.,2,0.083958,0.033916
+597,act,scara,373,373,test,1,Move it to the green slot.,1,0.001553,0.006831
+598,act,scara,373,373,test,0,Move it to the blue slot.,0,0.004211,0.004512
+599,act,scara,373,373,test,3,Move it to the yellow slot.,3,0.106934,0.067194
+600,act,scara,374,374,test,2,把零件送到红色位置。,2,0.00203,0.000754
+601,act,scara,374,374,test,1,把零件送到绿色位置。,1,0.008789,0.003917
+602,act,scara,374,374,test,0,把零件送到蓝色位置。,0,0.009971,0.003318
+603,act,scara,374,374,test,3,把零件送到黄色位置。,3,0.008589,0.003198
+604,act,scara,375,375,test,2,Move it to the red slot.,2,0.005677,0.004646
+605,act,scara,375,375,test,1,Move it to the green slot.,1,0.005252,0.003487
+606,act,scara,375,375,test,0,Move it to the blue slot.,0,0.009758,0.001956
+607,act,scara,375,375,test,3,Move it to the yellow slot.,3,0.008873,0.003836
+608,act,scara,376,376,test,3,Move it to the red slot.,3,0.01864,0.009402
+609,act,scara,376,376,test,2,Move it to the green slot.,2,0.001697,0.009796
+610,act,scara,376,376,test,1,Move it to the blue slot.,1,0.006469,0.010714
+611,act,scara,376,376,test,0,Move it to the yellow slot.,0,0.011827,0.003097
+612,act,scara,377,377,test,3,把零件送到红色位置。,3,0.005478,0.011503
+613,act,scara,377,377,test,2,把零件送到绿色位置。,2,0.006693,0.009462
+614,act,scara,377,377,test,1,把零件送到蓝色位置。,1,0.004813,0.00815
+615,act,scara,377,377,test,0,把零件送到黄色位置。,0,0.003143,0.009651
+616,act,scara,378,378,test,3,Move it to the red slot.,3,0.011725,0.014746
+617,act,scara,378,378,test,2,Move it to the green slot.,2,0.007722,0.011743
+618,act,scara,378,378,test,1,Move it to the blue slot.,1,0.007507,0.006622
+619,act,scara,378,378,test,0,Move it to the yellow slot.,0,0.004138,0.001622
+620,act,scara,379,379,test,3,把零件送到红色位置。,3,0.005593,0.009475
+621,act,scara,379,379,test,2,把零件送到绿色位置。,2,0.004749,0.001653
+622,act,scara,379,379,test,1,把零件送到蓝色位置。,1,0.004661,0.009432
+623,act,scara,379,379,test,0,把零件送到黄色位置。,0,0.003721,0.001352
+624,act,scara,380,380,test,3,Move it to the red slot.,3,0.009652,0.005329
+625,act,scara,380,380,test,2,Move it to the green slot.,2,0.007552,0.015508
+626,act,scara,380,380,test,1,Move it to the blue slot.,1,0.004175,0.005175
+627,act,scara,380,380,test,0,Move it to the yellow slot.,0,0.007133,0.013797
+628,act,scara,381,381,test,3,把零件送到红色位置。,3,0.004174,0.005711
+629,act,scara,381,381,test,2,把零件送到绿色位置。,2,0.010207,0.009395
+630,act,scara,381,381,test,1,把零件送到蓝色位置。,1,0.005512,0.005075
+631,act,scara,381,381,test,0,把零件送到黄色位置。,0,0.005503,0.002466
+632,act,scara,382,382,test,3,Move it to the red slot.,3,0.013809,0.007718
+633,act,scara,382,382,test,2,Move it to the green slot.,0,0.0478,0.029524
+634,act,scara,382,382,test,1,Move it to the blue slot.,1,0.029161,0.029528
+635,act,scara,382,382,test,0,Move it to the yellow slot.,0,0.0478,0.029524
+636,act,scara,383,383,test,3,把零件送到红色位置。,3,0.008413,0.013054
+637,act,scara,383,383,test,2,把零件送到绿色位置。,2,0.005281,0.004285
+638,act,scara,383,383,test,1,把零件送到蓝色位置。,1,0.012362,0.010833
+639,act,scara,383,383,test,0,把零件送到黄色位置。,0,0.004725,0.011003
+640,act,scara,384,384,shift,0,把零件送到红色位置。,0,0.008892,0.002348
+641,act,scara,384,384,shift,3,把零件送到绿色位置。,3,0.078961,0.011655
+642,act,scara,384,384,shift,2,把零件送到蓝色位置。,2,0.072245,0.077325
+643,act,scara,384,384,shift,1,把零件送到黄色位置。,1,0.024923,0.042125
+644,act,scara,385,385,shift,0,Move it to the red slot.,0,0.00933,0.008279
+645,act,scara,385,385,shift,3,Move it to the green slot.,3,0.116807,0.039758
+646,act,scara,385,385,shift,2,Move it to the blue slot.,2,0.029827,0.047759
+647,act,scara,385,385,shift,1,Move it to the yellow slot.,1,0.019257,0.028131
+648,act,scara,386,386,shift,0,把零件送到红色位置。,1,0.005686,0.022037
+649,act,scara,386,386,shift,3,把零件送到绿色位置。,3,0.025464,0.052799
+650,act,scara,386,386,shift,2,把零件送到蓝色位置。,2,0.037614,0.008136
+651,act,scara,386,386,shift,1,把零件送到黄色位置。,1,0.005686,0.022037
+652,act,scara,387,387,shift,0,Move it to the red slot.,0,0.030662,0.04547
+653,act,scara,387,387,shift,3,Move it to the green slot.,3,0.01292,0.005762
+654,act,scara,387,387,shift,2,Move it to the blue slot.,2,0.010892,0.010131
+655,act,scara,387,387,shift,1,Move it to the yellow slot.,1,0.040078,0.024982
+656,act,scara,388,388,shift,0,把零件送到红色位置。,0,0.019707,0.020004
+657,act,scara,388,388,shift,3,把零件送到绿色位置。,3,0.07284,0.071232
+658,act,scara,388,388,shift,2,把零件送到蓝色位置。,2,0.040916,0.003627
+659,act,scara,388,388,shift,1,把零件送到黄色位置。,1,0.004566,0.021447
+660,act,scara,389,389,shift,0,Move it to the red slot.,0,0.042799,0.031359
+661,act,scara,389,389,shift,3,Move it to the green slot.,3,0.053157,0.067757
+662,act,scara,389,389,shift,2,Move it to the blue slot.,2,0.019334,0.009232
+663,act,scara,389,389,shift,1,Move it to the yellow slot.,1,0.014995,0.029178
+664,act,scara,390,390,shift,0,把零件送到红色位置。,0,0.014016,0.03597
+665,act,scara,390,390,shift,3,把零件送到绿色位置。,3,0.099999,0.104363
+666,act,scara,390,390,shift,2,把零件送到蓝色位置。,1,0.043533,0.056857
+667,act,scara,390,390,shift,1,把零件送到黄色位置。,1,0.043533,0.056857
+668,act,scara,391,391,shift,0,Move it to the red slot.,0,0.014497,0.027684
+669,act,scara,391,391,shift,3,Move it to the green slot.,3,0.016279,0.025708
+670,act,scara,391,391,shift,2,Move it to the blue slot.,2,0.010653,0.007512
+671,act,scara,391,391,shift,1,Move it to the yellow slot.,1,0.020686,0.035461
+672,act,scara,392,392,shift,1,Move it to the red slot.,1,0.005749,0.023504
+673,act,scara,392,392,shift,0,Move it to the green slot.,0,0.013118,0.020387
+674,act,scara,392,392,shift,3,Move it to the blue slot.,3,0.089779,0.100106
+675,act,scara,392,392,shift,2,Move it to the yellow slot.,2,0.088359,0.045328
+676,act,scara,393,393,shift,1,把零件送到红色位置。,1,0.019361,0.018616
+677,act,scara,393,393,shift,0,把零件送到绿色位置。,2,0.008695,0.008589
+678,act,scara,393,393,shift,3,把零件送到蓝色位置。,3,0.009541,0.018041
+679,act,scara,393,393,shift,2,把零件送到黄色位置。,2,0.008695,0.008589
+680,act,scara,394,394,shift,1,Move it to the red slot.,1,0.02707,0.044105
+681,act,scara,394,394,shift,0,Move it to the green slot.,0,0.010389,0.01803
+682,act,scara,394,394,shift,3,Move it to the blue slot.,3,0.071198,0.078603
+683,act,scara,394,394,shift,2,Move it to the yellow slot.,2,0.002954,0.002871
+684,act,scara,395,395,shift,1,把零件送到红色位置。,1,0.006158,0.011801
+685,act,scara,395,395,shift,0,把零件送到绿色位置。,0,0.002498,0.015046
+686,act,scara,395,395,shift,3,把零件送到蓝色位置。,3,0.124214,0.115711
+687,act,scara,395,395,shift,2,把零件送到黄色位置。,2,0.031865,0.038872
+688,act,scara,396,396,shift,1,Move it to the red slot.,1,0.005798,0.018731
+689,act,scara,396,396,shift,0,Move it to the green slot.,0,0.031179,0.048047
+690,act,scara,396,396,shift,3,Move it to the blue slot.,3,0.008953,0.001291
+691,act,scara,396,396,shift,2,Move it to the yellow slot.,2,0.007901,0.016057
+692,act,scara,397,397,shift,1,把零件送到红色位置。,1,0.009743,0.022555
+693,act,scara,397,397,shift,0,把零件送到绿色位置。,0,0.008403,0.002471
+694,act,scara,397,397,shift,3,把零件送到蓝色位置。,3,0.138122,0.056022
+695,act,scara,397,397,shift,2,把零件送到黄色位置。,2,0.095726,0.076052
+696,act,scara,398,398,shift,1,Move it to the red slot.,1,0.023266,0.035456
+697,act,scara,398,398,shift,0,Move it to the green slot.,0,0.006749,0.013508
+698,act,scara,398,398,shift,3,Move it to the blue slot.,3,0.08018,0.04751
+699,act,scara,398,398,shift,2,Move it to the yellow slot.,2,0.019271,0.048225
+700,act,scara,399,399,shift,1,把零件送到红色位置。,1,0.053215,0.049614
+701,act,scara,399,399,shift,0,把零件送到绿色位置。,0,0.02641,0.050792
+702,act,scara,399,399,shift,3,把零件送到蓝色位置。,2,0.008745,0.009222
+703,act,scara,399,399,shift,2,把零件送到黄色位置。,2,0.008745,0.009222
+704,act,scara,400,400,shift,2,把零件送到红色位置。,2,0.011034,0.007273
+705,act,scara,400,400,shift,1,把零件送到绿色位置。,1,0.032182,0.033332
+706,act,scara,400,400,shift,0,把零件送到蓝色位置。,0,0.047384,0.0448
+707,act,scara,400,400,shift,3,把零件送到黄色位置。,3,0.039173,0.030931
+708,act,scara,401,401,shift,2,Move it to the red slot.,2,0.006895,0.007492
+709,act,scara,401,401,shift,1,Move it to the green slot.,1,0.020617,0.014276
+710,act,scara,401,401,shift,0,Move it to the blue slot.,0,0.029748,0.033953
+711,act,scara,401,401,shift,3,Move it to the yellow slot.,3,0.03509,0.062908
+712,act,scara,402,402,shift,2,把零件送到红色位置。,2,0.010291,0.017341
+713,act,scara,402,402,shift,1,把零件送到绿色位置。,2,0.010291,0.017341
+714,act,scara,402,402,shift,0,把零件送到蓝色位置。,0,0.050252,0.048913
+715,act,scara,402,402,shift,3,把零件送到黄色位置。,3,0.026516,0.030969
+716,act,scara,403,403,shift,2,Move it to the red slot.,2,0.043653,0.060949
+717,act,scara,403,403,shift,1,Move it to the green slot.,1,0.032241,0.041418
+718,act,scara,403,403,shift,0,Move it to the blue slot.,0,0.015282,0.025863
+719,act,scara,403,403,shift,3,Move it to the yellow slot.,3,0.080744,0.063963
+720,act,scara,404,404,shift,2,把零件送到红色位置。,2,0.10995,0.041008
+721,act,scara,404,404,shift,1,把零件送到绿色位置。,1,0.003332,0.008756
+722,act,scara,404,404,shift,0,把零件送到蓝色位置。,0,0.004842,0.005024
+723,act,scara,404,404,shift,3,把零件送到黄色位置。,3,0.067182,0.074093
+724,act,scara,405,405,shift,2,Move it to the red slot.,2,0.060127,0.012709
+725,act,scara,405,405,shift,1,Move it to the green slot.,1,0.004121,0.016402
+726,act,scara,405,405,shift,0,Move it to the blue slot.,0,0.008166,0.013389
+727,act,scara,405,405,shift,3,Move it to the yellow slot.,3,0.080776,0.08704
+728,act,scara,406,406,shift,2,把零件送到红色位置。,2,0.038198,0.040027
+729,act,scara,406,406,shift,1,把零件送到绿色位置。,1,0.006672,0.008502
+730,act,scara,406,406,shift,0,把零件送到蓝色位置。,0,0.009613,0.004507
+731,act,scara,406,406,shift,3,把零件送到黄色位置。,3,0.076763,0.017438
+732,act,scara,407,407,shift,2,Move it to the red slot.,2,0.036512,0.059445
+733,act,scara,407,407,shift,1,Move it to the green slot.,1,0.007397,0.0148
+734,act,scara,407,407,shift,0,Move it to the blue slot.,0,0.00995,0.012801
+735,act,scara,407,407,shift,3,Move it to the yellow slot.,3,0.127482,0.033066
+736,act,scara,408,408,shift,3,Move it to the red slot.,3,0.047184,0.075108
+737,act,scara,408,408,shift,2,Move it to the green slot.,2,0.00445,0.004289
+738,act,scara,408,408,shift,1,Move it to the blue slot.,1,0.007975,0.021837
+739,act,scara,408,408,shift,0,Move it to the yellow slot.,0,0.009245,0.015284
+740,act,scara,409,409,shift,3,把零件送到红色位置。,3,0.02713,0.043894
+741,act,scara,409,409,shift,2,把零件送到绿色位置。,2,0.017722,0.012187
+742,act,scara,409,409,shift,1,把零件送到蓝色位置。,1,0.003615,0.011224
+743,act,scara,409,409,shift,0,把零件送到黄色位置。,0,0.006052,0.011447
+744,act,scara,410,410,shift,3,Move it to the red slot.,3,0.027313,0.071275
+745,act,scara,410,410,shift,2,Move it to the green slot.,2,0.047334,0.066617
+746,act,scara,410,410,shift,1,Move it to the blue slot.,1,0.046545,0.031896
+747,act,scara,410,410,shift,0,Move it to the yellow slot.,0,0.067137,0.051311
+748,act,scara,411,411,shift,3,把零件送到红色位置。,3,0.011968,0.011398
+749,act,scara,411,411,shift,2,把零件送到绿色位置。,2,0.0135,0.017176
+750,act,scara,411,411,shift,1,把零件送到蓝色位置。,0,0.046455,0.026433
+751,act,scara,411,411,shift,0,把零件送到黄色位置。,0,0.046455,0.026433
+752,act,scara,412,412,shift,3,Move it to the red slot.,3,0.009509,0.002605
+753,act,scara,412,412,shift,2,Move it to the green slot.,2,0.010957,0.00552
+754,act,scara,412,412,shift,1,Move it to the blue slot.,1,0.008133,0.01747
+755,act,scara,412,412,shift,0,Move it to the yellow slot.,0,0.026095,0.016202
+756,act,scara,413,413,shift,3,把零件送到红色位置。,3,0.04076,0.06843
+757,act,scara,413,413,shift,2,把零件送到绿色位置。,2,0.024592,0.028871
+758,act,scara,413,413,shift,1,把零件送到蓝色位置。,1,0.00703,0.020807
+759,act,scara,413,413,shift,0,把零件送到黄色位置。,0,0.029338,0.04267
+760,act,scara,414,414,shift,3,Move it to the red slot.,3,0.034974,0.059303
+761,act,scara,414,414,shift,2,Move it to the green slot.,2,0.036261,0.050957
+762,act,scara,414,414,shift,1,Move it to the blue slot.,1,0.068133,0.067985
+763,act,scara,414,414,shift,0,Move it to the yellow slot.,0,0.055058,0.065021
+764,act,scara,415,415,shift,3,把零件送到红色位置。,3,0.078099,0.052201
+765,act,scara,415,415,shift,2,把零件送到绿色位置。,2,0.015011,0.052106
+766,act,scara,415,415,shift,1,把零件送到蓝色位置。,1,0.03337,0.046502
+767,act,scara,415,415,shift,0,把零件送到黄色位置。,0,0.009423,0.0375
+768,act,so101,416,352,test,0,把零件送到红色位置。,1,0.006294,0.0038
+769,act,so101,416,352,test,3,把零件送到绿色位置。,3,0.009409,0.002702
+770,act,so101,416,352,test,2,把零件送到蓝色位置。,2,0.006164,0.00107
+771,act,so101,416,352,test,1,把零件送到黄色位置。,1,0.006294,0.0038
+772,act,so101,417,353,test,0,Move it to the red slot.,0,0.011431,0.005494
+773,act,so101,417,353,test,3,Move it to the green slot.,3,0.007939,0.000333
+774,act,so101,417,353,test,2,Move it to the blue slot.,2,0.002496,0.005013
+775,act,so101,417,353,test,1,Move it to the yellow slot.,1,0.006703,0.007403
+776,act,so101,418,354,test,0,把零件送到红色位置。,1,0.012056,0.006501
+777,act,so101,418,354,test,3,把零件送到绿色位置。,3,0.008288,0.005212
+778,act,so101,418,354,test,2,把零件送到蓝色位置。,2,0.005705,0.007854
+779,act,so101,418,354,test,1,把零件送到黄色位置。,1,0.012056,0.006501
+780,act,so101,419,355,test,0,Move it to the red slot.,0,0.004639,0.002303
+781,act,so101,419,355,test,3,Move it to the green slot.,3,0.013687,0.014303
+782,act,so101,419,355,test,2,Move it to the blue slot.,2,0.00663,0.001559
+783,act,so101,419,355,test,1,Move it to the yellow slot.,1,0.005232,0.004635
+784,act,so101,420,356,test,0,把零件送到红色位置。,1,0.006305,0.00834
+785,act,so101,420,356,test,3,把零件送到绿色位置。,3,0.030491,0.01974
+786,act,so101,420,356,test,2,把零件送到蓝色位置。,1,0.006305,0.00834
+787,act,so101,420,356,test,1,把零件送到黄色位置。,1,0.006305,0.00834
+788,act,so101,421,357,test,0,Move it to the red slot.,0,0.003548,0.000558
+789,act,so101,421,357,test,3,Move it to the green slot.,3,0.096128,0.029733
+790,act,so101,421,357,test,2,Move it to the blue slot.,2,0.020371,0.003754
+791,act,so101,421,357,test,1,Move it to the yellow slot.,1,0.000724,0.01107
+792,act,so101,422,358,test,0,把零件送到红色位置。,1,0.026036,0.002717
+793,act,so101,422,358,test,3,把零件送到绿色位置。,3,0.007069,0.017399
+794,act,so101,422,358,test,2,把零件送到蓝色位置。,2,0.006864,0.004798
+795,act,so101,422,358,test,1,把零件送到黄色位置。,1,0.026036,0.002717
+796,act,so101,423,359,test,0,Move it to the red slot.,0,0.014154,0.005116
+797,act,so101,423,359,test,3,Move it to the green slot.,3,0.005689,0.014668
+798,act,so101,423,359,test,2,Move it to the blue slot.,2,0.004669,0.004156
+799,act,so101,423,359,test,1,Move it to the yellow slot.,1,0.016654,0.001641
+800,act,so101,424,360,test,1,Move it to the red slot.,1,0.011044,0.009376
+801,act,so101,424,360,test,0,Move it to the green slot.,0,0.006179,0.005052
+802,act,so101,424,360,test,3,Move it to the blue slot.,3,0.027475,0.015923
+803,act,so101,424,360,test,2,Move it to the yellow slot.,2,0.018186,0.006419
+804,act,so101,425,361,test,1,把零件送到红色位置。,1,0.004602,0.00726
+805,act,so101,425,361,test,0,把零件送到绿色位置。,0,0.00442,0.011849
+806,act,so101,425,361,test,3,把零件送到蓝色位置。,3,0.00643,0.012426
+807,act,so101,425,361,test,2,把零件送到黄色位置。,2,0.006967,0.009989
+808,act,so101,426,362,test,1,Move it to the red slot.,1,0.004953,0.003831
+809,act,so101,426,362,test,0,Move it to the green slot.,0,0.006193,0.007972
+810,act,so101,426,362,test,3,Move it to the blue slot.,3,0.011653,0.008445
+811,act,so101,426,362,test,2,Move it to the yellow slot.,2,0.003805,0.001167
+812,act,so101,427,363,test,1,把零件送到红色位置。,1,0.008472,0.008407
+813,act,so101,427,363,test,0,把零件送到绿色位置。,0,0.012667,0.005469
+814,act,so101,427,363,test,3,把零件送到蓝色位置。,3,0.013337,0.014783
+815,act,so101,427,363,test,2,把零件送到黄色位置。,2,0.005626,0.003513
+816,act,so101,428,364,test,1,Move it to the red slot.,1,0.004811,0.008757
+817,act,so101,428,364,test,0,Move it to the green slot.,0,0.002275,0.003525
+818,act,so101,428,364,test,3,Move it to the blue slot.,3,0.041262,0.004403
+819,act,so101,428,364,test,2,Move it to the yellow slot.,2,0.003136,0.007219
+820,act,so101,429,365,test,1,把零件送到红色位置。,1,0.006821,0.003947
+821,act,so101,429,365,test,0,把零件送到绿色位置。,0,0.00476,0.002858
+822,act,so101,429,365,test,3,把零件送到蓝色位置。,3,0.012885,0.002676
+823,act,so101,429,365,test,2,把零件送到黄色位置。,2,0.008631,0.006248
+824,act,so101,430,366,test,1,Move it to the red slot.,1,0.008161,0.005667
+825,act,so101,430,366,test,0,Move it to the green slot.,0,0.003272,0.006514
+826,act,so101,430,366,test,3,Move it to the blue slot.,3,0.01379,0.020356
+827,act,so101,430,366,test,2,Move it to the yellow slot.,2,0.048157,0.009995
+828,act,so101,431,367,test,1,把零件送到红色位置。,1,0.006921,0.006648
+829,act,so101,431,367,test,0,把零件送到绿色位置。,0,0.00666,0.00907
+830,act,so101,431,367,test,3,把零件送到蓝色位置。,3,0.007257,0.004481
+831,act,so101,431,367,test,2,把零件送到黄色位置。,2,0.003882,0.009154
+832,act,so101,432,368,test,2,把零件送到红色位置。,2,0.005392,0.004092
+833,act,so101,432,368,test,1,把零件送到绿色位置。,1,0.009393,0.010929
+834,act,so101,432,368,test,0,把零件送到蓝色位置。,0,0.013267,0.008368
+835,act,so101,432,368,test,3,把零件送到黄色位置。,3,0.009029,0.00027
+836,act,so101,433,369,test,2,Move it to the red slot.,2,0.003542,0.000815
+837,act,so101,433,369,test,1,Move it to the green slot.,1,0.016397,0.0102
+838,act,so101,433,369,test,0,Move it to the blue slot.,0,0.009568,0.013432
+839,act,so101,433,369,test,3,Move it to the yellow slot.,3,0.014931,0.005905
+840,act,so101,434,370,test,2,把零件送到红色位置。,2,0.005715,0.002316
+841,act,so101,434,370,test,1,把零件送到绿色位置。,1,0.006924,0.008276
+842,act,so101,434,370,test,0,把零件送到蓝色位置。,0,0.002182,0.006955
+843,act,so101,434,370,test,3,把零件送到黄色位置。,3,0.007204,0.012802
+844,act,so101,435,371,test,2,Move it to the red slot.,2,0.004518,0.011782
+845,act,so101,435,371,test,1,Move it to the green slot.,1,0.002656,0.006101
+846,act,so101,435,371,test,0,Move it to the blue slot.,0,0.010548,0.001486
+847,act,so101,435,371,test,3,Move it to the yellow slot.,3,0.008209,0.013479
+848,act,so101,436,372,test,2,把零件送到红色位置。,2,0.008355,0.004727
+849,act,so101,436,372,test,1,把零件送到绿色位置。,1,0.014526,0.009789
+850,act,so101,436,372,test,0,把零件送到蓝色位置。,1,0.014526,0.009789
+851,act,so101,436,372,test,3,把零件送到黄色位置。,3,0.016826,0.009855
+852,act,so101,437,373,test,2,Move it to the red slot.,2,0.06055,0.023284
+853,act,so101,437,373,test,1,Move it to the green slot.,1,0.001525,0.00676
+854,act,so101,437,373,test,0,Move it to the blue slot.,0,0.004463,0.004733
+855,act,so101,437,373,test,3,Move it to the yellow slot.,3,0.106855,0.067139
+856,act,so101,438,374,test,2,把零件送到红色位置。,2,0.00226,0.001192
+857,act,so101,438,374,test,1,把零件送到绿色位置。,1,0.008581,0.003886
+858,act,so101,438,374,test,0,把零件送到蓝色位置。,0,0.009901,0.003376
+859,act,so101,438,374,test,3,把零件送到黄色位置。,3,0.008589,0.003193
+860,act,so101,439,375,test,2,Move it to the red slot.,2,0.005773,0.004851
+861,act,so101,439,375,test,1,Move it to the green slot.,1,0.00527,0.003479
+862,act,so101,439,375,test,0,Move it to the blue slot.,0,0.009774,0.001987
+863,act,so101,439,375,test,3,Move it to the yellow slot.,3,0.00886,0.003815
+864,act,so101,440,376,test,3,Move it to the red slot.,3,0.018649,0.009392
+865,act,so101,440,376,test,2,Move it to the green slot.,2,0.001839,0.009603
+866,act,so101,440,376,test,1,Move it to the blue slot.,1,0.006509,0.010736
+867,act,so101,440,376,test,0,Move it to the yellow slot.,0,0.011853,0.003114
+868,act,so101,441,377,test,3,把零件送到红色位置。,3,0.005471,0.01149
+869,act,so101,441,377,test,2,把零件送到绿色位置。,2,0.006603,0.009473
+870,act,so101,441,377,test,1,把零件送到蓝色位置。,1,0.004691,0.008127
+871,act,so101,441,377,test,0,把零件送到黄色位置。,0,0.003074,0.009795
+872,act,so101,442,378,test,3,Move it to the red slot.,3,0.011724,0.014751
+873,act,so101,442,378,test,2,Move it to the green slot.,2,0.008003,0.012106
+874,act,so101,442,378,test,1,Move it to the blue slot.,1,0.007414,0.006534
+875,act,so101,442,378,test,0,Move it to the yellow slot.,0,0.004077,0.001522
+876,act,so101,443,379,test,3,把零件送到红色位置。,1,0.004831,0.009745
+877,act,so101,443,379,test,2,把零件送到绿色位置。,2,0.004895,0.001249
+878,act,so101,443,379,test,1,把零件送到蓝色位置。,1,0.004831,0.009745
+879,act,so101,443,379,test,0,把零件送到黄色位置。,0,0.00367,0.001211
+880,act,so101,444,380,test,3,Move it to the red slot.,3,0.009661,0.005316
+881,act,so101,444,380,test,2,Move it to the green slot.,2,0.007355,0.015788
+882,act,so101,444,380,test,1,Move it to the blue slot.,1,0.00418,0.005109
+883,act,so101,444,380,test,0,Move it to the yellow slot.,0,0.006735,0.013586
+884,act,so101,445,381,test,3,把零件送到红色位置。,3,0.004183,0.005697
+885,act,so101,445,381,test,2,把零件送到绿色位置。,2,0.010011,0.00932
+886,act,so101,445,381,test,1,把零件送到蓝色位置。,1,0.005456,0.005081
+887,act,so101,445,381,test,0,把零件送到黄色位置。,0,0.005641,0.002585
+888,act,so101,446,382,test,3,Move it to the red slot.,3,0.013816,0.007722
+889,act,so101,446,382,test,2,Move it to the green slot.,2,0.007457,0.005279
+890,act,so101,446,382,test,1,Move it to the blue slot.,1,0.029116,0.029098
+891,act,so101,446,382,test,0,Move it to the yellow slot.,0,0.049133,0.028832
+892,act,so101,447,383,test,3,把零件送到红色位置。,1,0.012433,0.010867
+893,act,so101,447,383,test,2,把零件送到绿色位置。,2,0.005285,0.004394
+894,act,so101,447,383,test,1,把零件送到蓝色位置。,1,0.012433,0.010867
+895,act,so101,447,383,test,0,把零件送到黄色位置。,0,0.004833,0.01119
+896,act,so101,448,384,shift,0,把零件送到红色位置。,1,0.024382,0.041433
+897,act,so101,448,384,shift,3,把零件送到绿色位置。,3,0.078789,0.011476
+898,act,so101,448,384,shift,2,把零件送到蓝色位置。,1,0.024382,0.041433
+899,act,so101,448,384,shift,1,把零件送到黄色位置。,1,0.024382,0.041433
+900,act,so101,449,385,shift,0,Move it to the red slot.,0,0.009256,0.008408
+901,act,so101,449,385,shift,3,Move it to the green slot.,3,0.116562,0.03942
+902,act,so101,449,385,shift,2,Move it to the blue slot.,2,0.020046,0.03606
+903,act,so101,449,385,shift,1,Move it to the yellow slot.,1,0.017452,0.026447
+904,act,so101,450,386,shift,0,把零件送到红色位置。,1,0.005307,0.021005
+905,act,so101,450,386,shift,3,把零件送到绿色位置。,3,0.025434,0.052705
+906,act,so101,450,386,shift,2,把零件送到蓝色位置。,2,0.029462,0.001713
+907,act,so101,450,386,shift,1,把零件送到黄色位置。,1,0.005307,0.021005
+908,act,so101,451,387,shift,0,Move it to the red slot.,0,0.03005,0.044571
+909,act,so101,451,387,shift,3,Move it to the green slot.,3,0.012945,0.005796
+910,act,so101,451,387,shift,2,Move it to the blue slot.,2,0.010536,0.005348
+911,act,so101,451,387,shift,1,Move it to the yellow slot.,1,0.039586,0.02428
+912,act,so101,452,388,shift,0,把零件送到红色位置。,1,0.004392,0.020861
+913,act,so101,452,388,shift,3,把零件送到绿色位置。,3,0.072791,0.071099
+914,act,so101,452,388,shift,2,把零件送到蓝色位置。,1,0.004392,0.020861
+915,act,so101,452,388,shift,1,把零件送到黄色位置。,3,0.072791,0.071099
+916,act,so101,453,389,shift,0,Move it to the red slot.,0,0.0422,0.031121
+917,act,so101,453,389,shift,3,Move it to the green slot.,3,0.053069,0.067497
+918,act,so101,453,389,shift,2,Move it to the blue slot.,2,0.014941,0.001484
+919,act,so101,453,389,shift,1,Move it to the yellow slot.,1,0.014277,0.028098
+920,act,so101,454,390,shift,0,把零件送到红色位置。,1,0.04002,0.053095
+921,act,so101,454,390,shift,3,把零件送到绿色位置。,3,0.099927,0.104166
+922,act,so101,454,390,shift,2,把零件送到蓝色位置。,1,0.04002,0.053095
+923,act,so101,454,390,shift,1,把零件送到黄色位置。,1,0.04002,0.053095
+924,act,so101,455,391,shift,0,Move it to the red slot.,0,0.014881,0.028498
+925,act,so101,455,391,shift,3,Move it to the green slot.,3,0.016282,0.025667
+926,act,so101,455,391,shift,2,Move it to the blue slot.,2,0.00917,0.011301
+927,act,so101,455,391,shift,1,Move it to the yellow slot.,1,0.01852,0.032914
+928,act,so101,456,392,shift,1,Move it to the red slot.,1,0.004734,0.02149
+929,act,so101,456,392,shift,0,Move it to the green slot.,0,0.011691,0.020503
+930,act,so101,456,392,shift,3,Move it to the blue slot.,3,0.089571,0.09978
+931,act,so101,456,392,shift,2,Move it to the yellow slot.,2,0.070423,0.03292
+932,act,so101,457,393,shift,1,把零件送到红色位置。,3,0.00955,0.01812
+933,act,so101,457,393,shift,0,把零件送到绿色位置。,2,0.008246,0.009481
+934,act,so101,457,393,shift,3,把零件送到蓝色位置。,3,0.00955,0.01812
+935,act,so101,457,393,shift,2,把零件送到黄色位置。,2,0.008246,0.009481
+936,act,so101,458,394,shift,1,Move it to the red slot.,1,0.024981,0.041584
+937,act,so101,458,394,shift,0,Move it to the green slot.,0,0.008875,0.017431
+938,act,so101,458,394,shift,3,Move it to the blue slot.,3,0.071167,0.078485
+939,act,so101,458,394,shift,2,Move it to the yellow slot.,2,0.003972,0.005414
+940,act,so101,459,395,shift,1,把零件送到红色位置。,1,0.006226,0.010571
+941,act,so101,459,395,shift,0,把零件送到绿色位置。,0,0.002403,0.015026
+942,act,so101,459,395,shift,3,把零件送到蓝色位置。,3,0.123949,0.115229
+943,act,so101,459,395,shift,2,把零件送到黄色位置。,2,0.021486,0.026328
+944,act,so101,460,396,shift,1,Move it to the red slot.,1,0.005852,0.018521
+945,act,so101,460,396,shift,0,Move it to the green slot.,0,0.031453,0.048629
+946,act,so101,460,396,shift,3,Move it to the blue slot.,3,0.008952,0.001294
+947,act,so101,460,396,shift,2,Move it to the yellow slot.,2,0.00797,0.016532
+948,act,so101,461,397,shift,1,把零件送到红色位置。,1,0.008579,0.021306
+949,act,so101,461,397,shift,0,把零件送到绿色位置。,0,0.008235,0.002207
+950,act,so101,461,397,shift,3,把零件送到蓝色位置。,3,0.137948,0.055763
+951,act,so101,461,397,shift,2,把零件送到黄色位置。,2,0.072149,0.061182
+952,act,so101,462,398,shift,1,Move it to the red slot.,1,0.019543,0.031655
+953,act,so101,462,398,shift,0,Move it to the green slot.,0,0.00636,0.014325
+954,act,so101,462,398,shift,3,Move it to the blue slot.,3,0.080087,0.047342
+955,act,so101,462,398,shift,2,Move it to the yellow slot.,2,0.011314,0.035518
+956,act,so101,463,399,shift,1,把零件送到红色位置。,1,0.050661,0.047202
+957,act,so101,463,399,shift,0,把零件送到绿色位置。,1,0.050661,0.047202
+958,act,so101,463,399,shift,3,把零件送到蓝色位置。,3,0.046473,0.035237
+959,act,so101,463,399,shift,2,把零件送到黄色位置。,2,0.008714,0.005771
+960,act,so101,464,400,shift,2,把零件送到红色位置。,2,0.010648,0.002881
+961,act,so101,464,400,shift,1,把零件送到绿色位置。,1,0.02743,0.02892
+962,act,so101,464,400,shift,0,把零件送到蓝色位置。,1,0.02743,0.02892
+963,act,so101,464,400,shift,3,把零件送到黄色位置。,3,0.039148,0.030856
+964,act,so101,465,401,shift,2,Move it to the red slot.,2,0.006637,0.006953
+965,act,so101,465,401,shift,1,Move it to the green slot.,1,0.022521,0.015593
+966,act,so101,465,401,shift,0,Move it to the blue slot.,0,0.030315,0.036043
+967,act,so101,465,401,shift,3,Move it to the yellow slot.,3,0.03504,0.062822
+968,act,so101,466,402,shift,2,把零件送到红色位置。,2,0.009325,0.01361
+969,act,so101,466,402,shift,1,把零件送到绿色位置。,1,0.035921,0.001482
+970,act,so101,466,402,shift,0,把零件送到蓝色位置。,1,0.035921,0.001482
+971,act,so101,466,402,shift,3,把零件送到黄色位置。,3,0.026483,0.030965
+972,act,so101,467,403,shift,2,Move it to the red slot.,2,0.033151,0.044579
+973,act,so101,467,403,shift,1,Move it to the green slot.,1,0.027242,0.03631
+974,act,so101,467,403,shift,0,Move it to the blue slot.,0,0.015922,0.026077
+975,act,so101,467,403,shift,3,Move it to the yellow slot.,3,0.080629,0.063727
+976,act,so101,468,404,shift,2,把零件送到红色位置。,2,0.086348,0.031002
+977,act,so101,468,404,shift,1,把零件送到绿色位置。,1,0.003281,0.008306
+978,act,so101,468,404,shift,0,把零件送到蓝色位置。,0,0.00462,0.005315
+979,act,so101,468,404,shift,3,把零件送到黄色位置。,3,0.066996,0.073841
+980,act,so101,469,405,shift,2,Move it to the red slot.,2,0.044562,0.005794
+981,act,so101,469,405,shift,1,Move it to the green slot.,1,0.003999,0.014317
+982,act,so101,469,405,shift,0,Move it to the blue slot.,0,0.007979,0.013361
+983,act,so101,469,405,shift,3,Move it to the yellow slot.,3,0.080672,0.086861
+984,act,so101,470,406,shift,2,把零件送到红色位置。,2,0.025445,0.028234
+985,act,so101,470,406,shift,1,把零件送到绿色位置。,1,0.00697,0.007712
+986,act,so101,470,406,shift,0,把零件送到蓝色位置。,1,0.00697,0.007712
+987,act,so101,470,406,shift,3,把零件送到黄色位置。,3,0.076692,0.017363
+988,act,so101,471,407,shift,2,Move it to the red slot.,2,0.023318,0.044949
+989,act,so101,471,407,shift,1,Move it to the green slot.,1,0.005739,0.01334
+990,act,so101,471,407,shift,0,Move it to the blue slot.,0,0.009944,0.013067
+991,act,so101,471,407,shift,3,Move it to the yellow slot.,3,0.127323,0.032851
+992,act,so101,472,408,shift,3,Move it to the red slot.,3,0.047264,0.07514
+993,act,so101,472,408,shift,2,Move it to the green slot.,2,0.003651,0.007909
+994,act,so101,472,408,shift,1,Move it to the blue slot.,1,0.007251,0.020498
+995,act,so101,472,408,shift,0,Move it to the yellow slot.,0,0.009281,0.015101
+996,act,so101,473,409,shift,3,把零件送到红色位置。,3,0.027119,0.043889
+997,act,so101,473,409,shift,2,把零件送到绿色位置。,2,0.011394,0.014291
+998,act,so101,473,409,shift,1,把零件送到蓝色位置。,1,0.003694,0.011185
+999,act,so101,473,409,shift,0,把零件送到黄色位置。,0,0.005668,0.012458
+1000,act,so101,474,410,shift,3,Move it to the red slot.,3,0.027288,0.07125
+1001,act,so101,474,410,shift,2,Move it to the green slot.,2,0.047464,0.066987
+1002,act,so101,474,410,shift,1,Move it to the blue slot.,1,0.048358,0.033211
+1003,act,so101,474,410,shift,0,Move it to the yellow slot.,0,0.065974,0.055542
+1004,act,so101,475,411,shift,3,把零件送到红色位置。,3,0.011978,0.011408
+1005,act,so101,475,411,shift,2,把零件送到绿色位置。,2,0.012928,0.013475
+1006,act,so101,475,411,shift,1,把零件送到蓝色位置。,1,0.030624,0.034926
+1007,act,so101,475,411,shift,0,把零件送到黄色位置。,0,0.044441,0.024687
+1008,act,so101,476,412,shift,3,Move it to the red slot.,3,0.009512,0.002614
+1009,act,so101,476,412,shift,2,Move it to the green slot.,2,0.010516,0.00184
+1010,act,so101,476,412,shift,1,Move it to the blue slot.,1,0.008594,0.0177
+1011,act,so101,476,412,shift,0,Move it to the yellow slot.,0,0.028317,0.016277
+1012,act,so101,477,413,shift,3,把零件送到红色位置。,3,0.040823,0.068468
+1013,act,so101,477,413,shift,2,把零件送到绿色位置。,2,0.019025,0.018105
+1014,act,so101,477,413,shift,1,把零件送到蓝色位置。,1,0.00627,0.019322
+1015,act,so101,477,413,shift,0,把零件送到黄色位置。,0,0.02907,0.041902
+1016,act,so101,478,414,shift,3,Move it to the red slot.,3,0.034981,0.059344
+1017,act,so101,478,414,shift,2,Move it to the green slot.,2,0.034909,0.049555
+1018,act,so101,478,414,shift,1,Move it to the blue slot.,1,0.069606,0.070252
+1019,act,so101,478,414,shift,0,Move it to the yellow slot.,0,0.056885,0.068236
+1020,act,so101,479,415,shift,3,把零件送到红色位置。,3,0.078029,0.052019
+1021,act,so101,479,415,shift,2,把零件送到绿色位置。,2,0.01067,0.038998
+1022,act,so101,479,415,shift,1,把零件送到蓝色位置。,1,0.030846,0.043698
+1023,act,so101,479,415,shift,0,把零件送到黄色位置。,0,0.009458,0.037571
+1024,flow,scara,352,352,test,0,把零件送到红色位置。,0,0.069925,0.006833
+1025,flow,scara,352,352,test,3,把零件送到绿色位置。,3,0.022489,0.01672
+1026,flow,scara,352,352,test,2,把零件送到蓝色位置。,2,0.040072,0.011272
+1027,flow,scara,352,352,test,1,把零件送到黄色位置。,1,0.095196,0.020272
+1028,flow,scara,353,353,test,0,Move it to the red slot.,0,0.056828,0.001763
+1029,flow,scara,353,353,test,3,Move it to the green slot.,3,0.055425,0.011117
+1030,flow,scara,353,353,test,2,Move it to the blue slot.,2,0.054912,0.021643
+1031,flow,scara,353,353,test,1,Move it to the yellow slot.,1,0.11524,0.000143
+1032,flow,scara,354,354,test,0,把零件送到红色位置。,0,0.023637,0.023905
+1033,flow,scara,354,354,test,3,把零件送到绿色位置。,3,0.048971,0.016147
+1034,flow,scara,354,354,test,2,把零件送到蓝色位置。,2,0.070891,0.02482
+1035,flow,scara,354,354,test,1,把零件送到黄色位置。,1,0.040592,0.013863
+1036,flow,scara,355,355,test,0,Move it to the red slot.,0,0.055269,0.051214
+1037,flow,scara,355,355,test,3,Move it to the green slot.,3,0.058689,0.024528
+1038,flow,scara,355,355,test,2,Move it to the blue slot.,2,0.031713,0.034299
+1039,flow,scara,355,355,test,1,Move it to the yellow slot.,1,0.067242,0.002934
+1040,flow,scara,356,356,test,0,把零件送到红色位置。,0,0.025692,0.037986
+1041,flow,scara,356,356,test,3,把零件送到绿色位置。,3,0.013731,0.11397
+1042,flow,scara,356,356,test,2,把零件送到蓝色位置。,1,0.027455,0.007176
+1043,flow,scara,356,356,test,1,把零件送到黄色位置。,1,0.027986,0.008224
+1044,flow,scara,357,357,test,0,Move it to the red slot.,0,0.015525,0.071743
+1045,flow,scara,357,357,test,3,Move it to the green slot.,3,0.103543,0.035079
+1046,flow,scara,357,357,test,2,Move it to the blue slot.,2,0.04532,0.028792
+1047,flow,scara,357,357,test,1,Move it to the yellow slot.,1,0.024342,0.001101
+1048,flow,scara,358,358,test,0,把零件送到红色位置。,0,0.071917,0.049613
+1049,flow,scara,358,358,test,3,把零件送到绿色位置。,3,0.035542,0.006431
+1050,flow,scara,358,358,test,2,把零件送到蓝色位置。,2,0.098456,0.02034
+1051,flow,scara,358,358,test,1,把零件送到黄色位置。,1,0.065838,0.014364
+1052,flow,scara,359,359,test,0,Move it to the red slot.,0,0.077756,0.101733
+1053,flow,scara,359,359,test,3,Move it to the green slot.,3,0.059801,0.007736
+1054,flow,scara,359,359,test,2,Move it to the blue slot.,2,0.04968,0.044436
+1055,flow,scara,359,359,test,1,Move it to the yellow slot.,1,0.109056,0.059595
+1056,flow,scara,360,360,test,1,Move it to the red slot.,1,0.010597,0.04259
+1057,flow,scara,360,360,test,0,Move it to the green slot.,0,0.061237,0.012788
+1058,flow,scara,360,360,test,3,Move it to the blue slot.,3,0.054746,0.027292
+1059,flow,scara,360,360,test,2,Move it to the yellow slot.,2,0.051531,0.008943
+1060,flow,scara,361,361,test,1,把零件送到红色位置。,1,0.07497,0.016438
+1061,flow,scara,361,361,test,0,把零件送到绿色位置。,0,0.012076,0.009089
+1062,flow,scara,361,361,test,3,把零件送到蓝色位置。,3,0.026984,0.04475
+1063,flow,scara,361,361,test,2,把零件送到黄色位置。,2,0.021301,0.019432
+1064,flow,scara,362,362,test,1,Move it to the red slot.,1,0.017602,0.00567
+1065,flow,scara,362,362,test,0,Move it to the green slot.,0,0.02423,0.028411
+1066,flow,scara,362,362,test,3,Move it to the blue slot.,3,0.072465,0.001781
+1067,flow,scara,362,362,test,2,Move it to the yellow slot.,2,0.050563,0.026278
+1068,flow,scara,363,363,test,1,把零件送到红色位置。,1,0.04514,0.01537
+1069,flow,scara,363,363,test,0,把零件送到绿色位置。,0,0.055925,0.001209
+1070,flow,scara,363,363,test,3,把零件送到蓝色位置。,3,0.071565,0.022805
+1071,flow,scara,363,363,test,2,把零件送到黄色位置。,2,0.020135,0.000898
+1072,flow,scara,364,364,test,1,Move it to the red slot.,1,0.034068,0.002323
+1073,flow,scara,364,364,test,0,Move it to the green slot.,0,0.037946,0.000931
+1074,flow,scara,364,364,test,3,Move it to the blue slot.,3,0.030848,0.019609
+1075,flow,scara,364,364,test,2,Move it to the yellow slot.,2,0.057741,0.02461
+1076,flow,scara,365,365,test,1,把零件送到红色位置。,1,0.030294,1.3e-05
+1077,flow,scara,365,365,test,0,把零件送到绿色位置。,2,0.021738,0.044595
+1078,flow,scara,365,365,test,3,把零件送到蓝色位置。,3,0.029295,0.017667
+1079,flow,scara,365,365,test,2,把零件送到黄色位置。,2,0.038719,0.017592
+1080,flow,scara,366,366,test,1,Move it to the red slot.,1,0.04056,0.036243
+1081,flow,scara,366,366,test,0,Move it to the green slot.,0,0.053348,0.010464
+1082,flow,scara,366,366,test,3,Move it to the blue slot.,3,0.058376,0.019511
+1083,flow,scara,366,366,test,2,Move it to the yellow slot.,2,0.041393,0.032115
+1084,flow,scara,367,367,test,1,把零件送到红色位置。,1,0.11355,0.076353
+1085,flow,scara,367,367,test,0,把零件送到绿色位置。,0,0.02947,0.002014
+1086,flow,scara,367,367,test,3,把零件送到蓝色位置。,3,0.066372,0.080436
+1087,flow,scara,367,367,test,2,把零件送到黄色位置。,2,0.047938,0.002887
+1088,flow,scara,368,368,test,2,把零件送到红色位置。,2,0.01579,0.015403
+1089,flow,scara,368,368,test,1,把零件送到绿色位置。,1,0.071262,0.011754
+1090,flow,scara,368,368,test,0,把零件送到蓝色位置。,0,0.074835,0.015063
+1091,flow,scara,368,368,test,3,把零件送到黄色位置。,3,0.037963,0.032282
+1092,flow,scara,369,369,test,2,Move it to the red slot.,2,0.08657,0.088846
+1093,flow,scara,369,369,test,1,Move it to the green slot.,1,0.055126,0.003899
+1094,flow,scara,369,369,test,0,Move it to the blue slot.,0,0.009132,0.031254
+1095,flow,scara,369,369,test,3,Move it to the yellow slot.,3,0.05541,0.011651
+1096,flow,scara,370,370,test,2,把零件送到红色位置。,2,0.022788,0.032981
+1097,flow,scara,370,370,test,1,把零件送到绿色位置。,1,0.016418,0.005174
+1098,flow,scara,370,370,test,0,把零件送到蓝色位置。,0,0.016223,0.016898
+1099,flow,scara,370,370,test,3,把零件送到黄色位置。,3,0.02549,0.004747
+1100,flow,scara,371,371,test,2,Move it to the red slot.,2,0.024593,0.039687
+1101,flow,scara,371,371,test,1,Move it to the green slot.,1,0.107468,0.011035
+1102,flow,scara,371,371,test,0,Move it to the blue slot.,0,0.036073,0.011323
+1103,flow,scara,371,371,test,3,Move it to the yellow slot.,3,0.1014,0.012833
+1104,flow,scara,372,372,test,2,把零件送到红色位置。,2,0.034316,0.026138
+1105,flow,scara,372,372,test,1,把零件送到绿色位置。,1,0.018335,0.026806
+1106,flow,scara,372,372,test,0,把零件送到蓝色位置。,0,0.006487,0.042476
+1107,flow,scara,372,372,test,3,把零件送到黄色位置。,3,0.035832,0.034594
+1108,flow,scara,373,373,test,2,Move it to the red slot.,2,0.071239,0.018435
+1109,flow,scara,373,373,test,1,Move it to the green slot.,1,0.087488,0.047266
+1110,flow,scara,373,373,test,0,Move it to the blue slot.,0,0.062536,0.006634
+1111,flow,scara,373,373,test,3,Move it to the yellow slot.,3,0.057493,0.043581
+1112,flow,scara,374,374,test,2,把零件送到红色位置。,2,0.034796,0.086232
+1113,flow,scara,374,374,test,1,把零件送到绿色位置。,1,0.051722,0.010904
+1114,flow,scara,374,374,test,0,把零件送到蓝色位置。,0,0.040629,0.050167
+1115,flow,scara,374,374,test,3,把零件送到黄色位置。,3,0.027064,0.000334
+1116,flow,scara,375,375,test,2,Move it to the red slot.,2,0.05009,0.014131
+1117,flow,scara,375,375,test,1,Move it to the green slot.,1,0.058441,0.03463
+1118,flow,scara,375,375,test,0,Move it to the blue slot.,0,0.042435,0.003864
+1119,flow,scara,375,375,test,3,Move it to the yellow slot.,3,0.04074,0.032675
+1120,flow,scara,376,376,test,3,Move it to the red slot.,3,0.05731,0.000463
+1121,flow,scara,376,376,test,2,Move it to the green slot.,2,0.036428,0.027326
+1122,flow,scara,376,376,test,1,Move it to the blue slot.,1,0.032125,0.052824
+1123,flow,scara,376,376,test,0,Move it to the yellow slot.,0,0.053148,0.005102
+1124,flow,scara,377,377,test,3,把零件送到红色位置。,3,0.084231,0.020343
+1125,flow,scara,377,377,test,2,把零件送到绿色位置。,2,0.046345,0.004966
+1126,flow,scara,377,377,test,1,把零件送到蓝色位置。,1,0.139478,0.062377
+1127,flow,scara,377,377,test,0,把零件送到黄色位置。,0,0.050417,0.001709
+1128,flow,scara,378,378,test,3,Move it to the red slot.,3,0.032274,0.035749
+1129,flow,scara,378,378,test,2,Move it to the green slot.,2,0.010952,0.063349
+1130,flow,scara,378,378,test,1,Move it to the blue slot.,1,0.042227,0.018826
+1131,flow,scara,378,378,test,0,Move it to the yellow slot.,0,0.059218,0.018393
+1132,flow,scara,379,379,test,3,把零件送到红色位置。,3,0.100946,0.006331
+1133,flow,scara,379,379,test,2,把零件送到绿色位置。,2,0.049028,0.041118
+1134,flow,scara,379,379,test,1,把零件送到蓝色位置。,1,0.033652,0.008303
+1135,flow,scara,379,379,test,0,把零件送到黄色位置。,0,0.037211,0.025034
+1136,flow,scara,380,380,test,3,Move it to the red slot.,3,0.045352,0.032064
+1137,flow,scara,380,380,test,2,Move it to the green slot.,2,0.091451,0.008667
+1138,flow,scara,380,380,test,1,Move it to the blue slot.,1,0.051087,0.008728
+1139,flow,scara,380,380,test,0,Move it to the yellow slot.,0,0.084083,0.026896
+1140,flow,scara,381,381,test,3,把零件送到红色位置。,3,0.048142,0.018199
+1141,flow,scara,381,381,test,2,把零件送到绿色位置。,2,0.018569,0.006038
+1142,flow,scara,381,381,test,1,把零件送到蓝色位置。,1,0.027443,0.000593
+1143,flow,scara,381,381,test,0,把零件送到黄色位置。,0,0.119824,0.045004
+1144,flow,scara,382,382,test,3,Move it to the red slot.,3,0.073453,0.018236
+1145,flow,scara,382,382,test,2,Move it to the green slot.,0,0.154959,0.099984
+1146,flow,scara,382,382,test,1,Move it to the blue slot.,1,0.102338,0.07366
+1147,flow,scara,382,382,test,0,Move it to the yellow slot.,0,0.158035,0.023184
+1148,flow,scara,383,383,test,3,把零件送到红色位置。,3,0.029261,0.021168
+1149,flow,scara,383,383,test,2,把零件送到绿色位置。,2,0.030457,0.031599
+1150,flow,scara,383,383,test,1,把零件送到蓝色位置。,1,0.022475,0.00596
+1151,flow,scara,383,383,test,0,把零件送到黄色位置。,0,0.05095,0.025059
+1152,flow,scara,384,384,shift,0,把零件送到红色位置。,0,0.037188,0.001292
+1153,flow,scara,384,384,shift,3,把零件送到绿色位置。,3,0.061741,0.019594
+1154,flow,scara,384,384,shift,2,把零件送到蓝色位置。,2,0.050069,0.052597
+1155,flow,scara,384,384,shift,1,把零件送到黄色位置。,1,0.031066,0.042143
+1156,flow,scara,385,385,shift,0,Move it to the red slot.,0,0.04519,0.068397
+1157,flow,scara,385,385,shift,3,Move it to the green slot.,3,0.087166,0.007657
+1158,flow,scara,385,385,shift,2,Move it to the blue slot.,2,0.036873,0.00231
+1159,flow,scara,385,385,shift,1,Move it to the yellow slot.,1,0.0122,0.048776
+1160,flow,scara,386,386,shift,0,把零件送到红色位置。,1,0.047249,0.03573
+1161,flow,scara,386,386,shift,3,把零件送到绿色位置。,3,0.094121,0.048871
+1162,flow,scara,386,386,shift,2,把零件送到蓝色位置。,2,0.023771,0.049894
+1163,flow,scara,386,386,shift,1,把零件送到黄色位置。,1,0.104424,0.004614
+1164,flow,scara,387,387,shift,0,Move it to the red slot.,0,0.109985,0.013994
+1165,flow,scara,387,387,shift,3,Move it to the green slot.,3,0.085709,0.022181
+1166,flow,scara,387,387,shift,2,Move it to the blue slot.,2,0.084886,0.007929
+1167,flow,scara,387,387,shift,1,Move it to the yellow slot.,1,0.122493,0.047148
+1168,flow,scara,388,388,shift,0,把零件送到红色位置。,0,0.094291,0.045641
+1169,flow,scara,388,388,shift,3,把零件送到绿色位置。,3,0.040558,0.111665
+1170,flow,scara,388,388,shift,2,把零件送到蓝色位置。,2,0.056823,0.01562
+1171,flow,scara,388,388,shift,1,把零件送到黄色位置。,1,0.072115,0.002713
+1172,flow,scara,389,389,shift,0,Move it to the red slot.,0,0.045238,0.038778
+1173,flow,scara,389,389,shift,3,Move it to the green slot.,3,0.056312,0.007765
+1174,flow,scara,389,389,shift,2,Move it to the blue slot.,2,0.01917,0.016954
+1175,flow,scara,389,389,shift,1,Move it to the yellow slot.,1,0.040443,0.067845
+1176,flow,scara,390,390,shift,0,把零件送到红色位置。,0,0.06482,0.048177
+1177,flow,scara,390,390,shift,3,把零件送到绿色位置。,3,0.053185,0.052484
+1178,flow,scara,390,390,shift,2,把零件送到蓝色位置。,1,0.102175,0.002109
+1179,flow,scara,390,390,shift,1,把零件送到黄色位置。,1,0.029094,0.017518
+1180,flow,scara,391,391,shift,0,Move it to the red slot.,0,0.146969,0.043378
+1181,flow,scara,391,391,shift,3,Move it to the green slot.,3,0.0341,0.059602
+1182,flow,scara,391,391,shift,2,Move it to the blue slot.,2,0.049535,0.044433
+1183,flow,scara,391,391,shift,1,Move it to the yellow slot.,1,0.025339,0.084233
+1184,flow,scara,392,392,shift,1,Move it to the red slot.,1,0.045608,0.04046
+1185,flow,scara,392,392,shift,0,Move it to the green slot.,0,0.025759,0.057412
+1186,flow,scara,392,392,shift,3,Move it to the blue slot.,3,0.03723,0.031504
+1187,flow,scara,392,392,shift,2,Move it to the yellow slot.,2,0.104995,0.001488
+1188,flow,scara,393,393,shift,1,把零件送到红色位置。,1,0.132944,0.08006
+1189,flow,scara,393,393,shift,0,把零件送到绿色位置。,2,0.079578,0.025404
+1190,flow,scara,393,393,shift,3,把零件送到蓝色位置。,3,0.020193,0.025893
+1191,flow,scara,393,393,shift,2,把零件送到黄色位置。,2,0.019381,0.019028
+1192,flow,scara,394,394,shift,1,Move it to the red slot.,1,0.080966,0.059377
+1193,flow,scara,394,394,shift,0,Move it to the green slot.,0,0.069218,0.035393
+1194,flow,scara,394,394,shift,3,Move it to the blue slot.,3,0.059409,0.005093
+1195,flow,scara,394,394,shift,2,Move it to the yellow slot.,2,0.043864,0.03089
+1196,flow,scara,395,395,shift,1,把零件送到红色位置。,1,0.023582,0.031262
+1197,flow,scara,395,395,shift,0,把零件送到绿色位置。,0,0.106378,0.003762
+1198,flow,scara,395,395,shift,3,把零件送到蓝色位置。,3,0.036262,0.018655
+1199,flow,scara,395,395,shift,2,把零件送到黄色位置。,2,0.013552,0.057814
+1200,flow,scara,396,396,shift,1,Move it to the red slot.,1,0.097136,0.042957
+1201,flow,scara,396,396,shift,0,Move it to the green slot.,0,0.048567,0.051136
+1202,flow,scara,396,396,shift,3,Move it to the blue slot.,3,0.049371,0.049914
+1203,flow,scara,396,396,shift,2,Move it to the yellow slot.,2,0.05088,0.013
+1204,flow,scara,397,397,shift,1,把零件送到红色位置。,1,0.037636,0.011573
+1205,flow,scara,397,397,shift,0,把零件送到绿色位置。,0,0.048822,0.015392
+1206,flow,scara,397,397,shift,3,把零件送到蓝色位置。,3,0.051858,0.03423
+1207,flow,scara,397,397,shift,2,把零件送到黄色位置。,2,0.039945,0.028532
+1208,flow,scara,398,398,shift,1,Move it to the red slot.,1,0.050402,0.046152
+1209,flow,scara,398,398,shift,0,Move it to the green slot.,0,0.098697,0.043423
+1210,flow,scara,398,398,shift,3,Move it to the blue slot.,3,0.049705,0.014705
+1211,flow,scara,398,398,shift,2,Move it to the yellow slot.,2,0.034579,0.018533
+1212,flow,scara,399,399,shift,1,把零件送到红色位置。,1,0.079934,0.048391
+1213,flow,scara,399,399,shift,0,把零件送到绿色位置。,0,0.023325,0.026396
+1214,flow,scara,399,399,shift,3,把零件送到蓝色位置。,2,0.036687,0.066932
+1215,flow,scara,399,399,shift,2,把零件送到黄色位置。,2,0.038333,0.026614
+1216,flow,scara,400,400,shift,2,把零件送到红色位置。,2,0.009094,0.075804
+1217,flow,scara,400,400,shift,1,把零件送到绿色位置。,1,0.042998,0.022023
+1218,flow,scara,400,400,shift,0,把零件送到蓝色位置。,0,0.112541,0.005164
+1219,flow,scara,400,400,shift,3,把零件送到黄色位置。,3,0.045193,0.000967
+1220,flow,scara,401,401,shift,2,Move it to the red slot.,2,0.042135,0.052331
+1221,flow,scara,401,401,shift,1,Move it to the green slot.,1,0.091313,0.018037
+1222,flow,scara,401,401,shift,0,Move it to the blue slot.,0,0.070913,0.013825
+1223,flow,scara,401,401,shift,3,Move it to the yellow slot.,3,0.042315,0.014289
+1224,flow,scara,402,402,shift,2,把零件送到红色位置。,2,0.006643,0.021091
+1225,flow,scara,402,402,shift,1,把零件送到绿色位置。,2,0.106911,0.002176
+1226,flow,scara,402,402,shift,0,把零件送到蓝色位置。,0,0.089769,0.00486
+1227,flow,scara,402,402,shift,3,把零件送到黄色位置。,3,0.020361,0.109945
+1228,flow,scara,403,403,shift,2,Move it to the red slot.,2,0.053581,0.057762
+1229,flow,scara,403,403,shift,1,Move it to the green slot.,1,0.08025,0.010895
+1230,flow,scara,403,403,shift,0,Move it to the blue slot.,0,0.078183,0.00333
+1231,flow,scara,403,403,shift,3,Move it to the yellow slot.,3,0.061367,0.025556
+1232,flow,scara,404,404,shift,2,把零件送到红色位置。,2,0.060194,0.032169
+1233,flow,scara,404,404,shift,1,把零件送到绿色位置。,1,0.039177,0.025987
+1234,flow,scara,404,404,shift,0,把零件送到蓝色位置。,0,0.093625,0.026621
+1235,flow,scara,404,404,shift,3,把零件送到黄色位置。,3,0.030049,0.048831
+1236,flow,scara,405,405,shift,2,Move it to the red slot.,2,0.034701,0.000788
+1237,flow,scara,405,405,shift,1,Move it to the green slot.,1,0.108481,0.017415
+1238,flow,scara,405,405,shift,0,Move it to the blue slot.,0,0.042848,0.022294
+1239,flow,scara,405,405,shift,3,Move it to the yellow slot.,3,0.017171,0.043651
+1240,flow,scara,406,406,shift,2,把零件送到红色位置。,2,0.051162,0.030292
+1241,flow,scara,406,406,shift,1,把零件送到绿色位置。,1,0.033545,0.0273
+1242,flow,scara,406,406,shift,0,把零件送到蓝色位置。,0,0.046135,0.001118
+1243,flow,scara,406,406,shift,3,把零件送到黄色位置。,3,0.019203,0.018579
+1244,flow,scara,407,407,shift,2,Move it to the red slot.,2,0.046663,0.018922
+1245,flow,scara,407,407,shift,1,Move it to the green slot.,1,0.054171,0.005442
+1246,flow,scara,407,407,shift,0,Move it to the blue slot.,0,0.083381,0.036581
+1247,flow,scara,407,407,shift,3,Move it to the yellow slot.,3,0.082853,0.000788
+1248,flow,scara,408,408,shift,3,Move it to the red slot.,3,0.03024,0.03682
+1249,flow,scara,408,408,shift,2,Move it to the green slot.,2,0.047201,0.005269
+1250,flow,scara,408,408,shift,1,Move it to the blue slot.,1,0.108641,0.030127
+1251,flow,scara,408,408,shift,0,Move it to the yellow slot.,0,0.065969,0.060849
+1252,flow,scara,409,409,shift,3,把零件送到红色位置。,3,0.02166,0.022006
+1253,flow,scara,409,409,shift,2,把零件送到绿色位置。,2,0.019512,0.036456
+1254,flow,scara,409,409,shift,1,把零件送到蓝色位置。,1,0.072382,0.029245
+1255,flow,scara,409,409,shift,0,把零件送到黄色位置。,0,0.029104,0.040984
+1256,flow,scara,410,410,shift,3,Move it to the red slot.,3,0.030694,0.034475
+1257,flow,scara,410,410,shift,2,Move it to the green slot.,2,0.016604,0.02607
+1258,flow,scara,410,410,shift,1,Move it to the blue slot.,1,0.036255,0.058266
+1259,flow,scara,410,410,shift,0,Move it to the yellow slot.,0,0.03132,0.097476
+1260,flow,scara,411,411,shift,3,把零件送到红色位置。,3,0.032844,0.02336
+1261,flow,scara,411,411,shift,2,把零件送到绿色位置。,2,0.036389,0.031216
+1262,flow,scara,411,411,shift,1,把零件送到蓝色位置。,0,0.020375,0.034781
+1263,flow,scara,411,411,shift,0,把零件送到黄色位置。,0,0.078183,0.055449
+1264,flow,scara,412,412,shift,3,Move it to the red slot.,3,0.032139,0.026249
+1265,flow,scara,412,412,shift,2,Move it to the green slot.,2,0.016715,0.046296
+1266,flow,scara,412,412,shift,1,Move it to the blue slot.,1,0.014636,0.029483
+1267,flow,scara,412,412,shift,0,Move it to the yellow slot.,0,0.103633,0.002344
+1268,flow,scara,413,413,shift,3,把零件送到红色位置。,3,0.019443,0.034326
+1269,flow,scara,413,413,shift,2,把零件送到绿色位置。,2,0.084765,0.033268
+1270,flow,scara,413,413,shift,1,把零件送到蓝色位置。,1,0.09873,0.000158
+1271,flow,scara,413,413,shift,0,把零件送到黄色位置。,0,0.088214,0.117168
+1272,flow,scara,414,414,shift,3,Move it to the red slot.,3,0.05624,0.062139
+1273,flow,scara,414,414,shift,2,Move it to the green slot.,2,0.027508,0.065422
+1274,flow,scara,414,414,shift,1,Move it to the blue slot.,1,0.070608,0.017747
+1275,flow,scara,414,414,shift,0,Move it to the yellow slot.,0,0.065508,0.057225
+1276,flow,scara,415,415,shift,3,把零件送到红色位置。,3,0.053437,0.032747
+1277,flow,scara,415,415,shift,2,把零件送到绿色位置。,2,0.036591,0.027052
+1278,flow,scara,415,415,shift,1,把零件送到蓝色位置。,1,0.052376,0.007422
+1279,flow,scara,415,415,shift,0,把零件送到黄色位置。,0,0.116204,0.039827
+1280,flow,so101,416,352,test,0,把零件送到红色位置。,1,0.074291,0.002234
+1281,flow,so101,416,352,test,3,把零件送到绿色位置。,3,0.022488,0.016745
+1282,flow,so101,416,352,test,2,把零件送到蓝色位置。,2,0.040673,0.010308
+1283,flow,so101,416,352,test,1,把零件送到黄色位置。,1,0.095198,0.02025
+1284,flow,so101,417,353,test,0,Move it to the red slot.,0,0.05734,0.001798
+1285,flow,so101,417,353,test,3,Move it to the green slot.,3,0.055409,0.011116
+1286,flow,so101,417,353,test,2,Move it to the blue slot.,2,0.054808,0.021388
+1287,flow,so101,417,353,test,1,Move it to the yellow slot.,1,0.115501,0.000642
+1288,flow,so101,418,354,test,0,把零件送到红色位置。,1,0.022531,0.033411
+1289,flow,so101,418,354,test,3,把零件送到绿色位置。,3,0.048961,0.016133
+1290,flow,so101,418,354,test,2,把零件送到蓝色位置。,2,0.069602,0.025136
+1291,flow,so101,418,354,test,1,把零件送到黄色位置。,1,0.040409,0.013755
+1292,flow,so101,419,355,test,0,Move it to the red slot.,0,0.055155,0.051438
+1293,flow,so101,419,355,test,3,Move it to the green slot.,3,0.058692,0.024511
+1294,flow,so101,419,355,test,2,Move it to the blue slot.,2,0.031588,0.033728
+1295,flow,so101,419,355,test,1,Move it to the yellow slot.,1,0.066913,0.003332
+1296,flow,so101,420,356,test,0,把零件送到红色位置。,1,0.03607,0.031806
+1297,flow,so101,420,356,test,3,把零件送到绿色位置。,3,0.013707,0.113934
+1298,flow,so101,420,356,test,2,把零件送到蓝色位置。,1,0.027783,0.006947
+1299,flow,so101,420,356,test,1,把零件送到黄色位置。,1,0.027786,0.007835
+1300,flow,so101,421,357,test,0,Move it to the red slot.,0,0.015229,0.072074
+1301,flow,so101,421,357,test,3,Move it to the green slot.,3,0.103559,0.035072
+1302,flow,so101,421,357,test,2,Move it to the blue slot.,2,0.040289,0.02825
+1303,flow,so101,421,357,test,1,Move it to the yellow slot.,1,0.024315,0.000948
+1304,flow,so101,422,358,test,0,把零件送到红色位置。,1,0.065742,0.069033
+1305,flow,so101,422,358,test,3,把零件送到绿色位置。,3,0.035531,0.006412
+1306,flow,so101,422,358,test,2,把零件送到蓝色位置。,2,0.097814,0.020311
+1307,flow,so101,422,358,test,1,把零件送到黄色位置。,1,0.065624,0.01462
+1308,flow,so101,423,359,test,0,Move it to the red slot.,0,0.077194,0.101265
+1309,flow,so101,423,359,test,3,Move it to the green slot.,3,0.059789,0.007744
+1310,flow,so101,423,359,test,2,Move it to the blue slot.,2,0.048591,0.04453
+1311,flow,so101,423,359,test,1,Move it to the yellow slot.,1,0.108535,0.059146
+1312,flow,so101,424,360,test,1,Move it to the red slot.,1,0.010695,0.042308
+1313,flow,so101,424,360,test,0,Move it to the green slot.,0,0.061024,0.013015
+1314,flow,so101,424,360,test,3,Move it to the blue slot.,3,0.054737,0.027293
+1315,flow,so101,424,360,test,2,Move it to the yellow slot.,2,0.049079,0.010052
+1316,flow,so101,425,361,test,1,把零件送到红色位置。,1,0.074999,0.016338
+1317,flow,so101,425,361,test,0,把零件送到绿色位置。,0,0.012425,0.008721
+1318,flow,so101,425,361,test,3,把零件送到蓝色位置。,3,0.026981,0.044723
+1319,flow,so101,425,361,test,2,把零件送到黄色位置。,2,0.021555,0.019109
+1320,flow,so101,426,362,test,1,Move it to the red slot.,1,0.01757,0.005989
+1321,flow,so101,426,362,test,0,Move it to the green slot.,0,0.024532,0.028147
+1322,flow,so101,426,362,test,3,Move it to the blue slot.,3,0.072458,0.001784
+1323,flow,so101,426,362,test,2,Move it to the yellow slot.,2,0.05125,0.026305
+1324,flow,so101,427,363,test,1,把零件送到红色位置。,1,0.045063,0.015347
+1325,flow,so101,427,363,test,0,把零件送到绿色位置。,0,0.056056,0.000713
+1326,flow,so101,427,363,test,3,把零件送到蓝色位置。,3,0.071554,0.022808
+1327,flow,so101,427,363,test,2,把零件送到黄色位置。,2,0.020279,0.000356
+1328,flow,so101,428,364,test,1,Move it to the red slot.,1,0.034282,0.002118
+1329,flow,so101,428,364,test,0,Move it to the green slot.,0,0.038207,0.000214
+1330,flow,so101,428,364,test,3,Move it to the blue slot.,3,0.030841,0.019628
+1331,flow,so101,428,364,test,2,Move it to the yellow slot.,2,0.056079,0.02444
+1332,flow,so101,429,365,test,1,把零件送到红色位置。,1,0.030273,9.3e-05
+1333,flow,so101,429,365,test,0,把零件送到绿色位置。,0,0.025843,0.027443
+1334,flow,so101,429,365,test,3,把零件送到蓝色位置。,3,0.029305,0.017656
+1335,flow,so101,429,365,test,2,把零件送到黄色位置。,2,0.039155,0.018123
+1336,flow,so101,430,366,test,1,Move it to the red slot.,1,0.040358,0.035912
+1337,flow,so101,430,366,test,0,Move it to the green slot.,0,0.053273,0.0106
+1338,flow,so101,430,366,test,3,Move it to the blue slot.,3,0.058361,0.019515
+1339,flow,so101,430,366,test,2,Move it to the yellow slot.,2,0.038906,0.030968
+1340,flow,so101,431,367,test,1,把零件送到红色位置。,1,0.113582,0.076173
+1341,flow,so101,431,367,test,0,把零件送到绿色位置。,0,0.029031,0.001817
+1342,flow,so101,431,367,test,3,把零件送到蓝色位置。,3,0.06638,0.080427
+1343,flow,so101,431,367,test,2,把零件送到黄色位置。,2,0.047933,0.002365
+1344,flow,so101,432,368,test,2,把零件送到红色位置。,2,0.015752,0.015137
+1345,flow,so101,432,368,test,1,把零件送到绿色位置。,1,0.070334,0.012306
+1346,flow,so101,432,368,test,0,把零件送到蓝色位置。,0,0.074203,0.01465
+1347,flow,so101,432,368,test,3,把零件送到黄色位置。,3,0.037958,0.032283
+1348,flow,so101,433,369,test,2,Move it to the red slot.,2,0.083782,0.086806
+1349,flow,so101,433,369,test,1,Move it to the green slot.,1,0.054268,0.003433
+1350,flow,so101,433,369,test,0,Move it to the blue slot.,0,0.008824,0.031594
+1351,flow,so101,433,369,test,3,Move it to the yellow slot.,3,0.055409,0.011667
+1352,flow,so101,434,370,test,2,把零件送到红色位置。,2,0.023372,0.033067
+1353,flow,so101,434,370,test,1,把零件送到绿色位置。,1,0.016546,0.005214
+1354,flow,so101,434,370,test,0,把零件送到蓝色位置。,0,0.016106,0.016881
+1355,flow,so101,434,370,test,3,把零件送到黄色位置。,3,0.025479,0.004755
+1356,flow,so101,435,371,test,2,Move it to the red slot.,2,0.025496,0.039331
+1357,flow,so101,435,371,test,1,Move it to the green slot.,1,0.105885,0.009872
+1358,flow,so101,435,371,test,0,Move it to the blue slot.,0,0.036016,0.011441
+1359,flow,so101,435,371,test,3,Move it to the yellow slot.,3,0.101404,0.012823
+1360,flow,so101,436,372,test,2,把零件送到红色位置。,2,0.033781,0.025642
+1361,flow,so101,436,372,test,1,把零件送到绿色位置。,1,0.018402,0.026566
+1362,flow,so101,436,372,test,0,把零件送到蓝色位置。,1,0.011197,0.050419
+1363,flow,so101,436,372,test,3,把零件送到黄色位置。,3,0.035831,0.034578
+1364,flow,so101,437,373,test,2,Move it to the red slot.,2,0.069302,0.019643
+1365,flow,so101,437,373,test,1,Move it to the green slot.,1,0.086681,0.046594
+1366,flow,so101,437,373,test,0,Move it to the blue slot.,0,0.062348,0.00648
+1367,flow,so101,437,373,test,3,Move it to the yellow slot.,3,0.057473,0.043575
+1368,flow,so101,438,374,test,2,把零件送到红色位置。,2,0.034749,0.08538
+1369,flow,so101,438,374,test,1,把零件送到绿色位置。,1,0.051847,0.011319
+1370,flow,so101,438,374,test,0,把零件送到蓝色位置。,0,0.040582,0.04998
+1371,flow,so101,438,374,test,3,把零件送到黄色位置。,3,0.027065,0.000331
+1372,flow,so101,439,375,test,2,Move it to the red slot.,2,0.050018,0.014345
+1373,flow,so101,439,375,test,1,Move it to the green slot.,1,0.058244,0.034595
+1374,flow,so101,439,375,test,0,Move it to the blue slot.,0,0.042658,0.004233
+1375,flow,so101,439,375,test,3,Move it to the yellow slot.,3,0.040739,0.032644
+1376,flow,so101,440,376,test,3,Move it to the red slot.,3,0.05732,0.00046
+1377,flow,so101,440,376,test,2,Move it to the green slot.,2,0.036108,0.026895
+1378,flow,so101,440,376,test,1,Move it to the blue slot.,1,0.032234,0.052914
+1379,flow,so101,440,376,test,0,Move it to the yellow slot.,0,0.053456,0.005291
+1380,flow,so101,441,377,test,3,把零件送到红色位置。,3,0.08424,0.020324
+1381,flow,so101,441,377,test,2,把零件送到绿色位置。,2,0.046277,0.004405
+1382,flow,so101,441,377,test,1,把零件送到蓝色位置。,1,0.139701,0.062356
+1383,flow,so101,441,377,test,0,把零件送到黄色位置。,0,0.050146,0.002009
+1384,flow,so101,442,378,test,3,Move it to the red slot.,3,0.032274,0.035763
+1385,flow,so101,442,378,test,2,Move it to the green slot.,2,0.010456,0.063145
+1386,flow,so101,442,378,test,1,Move it to the blue slot.,1,0.042446,0.018824
+1387,flow,so101,442,378,test,0,Move it to the yellow slot.,0,0.059787,0.018512
+1388,flow,so101,443,379,test,3,把零件送到红色位置。,1,0.077134,0.001679
+1389,flow,so101,443,379,test,2,把零件送到绿色位置。,2,0.049056,0.040988
+1390,flow,so101,443,379,test,1,把零件送到蓝色位置。,1,0.033739,0.008415
+1391,flow,so101,443,379,test,0,把零件送到黄色位置。,0,0.037594,0.024771
+1392,flow,so101,444,380,test,3,Move it to the red slot.,3,0.045359,0.032061
+1393,flow,so101,444,380,test,2,Move it to the green slot.,2,0.091906,0.009709
+1394,flow,so101,444,380,test,1,Move it to the blue slot.,1,0.051072,0.008496
+1395,flow,so101,444,380,test,0,Move it to the yellow slot.,0,0.083765,0.026859
+1396,flow,so101,445,381,test,3,把零件送到红色位置。,3,0.048142,0.018212
+1397,flow,so101,445,381,test,2,把零件送到绿色位置。,2,0.018657,0.006174
+1398,flow,so101,445,381,test,1,把零件送到蓝色位置。,1,0.027368,0.000668
+1399,flow,so101,445,381,test,0,把零件送到黄色位置。,0,0.119599,0.047053
+1400,flow,so101,446,382,test,3,Move it to the red slot.,3,0.073476,0.018225
+1401,flow,so101,446,382,test,2,Move it to the green slot.,2,0.073516,0.094771
+1402,flow,so101,446,382,test,1,Move it to the blue slot.,1,0.102339,0.073334
+1403,flow,so101,446,382,test,0,Move it to the yellow slot.,0,0.158672,0.022584
+1404,flow,so101,447,383,test,3,把零件送到红色位置。,1,0.02866,0.013196
+1405,flow,so101,447,383,test,2,把零件送到绿色位置。,2,0.029905,0.030571
+1406,flow,so101,447,383,test,1,把零件送到蓝色位置。,1,0.022223,0.006023
+1407,flow,so101,447,383,test,0,把零件送到黄色位置。,0,0.050949,0.025422
+1408,flow,so101,448,384,shift,0,把零件送到红色位置。,1,0.017501,0.005984
+1409,flow,so101,448,384,shift,3,把零件送到绿色位置。,3,0.061739,0.019588
+1410,flow,so101,448,384,shift,2,把零件送到蓝色位置。,1,0.030669,0.084239
+1411,flow,so101,448,384,shift,1,把零件送到黄色位置。,1,0.030931,0.041835
+1412,flow,so101,449,385,shift,0,Move it to the red slot.,0,0.045247,0.068406
+1413,flow,so101,449,385,shift,3,Move it to the green slot.,3,0.087187,0.0077
+1414,flow,so101,449,385,shift,2,Move it to the blue slot.,2,0.033504,0.004459
+1415,flow,so101,449,385,shift,1,Move it to the yellow slot.,1,0.012608,0.049019
+1416,flow,so101,450,386,shift,0,把零件送到红色位置。,1,0.047111,0.035218
+1417,flow,so101,450,386,shift,3,把零件送到绿色位置。,3,0.094116,0.04887
+1418,flow,so101,450,386,shift,2,把零件送到蓝色位置。,2,0.025575,0.048552
+1419,flow,so101,450,386,shift,1,把零件送到黄色位置。,1,0.103976,0.003937
+1420,flow,so101,451,387,shift,0,Move it to the red slot.,0,0.109755,0.013668
+1421,flow,so101,451,387,shift,3,Move it to the green slot.,3,0.085713,0.02216
+1422,flow,so101,451,387,shift,2,Move it to the blue slot.,2,0.085203,0.009515
+1423,flow,so101,451,387,shift,1,Move it to the yellow slot.,1,0.122336,0.046695
+1424,flow,so101,452,388,shift,0,把零件送到红色位置。,1,0.090374,0.032236
+1425,flow,so101,452,388,shift,3,把零件送到绿色位置。,3,0.040571,0.111638
+1426,flow,so101,452,388,shift,2,把零件送到蓝色位置。,1,0.02805,0.026086
+1427,flow,so101,452,388,shift,1,把零件送到黄色位置。,3,0.022863,0.017399
+1428,flow,so101,453,389,shift,0,Move it to the red slot.,0,0.045007,0.038664
+1429,flow,so101,453,389,shift,3,Move it to the green slot.,3,0.056257,0.007756
+1430,flow,so101,453,389,shift,2,Move it to the blue slot.,2,0.019888,0.017416
+1431,flow,so101,453,389,shift,1,Move it to the yellow slot.,1,0.040363,0.067344
+1432,flow,so101,454,390,shift,0,把零件送到红色位置。,1,0.045539,0.0579
+1433,flow,so101,454,390,shift,3,把零件送到绿色位置。,3,0.053211,0.052461
+1434,flow,so101,454,390,shift,2,把零件送到蓝色位置。,1,0.101133,0.000506
+1435,flow,so101,454,390,shift,1,把零件送到黄色位置。,1,0.028454,0.017056
+1436,flow,so101,455,391,shift,0,Move it to the red slot.,0,0.147104,0.043783
+1437,flow,so101,455,391,shift,3,Move it to the green slot.,3,0.034112,0.059589
+1438,flow,so101,455,391,shift,2,Move it to the blue slot.,2,0.050781,0.045643
+1439,flow,so101,455,391,shift,1,Move it to the yellow slot.,1,0.02477,0.082799
+1440,flow,so101,456,392,shift,1,Move it to the red slot.,1,0.045395,0.039498
+1441,flow,so101,456,392,shift,0,Move it to the green slot.,0,0.02514,0.057445
+1442,flow,so101,456,392,shift,3,Move it to the blue slot.,3,0.037223,0.031488
+1443,flow,so101,456,392,shift,2,Move it to the yellow slot.,2,0.103213,0.000673
+1444,flow,so101,457,393,shift,1,把零件送到红色位置。,3,0.055468,0.066644
+1445,flow,so101,457,393,shift,0,把零件送到绿色位置。,2,0.079606,0.024889
+1446,flow,so101,457,393,shift,3,把零件送到蓝色位置。,3,0.020174,0.025855
+1447,flow,so101,457,393,shift,2,把零件送到黄色位置。,2,0.019946,0.018761
+1448,flow,so101,458,394,shift,1,Move it to the red slot.,1,0.08035,0.058102
+1449,flow,so101,458,394,shift,0,Move it to the green slot.,0,0.068362,0.034609
+1450,flow,so101,458,394,shift,3,Move it to the blue slot.,3,0.059406,0.005058
+1451,flow,so101,458,394,shift,2,Move it to the yellow slot.,2,0.043587,0.029833
+1452,flow,so101,459,395,shift,1,把零件送到红色位置。,1,0.023023,0.030193
+1453,flow,so101,459,395,shift,0,把零件送到绿色位置。,0,0.106151,0.003864
+1454,flow,so101,459,395,shift,3,把零件送到蓝色位置。,3,0.036228,0.018592
+1455,flow,so101,459,395,shift,2,把零件送到黄色位置。,2,0.013795,0.053938
+1456,flow,so101,460,396,shift,1,Move it to the red slot.,1,0.09711,0.043303
+1457,flow,so101,460,396,shift,0,Move it to the green slot.,0,0.048683,0.051363
+1458,flow,so101,460,396,shift,3,Move it to the blue slot.,3,0.049367,0.049908
+1459,flow,so101,460,396,shift,2,Move it to the yellow slot.,2,0.048858,0.011526
+1460,flow,so101,461,397,shift,1,把零件送到红色位置。,1,0.037825,0.011031
+1461,flow,so101,461,397,shift,0,把零件送到绿色位置。,0,0.048935,0.016082
+1462,flow,so101,461,397,shift,3,把零件送到蓝色位置。,3,0.051838,0.034181
+1463,flow,so101,461,397,shift,2,把零件送到黄色位置。,2,0.036354,0.028136
+1464,flow,so101,462,398,shift,1,Move it to the red slot.,1,0.049131,0.04402
+1465,flow,so101,462,398,shift,0,Move it to the green slot.,0,0.099158,0.044258
+1466,flow,so101,462,398,shift,3,Move it to the blue slot.,3,0.049692,0.014685
+1467,flow,so101,462,398,shift,2,Move it to the yellow slot.,2,0.035034,0.016518
+1468,flow,so101,463,399,shift,1,把零件送到红色位置。,1,0.079367,0.047499
+1469,flow,so101,463,399,shift,0,把零件送到绿色位置。,1,0.057928,0.006975
+1470,flow,so101,463,399,shift,3,把零件送到蓝色位置。,3,0.013671,0.063816
+1471,flow,so101,463,399,shift,2,把零件送到黄色位置。,2,0.037992,0.025617
+1472,flow,so101,464,400,shift,2,把零件送到红色位置。,2,0.009523,0.074951
+1473,flow,so101,464,400,shift,1,把零件送到绿色位置。,1,0.042078,0.020598
+1474,flow,so101,464,400,shift,0,把零件送到蓝色位置。,1,0.066987,0.001661
+1475,flow,so101,464,400,shift,3,把零件送到黄色位置。,3,0.045196,0.000986
+1476,flow,so101,465,401,shift,2,Move it to the red slot.,2,0.041619,0.052222
+1477,flow,so101,465,401,shift,1,Move it to the green slot.,1,0.092086,0.018372
+1478,flow,so101,465,401,shift,0,Move it to the blue slot.,0,0.071537,0.014456
+1479,flow,so101,465,401,shift,3,Move it to the yellow slot.,3,0.042323,0.014271
+1480,flow,so101,466,402,shift,2,把零件送到红色位置。,2,0.006492,0.022377
+1481,flow,so101,466,402,shift,1,把零件送到绿色位置。,1,0.084872,0.002488
+1482,flow,so101,466,402,shift,0,把零件送到蓝色位置。,1,0.044467,0.034457
+1483,flow,so101,466,402,shift,3,把零件送到黄色位置。,3,0.020354,0.109936
+1484,flow,so101,467,403,shift,2,Move it to the red slot.,2,0.053628,0.054293
+1485,flow,so101,467,403,shift,1,Move it to the green slot.,1,0.078226,0.012919
+1486,flow,so101,467,403,shift,0,Move it to the blue slot.,0,0.078773,0.003117
+1487,flow,so101,467,403,shift,3,Move it to the yellow slot.,3,0.061381,0.025565
+1488,flow,so101,468,404,shift,2,把零件送到红色位置。,2,0.055656,0.032044
+1489,flow,so101,468,404,shift,1,把零件送到绿色位置。,1,0.038415,0.025608
+1490,flow,so101,468,404,shift,0,把零件送到蓝色位置。,0,0.09339,0.026941
+1491,flow,so101,468,404,shift,3,把零件送到黄色位置。,3,0.03004,0.048831
+1492,flow,so101,469,405,shift,2,Move it to the red slot.,2,0.034944,0.000994
+1493,flow,so101,469,405,shift,1,Move it to the green slot.,1,0.107559,0.016297
+1494,flow,so101,469,405,shift,0,Move it to the blue slot.,0,0.042759,0.022375
+1495,flow,so101,469,405,shift,3,Move it to the yellow slot.,3,0.017178,0.043621
+1496,flow,so101,470,406,shift,2,把零件送到红色位置。,2,0.045818,0.028803
+1497,flow,so101,470,406,shift,1,把零件送到绿色位置。,1,0.03298,0.026364
+1498,flow,so101,470,406,shift,0,把零件送到蓝色位置。,1,0.011363,0.01674
+1499,flow,so101,470,406,shift,3,把零件送到黄色位置。,3,0.019218,0.018593
+1500,flow,so101,471,407,shift,2,Move it to the red slot.,2,0.042061,0.016766
+1501,flow,so101,471,407,shift,1,Move it to the green slot.,1,0.053266,0.006072
+1502,flow,so101,471,407,shift,0,Move it to the blue slot.,0,0.083363,0.036701
+1503,flow,so101,471,407,shift,3,Move it to the yellow slot.,3,0.082869,0.000776
+1504,flow,so101,472,408,shift,3,Move it to the red slot.,3,0.030252,0.036815
+1505,flow,so101,472,408,shift,2,Move it to the green slot.,2,0.048275,0.006782
+1506,flow,so101,472,408,shift,1,Move it to the blue slot.,1,0.107989,0.029121
+1507,flow,so101,472,408,shift,0,Move it to the yellow slot.,0,0.065912,0.06068
+1508,flow,so101,473,409,shift,3,把零件送到红色位置。,3,0.021652,0.022013
+1509,flow,so101,473,409,shift,2,把零件送到绿色位置。,2,0.016821,0.035777
+1510,flow,so101,473,409,shift,1,把零件送到蓝色位置。,1,0.072315,0.029119
+1511,flow,so101,473,409,shift,0,把零件送到黄色位置。,0,0.028839,0.041417
+1512,flow,so101,474,410,shift,3,Move it to the red slot.,3,0.030689,0.034477
+1513,flow,so101,474,410,shift,2,Move it to the green slot.,2,0.015945,0.026281
+1514,flow,so101,474,410,shift,1,Move it to the blue slot.,1,0.036318,0.058517
+1515,flow,so101,474,410,shift,0,Move it to the yellow slot.,0,0.034119,0.096284
+1516,flow,so101,475,411,shift,3,把零件送到红色位置。,3,0.032843,0.023364
+1517,flow,so101,475,411,shift,2,把零件送到绿色位置。,2,0.03711,0.03026
+1518,flow,so101,475,411,shift,1,把零件送到蓝色位置。,1,0.024681,0.032588
+1519,flow,so101,475,411,shift,0,把零件送到黄色位置。,0,0.076926,0.054242
+1520,flow,so101,476,412,shift,3,Move it to the red slot.,3,0.032143,0.026253
+1521,flow,so101,476,412,shift,2,Move it to the green slot.,2,0.017412,0.045022
+1522,flow,so101,476,412,shift,1,Move it to the blue slot.,1,0.014736,0.029582
+1523,flow,so101,476,412,shift,0,Move it to the yellow slot.,0,0.10479,0.002765
+1524,flow,so101,477,413,shift,3,把零件送到红色位置。,3,0.019452,0.03432
+1525,flow,so101,477,413,shift,2,把零件送到绿色位置。,2,0.08534,0.031181
+1526,flow,so101,477,413,shift,1,把零件送到蓝色位置。,1,0.098427,0.000203
+1527,flow,so101,477,413,shift,0,把零件送到黄色位置。,0,0.08817,0.116697
+1528,flow,so101,478,414,shift,3,Move it to the red slot.,3,0.056232,0.062146
+1529,flow,so101,478,414,shift,2,Move it to the green slot.,2,0.027555,0.06534
+1530,flow,so101,478,414,shift,1,Move it to the blue slot.,1,0.070863,0.018191
+1531,flow,so101,478,414,shift,0,Move it to the yellow slot.,0,0.065673,0.057655
+1532,flow,so101,479,415,shift,3,把零件送到红色位置。,3,0.053445,0.032726
+1533,flow,so101,479,415,shift,2,把零件送到绿色位置。,2,0.035829,0.027678
+1534,flow,so101,479,415,shift,1,把零件送到蓝色位置。,1,0.051689,0.00787
+1535,flow,so101,479,415,shift,0,把零件送到黄色位置。,0,0.116194,0.039825
+1536,flow2,scara,352,352,test,0,把零件送到红色位置。,0,0.152837,0.045837
+1537,flow2,scara,352,352,test,3,把零件送到绿色位置。,3,0.109761,0.006041
+1538,flow2,scara,352,352,test,2,把零件送到蓝色位置。,2,0.097269,0.087906
+1539,flow2,scara,352,352,test,1,把零件送到黄色位置。,1,0.293867,0.092242
+1540,flow2,scara,353,353,test,0,Move it to the red slot.,0,0.149457,0.015183
+1541,flow2,scara,353,353,test,3,Move it to the green slot.,3,0.204218,0.052352
+1542,flow2,scara,353,353,test,2,Move it to the blue slot.,2,0.240692,0.081241
+1543,flow2,scara,353,353,test,1,Move it to the yellow slot.,1,0.053514,0.038775
+1544,flow2,scara,354,354,test,0,把零件送到红色位置。,0,0.256341,0.022344
+1545,flow2,scara,354,354,test,3,把零件送到绿色位置。,3,0.067776,0.079764
+1546,flow2,scara,354,354,test,2,把零件送到蓝色位置。,2,0.06783,0.04101
+1547,flow2,scara,354,354,test,1,把零件送到黄色位置。,1,0.150196,0.031526
+1548,flow2,scara,355,355,test,0,Move it to the red slot.,0,0.111365,0.026658
+1549,flow2,scara,355,355,test,3,Move it to the green slot.,3,0.116293,0.045347
+1550,flow2,scara,355,355,test,2,Move it to the blue slot.,2,0.182751,0.011695
+1551,flow2,scara,355,355,test,1,Move it to the yellow slot.,1,0.177254,0.139772
+1552,flow2,scara,356,356,test,0,把零件送到红色位置。,0,0.040201,0.019888
+1553,flow2,scara,356,356,test,3,把零件送到绿色位置。,3,0.043399,0.10122
+1554,flow2,scara,356,356,test,2,把零件送到蓝色位置。,1,0.037955,0.056259
+1555,flow2,scara,356,356,test,1,把零件送到黄色位置。,1,0.107999,0.064498
+1556,flow2,scara,357,357,test,0,Move it to the red slot.,0,0.05924,0.07136
+1557,flow2,scara,357,357,test,3,Move it to the green slot.,3,0.024063,0.007431
+1558,flow2,scara,357,357,test,2,Move it to the blue slot.,2,0.051541,0.041679
+1559,flow2,scara,357,357,test,1,Move it to the yellow slot.,1,0.088991,0.002207
+1560,flow2,scara,358,358,test,0,把零件送到红色位置。,0,0.09563,0.004012
+1561,flow2,scara,358,358,test,3,把零件送到绿色位置。,3,0.101999,0.141889
+1562,flow2,scara,358,358,test,2,把零件送到蓝色位置。,2,0.29824,0.176597
+1563,flow2,scara,358,358,test,1,把零件送到黄色位置。,1,0.126885,0.031571
+1564,flow2,scara,359,359,test,0,Move it to the red slot.,0,0.058665,0.099734
+1565,flow2,scara,359,359,test,3,Move it to the green slot.,3,0.03874,0.004354
+1566,flow2,scara,359,359,test,2,Move it to the blue slot.,2,0.12597,0.078161
+1567,flow2,scara,359,359,test,1,Move it to the yellow slot.,1,0.081249,0.113185
+1568,flow2,scara,360,360,test,1,Move it to the red slot.,1,0.063835,0.119844
+1569,flow2,scara,360,360,test,0,Move it to the green slot.,0,0.274835,0.087246
+1570,flow2,scara,360,360,test,3,Move it to the blue slot.,3,0.024433,0.021051
+1571,flow2,scara,360,360,test,2,Move it to the yellow slot.,2,0.083874,0.12022
+1572,flow2,scara,361,361,test,1,把零件送到红色位置。,1,0.282673,0.072719
+1573,flow2,scara,361,361,test,0,把零件送到绿色位置。,0,0.20306,0.314945
+1574,flow2,scara,361,361,test,3,把零件送到蓝色位置。,3,0.066407,0.053612
+1575,flow2,scara,361,361,test,2,把零件送到黄色位置。,2,0.110163,0.155382
+1576,flow2,scara,362,362,test,1,Move it to the red slot.,1,0.293515,0.019404
+1577,flow2,scara,362,362,test,0,Move it to the green slot.,0,0.059048,0.000574
+1578,flow2,scara,362,362,test,3,Move it to the blue slot.,3,0.329329,0.181318
+1579,flow2,scara,362,362,test,2,Move it to the yellow slot.,2,0.270267,0.14389
+1580,flow2,scara,363,363,test,1,把零件送到红色位置。,1,0.104771,0.046866
+1581,flow2,scara,363,363,test,0,把零件送到绿色位置。,0,0.13821,0.059905
+1582,flow2,scara,363,363,test,3,把零件送到蓝色位置。,3,0.109322,0.114639
+1583,flow2,scara,363,363,test,2,把零件送到黄色位置。,2,0.054178,0.093129
+1584,flow2,scara,364,364,test,1,Move it to the red slot.,1,0.082448,0.06562
+1585,flow2,scara,364,364,test,0,Move it to the green slot.,0,0.170455,0.111525
+1586,flow2,scara,364,364,test,3,Move it to the blue slot.,3,0.12629,0.011991
+1587,flow2,scara,364,364,test,2,Move it to the yellow slot.,2,0.036987,0.093517
+1588,flow2,scara,365,365,test,1,把零件送到红色位置。,1,0.113542,0.08515
+1589,flow2,scara,365,365,test,0,把零件送到绿色位置。,2,0.122778,0.207724
+1590,flow2,scara,365,365,test,3,把零件送到蓝色位置。,3,0.212217,0.096597
+1591,flow2,scara,365,365,test,2,把零件送到黄色位置。,2,0.106736,0.003965
+1592,flow2,scara,366,366,test,1,Move it to the red slot.,1,0.049796,0.042192
+1593,flow2,scara,366,366,test,0,Move it to the green slot.,0,0.141417,0.052463
+1594,flow2,scara,366,366,test,3,Move it to the blue slot.,3,0.207565,0.113169
+1595,flow2,scara,366,366,test,2,Move it to the yellow slot.,2,0.378771,0.349487
+1596,flow2,scara,367,367,test,1,把零件送到红色位置。,1,0.314952,0.181812
+1597,flow2,scara,367,367,test,0,把零件送到绿色位置。,0,0.092159,0.067579
+1598,flow2,scara,367,367,test,3,把零件送到蓝色位置。,3,0.035742,0.038917
+1599,flow2,scara,367,367,test,2,把零件送到黄色位置。,2,0.041482,0.063311
+1600,flow2,scara,368,368,test,2,把零件送到红色位置。,2,0.131161,0.062963
+1601,flow2,scara,368,368,test,1,把零件送到绿色位置。,1,0.092893,0.065475
+1602,flow2,scara,368,368,test,0,把零件送到蓝色位置。,0,0.151753,0.038112
+1603,flow2,scara,368,368,test,3,把零件送到黄色位置。,3,0.455811,0.173155
+1604,flow2,scara,369,369,test,2,Move it to the red slot.,2,0.097517,0.032534
+1605,flow2,scara,369,369,test,1,Move it to the green slot.,1,0.151264,0.007558
+1606,flow2,scara,369,369,test,0,Move it to the blue slot.,0,0.036248,0.015316
+1607,flow2,scara,369,369,test,3,Move it to the yellow slot.,3,0.203053,0.009575
+1608,flow2,scara,370,370,test,2,把零件送到红色位置。,2,0.28785,0.167726
+1609,flow2,scara,370,370,test,1,把零件送到绿色位置。,1,0.07349,0.156528
+1610,flow2,scara,370,370,test,0,把零件送到蓝色位置。,0,0.17522,0.121901
+1611,flow2,scara,370,370,test,3,把零件送到黄色位置。,3,0.121246,0.092176
+1612,flow2,scara,371,371,test,2,Move it to the red slot.,2,0.08301,0.107679
+1613,flow2,scara,371,371,test,1,Move it to the green slot.,1,0.284367,0.136287
+1614,flow2,scara,371,371,test,0,Move it to the blue slot.,0,0.13115,0.033311
+1615,flow2,scara,371,371,test,3,Move it to the yellow slot.,3,0.041158,0.057157
+1616,flow2,scara,372,372,test,2,把零件送到红色位置。,2,0.05049,0.075471
+1617,flow2,scara,372,372,test,1,把零件送到绿色位置。,1,0.25207,0.008135
+1618,flow2,scara,372,372,test,0,把零件送到蓝色位置。,0,0.112834,0.196729
+1619,flow2,scara,372,372,test,3,把零件送到黄色位置。,3,0.116188,0.089849
+1620,flow2,scara,373,373,test,2,Move it to the red slot.,2,0.098992,0.024171
+1621,flow2,scara,373,373,test,1,Move it to the green slot.,1,0.062211,0.024972
+1622,flow2,scara,373,373,test,0,Move it to the blue slot.,0,0.105765,0.093614
+1623,flow2,scara,373,373,test,3,Move it to the yellow slot.,3,0.025457,0.110923
+1624,flow2,scara,374,374,test,2,把零件送到红色位置。,2,0.056116,0.046935
+1625,flow2,scara,374,374,test,1,把零件送到绿色位置。,1,0.134367,0.186536
+1626,flow2,scara,374,374,test,0,把零件送到蓝色位置。,0,0.027619,0.10907
+1627,flow2,scara,374,374,test,3,把零件送到黄色位置。,3,0.070452,0.239804
+1628,flow2,scara,375,375,test,2,Move it to the red slot.,2,0.301997,0.082395
+1629,flow2,scara,375,375,test,1,Move it to the green slot.,1,0.189228,0.047057
+1630,flow2,scara,375,375,test,0,Move it to the blue slot.,0,0.156304,0.029289
+1631,flow2,scara,375,375,test,3,Move it to the yellow slot.,3,0.145141,0.001247
+1632,flow2,scara,376,376,test,3,Move it to the red slot.,3,0.127596,0.036659
+1633,flow2,scara,376,376,test,2,Move it to the green slot.,2,0.356666,0.150134
+1634,flow2,scara,376,376,test,1,Move it to the blue slot.,1,0.332007,0.144938
+1635,flow2,scara,376,376,test,0,Move it to the yellow slot.,0,0.249054,0.020671
+1636,flow2,scara,377,377,test,3,把零件送到红色位置。,3,0.110812,0.127247
+1637,flow2,scara,377,377,test,2,把零件送到绿色位置。,2,0.08798,0.014596
+1638,flow2,scara,377,377,test,1,把零件送到蓝色位置。,1,0.178015,0.180319
+1639,flow2,scara,377,377,test,0,把零件送到黄色位置。,0,0.085339,0.004123
+1640,flow2,scara,378,378,test,3,Move it to the red slot.,3,0.051279,0.067653
+1641,flow2,scara,378,378,test,2,Move it to the green slot.,2,0.139943,0.284433
+1642,flow2,scara,378,378,test,1,Move it to the blue slot.,1,0.040155,0.05697
+1643,flow2,scara,378,378,test,0,Move it to the yellow slot.,0,0.126369,0.033638
+1644,flow2,scara,379,379,test,3,把零件送到红色位置。,3,0.248867,0.195321
+1645,flow2,scara,379,379,test,2,把零件送到绿色位置。,2,0.192986,0.094047
+1646,flow2,scara,379,379,test,1,把零件送到蓝色位置。,1,0.084311,0.030065
+1647,flow2,scara,379,379,test,0,把零件送到黄色位置。,0,0.050151,0.067458
+1648,flow2,scara,380,380,test,3,Move it to the red slot.,3,0.231631,0.036577
+1649,flow2,scara,380,380,test,2,Move it to the green slot.,2,0.306178,0.005385
+1650,flow2,scara,380,380,test,1,Move it to the blue slot.,1,0.139553,0.047351
+1651,flow2,scara,380,380,test,0,Move it to the yellow slot.,0,0.083838,0.052728
+1652,flow2,scara,381,381,test,3,把零件送到红色位置。,3,0.240921,0.183842
+1653,flow2,scara,381,381,test,2,把零件送到绿色位置。,2,0.077162,0.037105
+1654,flow2,scara,381,381,test,1,把零件送到蓝色位置。,1,0.058485,0.105843
+1655,flow2,scara,381,381,test,0,把零件送到黄色位置。,0,0.197512,0.221337
+1656,flow2,scara,382,382,test,3,Move it to the red slot.,3,0.06217,0.008254
+1657,flow2,scara,382,382,test,2,Move it to the green slot.,0,0.287495,0.12347
+1658,flow2,scara,382,382,test,1,Move it to the blue slot.,1,0.084861,0.009459
+1659,flow2,scara,382,382,test,0,Move it to the yellow slot.,0,0.084064,0.002937
+1660,flow2,scara,383,383,test,3,把零件送到红色位置。,3,0.181668,0.016154
+1661,flow2,scara,383,383,test,2,把零件送到绿色位置。,2,0.04619,0.109482
+1662,flow2,scara,383,383,test,1,把零件送到蓝色位置。,1,0.090333,0.176976
+1663,flow2,scara,383,383,test,0,把零件送到黄色位置。,0,0.159864,0.065828
+1664,flow2,scara,384,384,shift,0,把零件送到红色位置。,0,0.125764,0.067668
+1665,flow2,scara,384,384,shift,3,把零件送到绿色位置。,3,0.247695,0.140177
+1666,flow2,scara,384,384,shift,2,把零件送到蓝色位置。,2,0.076263,0.231569
+1667,flow2,scara,384,384,shift,1,把零件送到黄色位置。,1,0.238949,0.277522
+1668,flow2,scara,385,385,shift,0,Move it to the red slot.,0,0.138138,0.131857
+1669,flow2,scara,385,385,shift,3,Move it to the green slot.,3,0.243664,0.076656
+1670,flow2,scara,385,385,shift,2,Move it to the blue slot.,2,0.083113,0.05591
+1671,flow2,scara,385,385,shift,1,Move it to the yellow slot.,1,0.144955,0.135358
+1672,flow2,scara,386,386,shift,0,把零件送到红色位置。,1,0.343969,0.109019
+1673,flow2,scara,386,386,shift,3,把零件送到绿色位置。,3,0.276229,0.035332
+1674,flow2,scara,386,386,shift,2,把零件送到蓝色位置。,2,0.059595,0.207868
+1675,flow2,scara,386,386,shift,1,把零件送到黄色位置。,1,0.145655,0.028988
+1676,flow2,scara,387,387,shift,0,Move it to the red slot.,0,0.043734,0.053073
+1677,flow2,scara,387,387,shift,3,Move it to the green slot.,3,0.047616,0.099506
+1678,flow2,scara,387,387,shift,2,Move it to the blue slot.,2,0.184718,0.099896
+1679,flow2,scara,387,387,shift,1,Move it to the yellow slot.,1,0.084499,0.000561
+1680,flow2,scara,388,388,shift,0,把零件送到红色位置。,0,0.417263,0.115286
+1681,flow2,scara,388,388,shift,3,把零件送到绿色位置。,3,0.044606,0.081425
+1682,flow2,scara,388,388,shift,2,把零件送到蓝色位置。,2,0.102056,0.02959
+1683,flow2,scara,388,388,shift,1,把零件送到黄色位置。,1,0.236356,0.03183
+1684,flow2,scara,389,389,shift,0,Move it to the red slot.,0,0.064008,0.033615
+1685,flow2,scara,389,389,shift,3,Move it to the green slot.,3,0.248563,0.038129
+1686,flow2,scara,389,389,shift,2,Move it to the blue slot.,2,0.048081,0.234505
+1687,flow2,scara,389,389,shift,1,Move it to the yellow slot.,1,0.105556,0.064694
+1688,flow2,scara,390,390,shift,0,把零件送到红色位置。,0,0.15256,0.035607
+1689,flow2,scara,390,390,shift,3,把零件送到绿色位置。,3,0.126452,0.156069
+1690,flow2,scara,390,390,shift,2,把零件送到蓝色位置。,1,0.127501,0.081165
+1691,flow2,scara,390,390,shift,1,把零件送到黄色位置。,1,0.079024,0.110326
+1692,flow2,scara,391,391,shift,0,Move it to the red slot.,0,0.280846,0.133555
+1693,flow2,scara,391,391,shift,3,Move it to the green slot.,3,0.116016,0.129706
+1694,flow2,scara,391,391,shift,2,Move it to the blue slot.,2,0.321861,0.16425
+1695,flow2,scara,391,391,shift,1,Move it to the yellow slot.,1,0.111035,0.321032
+1696,flow2,scara,392,392,shift,1,Move it to the red slot.,1,0.187256,0.001557
+1697,flow2,scara,392,392,shift,0,Move it to the green slot.,0,0.108095,0.158522
+1698,flow2,scara,392,392,shift,3,Move it to the blue slot.,3,0.123645,0.02468
+1699,flow2,scara,392,392,shift,2,Move it to the yellow slot.,2,0.146068,0.063995
+1700,flow2,scara,393,393,shift,1,把零件送到红色位置。,1,0.121865,0.05232
+1701,flow2,scara,393,393,shift,0,把零件送到绿色位置。,2,0.112698,0.023105
+1702,flow2,scara,393,393,shift,3,把零件送到蓝色位置。,3,0.122127,0.054244
+1703,flow2,scara,393,393,shift,2,把零件送到黄色位置。,2,0.076958,0.031255
+1704,flow2,scara,394,394,shift,1,Move it to the red slot.,1,0.67834,0.094196
+1705,flow2,scara,394,394,shift,0,Move it to the green slot.,0,0.09978,0.043043
+1706,flow2,scara,394,394,shift,3,Move it to the blue slot.,3,0.082073,0.0438
+1707,flow2,scara,394,394,shift,2,Move it to the yellow slot.,2,0.099031,0.077241
+1708,flow2,scara,395,395,shift,1,把零件送到红色位置。,1,0.055282,0.100871
+1709,flow2,scara,395,395,shift,0,把零件送到绿色位置。,0,0.074313,0.059133
+1710,flow2,scara,395,395,shift,3,把零件送到蓝色位置。,3,0.192626,0.03144
+1711,flow2,scara,395,395,shift,2,把零件送到黄色位置。,2,0.047972,0.08171
+1712,flow2,scara,396,396,shift,1,Move it to the red slot.,1,0.225947,0.023957
+1713,flow2,scara,396,396,shift,0,Move it to the green slot.,0,0.066696,0.086445
+1714,flow2,scara,396,396,shift,3,Move it to the blue slot.,3,0.148569,0.150993
+1715,flow2,scara,396,396,shift,2,Move it to the yellow slot.,2,0.05042,0.062467
+1716,flow2,scara,397,397,shift,1,把零件送到红色位置。,1,0.032403,0.084915
+1717,flow2,scara,397,397,shift,0,把零件送到绿色位置。,0,0.253288,0.043982
+1718,flow2,scara,397,397,shift,3,把零件送到蓝色位置。,3,0.124553,0.014478
+1719,flow2,scara,397,397,shift,2,把零件送到黄色位置。,2,0.014736,0.061661
+1720,flow2,scara,398,398,shift,1,Move it to the red slot.,1,0.151787,0.09314
+1721,flow2,scara,398,398,shift,0,Move it to the green slot.,0,0.115232,0.151043
+1722,flow2,scara,398,398,shift,3,Move it to the blue slot.,3,0.136618,0.015839
+1723,flow2,scara,398,398,shift,2,Move it to the yellow slot.,2,0.303555,0.2617
+1724,flow2,scara,399,399,shift,1,把零件送到红色位置。,1,0.162298,0.041064
+1725,flow2,scara,399,399,shift,0,把零件送到绿色位置。,0,0.122926,0.121637
+1726,flow2,scara,399,399,shift,3,把零件送到蓝色位置。,2,0.039288,0.196413
+1727,flow2,scara,399,399,shift,2,把零件送到黄色位置。,2,0.2043,0.093732
+1728,flow2,scara,400,400,shift,2,把零件送到红色位置。,2,0.105775,0.124878
+1729,flow2,scara,400,400,shift,1,把零件送到绿色位置。,1,0.094591,0.077246
+1730,flow2,scara,400,400,shift,0,把零件送到蓝色位置。,0,0.292511,0.019437
+1731,flow2,scara,400,400,shift,3,把零件送到黄色位置。,3,0.162063,0.165549
+1732,flow2,scara,401,401,shift,2,Move it to the red slot.,2,0.165612,0.136751
+1733,flow2,scara,401,401,shift,1,Move it to the green slot.,1,0.203095,0.074736
+1734,flow2,scara,401,401,shift,0,Move it to the blue slot.,0,0.132187,0.141683
+1735,flow2,scara,401,401,shift,3,Move it to the yellow slot.,3,0.132479,0.034714
+1736,flow2,scara,402,402,shift,2,把零件送到红色位置。,2,0.098972,0.025182
+1737,flow2,scara,402,402,shift,1,把零件送到绿色位置。,2,0.123844,0.115295
+1738,flow2,scara,402,402,shift,0,把零件送到蓝色位置。,0,0.113723,0.068333
+1739,flow2,scara,402,402,shift,3,把零件送到黄色位置。,3,0.015639,0.040207
+1740,flow2,scara,403,403,shift,2,Move it to the red slot.,2,0.151381,0.021157
+1741,flow2,scara,403,403,shift,1,Move it to the green slot.,1,0.046893,0.040711
+1742,flow2,scara,403,403,shift,0,Move it to the blue slot.,0,0.380579,0.245851
+1743,flow2,scara,403,403,shift,3,Move it to the yellow slot.,3,0.243569,0.297335
+1744,flow2,scara,404,404,shift,2,把零件送到红色位置。,2,0.216738,0.046064
+1745,flow2,scara,404,404,shift,1,把零件送到绿色位置。,1,0.251258,0.030432
+1746,flow2,scara,404,404,shift,0,把零件送到蓝色位置。,0,0.279773,0.065991
+1747,flow2,scara,404,404,shift,3,把零件送到黄色位置。,3,0.06288,0.038033
+1748,flow2,scara,405,405,shift,2,Move it to the red slot.,2,0.042517,0.042177
+1749,flow2,scara,405,405,shift,1,Move it to the green slot.,1,0.133121,0.02357
+1750,flow2,scara,405,405,shift,0,Move it to the blue slot.,0,0.117005,0.257863
+1751,flow2,scara,405,405,shift,3,Move it to the yellow slot.,3,0.157663,0.040233
+1752,flow2,scara,406,406,shift,2,把零件送到红色位置。,2,0.086324,0.098969
+1753,flow2,scara,406,406,shift,1,把零件送到绿色位置。,1,0.09082,0.003265
+1754,flow2,scara,406,406,shift,0,把零件送到蓝色位置。,0,0.112893,0.103196
+1755,flow2,scara,406,406,shift,3,把零件送到黄色位置。,3,0.031652,0.034585
+1756,flow2,scara,407,407,shift,2,Move it to the red slot.,2,0.094453,0.137135
+1757,flow2,scara,407,407,shift,1,Move it to the green slot.,1,0.070721,0.129029
+1758,flow2,scara,407,407,shift,0,Move it to the blue slot.,0,0.145108,0.063002
+1759,flow2,scara,407,407,shift,3,Move it to the yellow slot.,3,0.082578,0.001683
+1760,flow2,scara,408,408,shift,3,Move it to the red slot.,3,0.15334,0.130036
+1761,flow2,scara,408,408,shift,2,Move it to the green slot.,2,0.129686,0.002205
+1762,flow2,scara,408,408,shift,1,Move it to the blue slot.,1,0.088645,0.041228
+1763,flow2,scara,408,408,shift,0,Move it to the yellow slot.,0,0.043443,0.03181
+1764,flow2,scara,409,409,shift,3,把零件送到红色位置。,3,0.038272,0.031825
+1765,flow2,scara,409,409,shift,2,把零件送到绿色位置。,2,0.114759,0.171478
+1766,flow2,scara,409,409,shift,1,把零件送到蓝色位置。,1,0.057235,0.16788
+1767,flow2,scara,409,409,shift,0,把零件送到黄色位置。,0,0.150762,0.170884
+1768,flow2,scara,410,410,shift,3,Move it to the red slot.,3,0.196307,0.383749
+1769,flow2,scara,410,410,shift,2,Move it to the green slot.,2,0.202007,0.154622
+1770,flow2,scara,410,410,shift,1,Move it to the blue slot.,1,0.157609,0.028075
+1771,flow2,scara,410,410,shift,0,Move it to the yellow slot.,0,0.096521,0.16041
+1772,flow2,scara,411,411,shift,3,把零件送到红色位置。,3,0.209362,0.012825
+1773,flow2,scara,411,411,shift,2,把零件送到绿色位置。,2,0.220208,0.134496
+1774,flow2,scara,411,411,shift,1,把零件送到蓝色位置。,0,0.191975,0.058174
+1775,flow2,scara,411,411,shift,0,把零件送到黄色位置。,0,0.243953,0.244005
+1776,flow2,scara,412,412,shift,3,Move it to the red slot.,3,0.179238,0.062205
+1777,flow2,scara,412,412,shift,2,Move it to the green slot.,2,0.107682,0.039734
+1778,flow2,scara,412,412,shift,1,Move it to the blue slot.,1,0.144184,0.02414
+1779,flow2,scara,412,412,shift,0,Move it to the yellow slot.,0,0.275662,0.07186
+1780,flow2,scara,413,413,shift,3,把零件送到红色位置。,3,0.225661,0.209624
+1781,flow2,scara,413,413,shift,2,把零件送到绿色位置。,2,0.124376,0.104508
+1782,flow2,scara,413,413,shift,1,把零件送到蓝色位置。,1,0.13603,0.142068
+1783,flow2,scara,413,413,shift,0,把零件送到黄色位置。,0,0.12665,0.250451
+1784,flow2,scara,414,414,shift,3,Move it to the red slot.,3,0.091405,0.061283
+1785,flow2,scara,414,414,shift,2,Move it to the green slot.,2,0.074711,0.063065
+1786,flow2,scara,414,414,shift,1,Move it to the blue slot.,1,0.035506,0.13393
+1787,flow2,scara,414,414,shift,0,Move it to the yellow slot.,0,0.071153,0.097815
+1788,flow2,scara,415,415,shift,3,把零件送到红色位置。,3,0.312035,0.184901
+1789,flow2,scara,415,415,shift,2,把零件送到绿色位置。,2,0.111175,0.007486
+1790,flow2,scara,415,415,shift,1,把零件送到蓝色位置。,1,0.154793,0.254152
+1791,flow2,scara,415,415,shift,0,把零件送到黄色位置。,0,0.067171,0.110941
+1792,flow2,so101,416,352,test,0,把零件送到红色位置。,1,0.212557,0.012001
+1793,flow2,so101,416,352,test,3,把零件送到绿色位置。,3,0.10977,0.006048
+1794,flow2,so101,416,352,test,2,把零件送到蓝色位置。,2,0.095217,0.085166
+1795,flow2,so101,416,352,test,1,把零件送到黄色位置。,1,0.293674,0.092292
+1796,flow2,so101,417,353,test,0,Move it to the red slot.,0,0.149616,0.014837
+1797,flow2,so101,417,353,test,3,Move it to the green slot.,3,0.204206,0.052358
+1798,flow2,so101,417,353,test,2,Move it to the blue slot.,2,0.241089,0.079872
+1799,flow2,so101,417,353,test,1,Move it to the yellow slot.,1,0.053204,0.039131
+1800,flow2,so101,418,354,test,0,把零件送到红色位置。,1,0.23541,0.024163
+1801,flow2,so101,418,354,test,3,把零件送到绿色位置。,3,0.067803,0.079755
+1802,flow2,so101,418,354,test,2,把零件送到蓝色位置。,2,0.068617,0.038675
+1803,flow2,so101,418,354,test,1,把零件送到黄色位置。,1,0.149272,0.03159
+1804,flow2,so101,419,355,test,0,Move it to the red slot.,0,0.111168,0.026975
+1805,flow2,so101,419,355,test,3,Move it to the green slot.,3,0.11632,0.045372
+1806,flow2,so101,419,355,test,2,Move it to the blue slot.,2,0.184522,0.010013
+1807,flow2,so101,419,355,test,1,Move it to the yellow slot.,1,0.177527,0.13993
+1808,flow2,so101,420,356,test,0,把零件送到红色位置。,1,0.031084,0.035712
+1809,flow2,so101,420,356,test,3,把零件送到绿色位置。,3,0.043376,0.101257
+1810,flow2,so101,420,356,test,2,把零件送到蓝色位置。,1,0.03702,0.055472
+1811,flow2,so101,420,356,test,1,把零件送到黄色位置。,1,0.106596,0.064388
+1812,flow2,so101,421,357,test,0,Move it to the red slot.,0,0.059361,0.069383
+1813,flow2,so101,421,357,test,3,Move it to the green slot.,3,0.02408,0.007431
+1814,flow2,so101,421,357,test,2,Move it to the blue slot.,2,0.050971,0.040559
+1815,flow2,so101,421,357,test,1,Move it to the yellow slot.,1,0.089164,0.002162
+1816,flow2,so101,422,358,test,0,把零件送到红色位置。,1,0.081926,0.031385
+1817,flow2,so101,422,358,test,3,把零件送到绿色位置。,3,0.102007,0.141878
+1818,flow2,so101,422,358,test,2,把零件送到蓝色位置。,2,0.297363,0.177831
+1819,flow2,so101,422,358,test,1,把零件送到黄色位置。,1,0.126925,0.031784
+1820,flow2,so101,423,359,test,0,Move it to the red slot.,0,0.058761,0.099987
+1821,flow2,so101,423,359,test,3,Move it to the green slot.,3,0.038734,0.004349
+1822,flow2,so101,423,359,test,2,Move it to the blue slot.,2,0.125753,0.079857
+1823,flow2,so101,423,359,test,1,Move it to the yellow slot.,1,0.080094,0.112589
+1824,flow2,so101,424,360,test,1,Move it to the red slot.,1,0.060791,0.117822
+1825,flow2,so101,424,360,test,0,Move it to the green slot.,0,0.272306,0.086993
+1826,flow2,so101,424,360,test,3,Move it to the blue slot.,3,0.024432,0.021045
+1827,flow2,so101,424,360,test,2,Move it to the yellow slot.,2,0.082427,0.120218
+1828,flow2,so101,425,361,test,1,把零件送到红色位置。,1,0.282702,0.072642
+1829,flow2,so101,425,361,test,0,把零件送到绿色位置。,0,0.202194,0.314955
+1830,flow2,so101,425,361,test,3,把零件送到蓝色位置。,3,0.066414,0.053623
+1831,flow2,so101,425,361,test,2,把零件送到黄色位置。,2,0.110958,0.156904
+1832,flow2,so101,426,362,test,1,Move it to the red slot.,1,0.290522,0.019253
+1833,flow2,so101,426,362,test,0,Move it to the green slot.,0,0.058634,0.000326
+1834,flow2,so101,426,362,test,3,Move it to the blue slot.,3,0.329334,0.181293
+1835,flow2,so101,426,362,test,2,Move it to the yellow slot.,2,0.264601,0.139125
+1836,flow2,so101,427,363,test,1,把零件送到红色位置。,1,0.104666,0.046805
+1837,flow2,so101,427,363,test,0,把零件送到绿色位置。,0,0.138792,0.06033
+1838,flow2,so101,427,363,test,3,把零件送到蓝色位置。,3,0.109311,0.11464
+1839,flow2,so101,427,363,test,2,把零件送到黄色位置。,2,0.055311,0.092603
+1840,flow2,so101,428,364,test,1,Move it to the red slot.,1,0.081414,0.065036
+1841,flow2,so101,428,364,test,0,Move it to the green slot.,0,0.172389,0.112211
+1842,flow2,so101,428,364,test,3,Move it to the blue slot.,3,0.126275,0.011997
+1843,flow2,so101,428,364,test,2,Move it to the yellow slot.,2,0.03154,0.093208
+1844,flow2,so101,429,365,test,1,把零件送到红色位置。,1,0.113663,0.085119
+1845,flow2,so101,429,365,test,0,把零件送到绿色位置。,0,0.181689,0.238892
+1846,flow2,so101,429,365,test,3,把零件送到蓝色位置。,3,0.212209,0.096575
+1847,flow2,so101,429,365,test,2,把零件送到黄色位置。,2,0.105877,0.003245
+1848,flow2,so101,430,366,test,1,Move it to the red slot.,1,0.049797,0.042081
+1849,flow2,so101,430,366,test,0,Move it to the green slot.,0,0.142114,0.05349
+1850,flow2,so101,430,366,test,3,Move it to the blue slot.,3,0.207618,0.11321
+1851,flow2,so101,430,366,test,2,Move it to the yellow slot.,2,0.389135,0.364254
+1852,flow2,so101,431,367,test,1,把零件送到红色位置。,1,0.314946,0.182357
+1853,flow2,so101,431,367,test,0,把零件送到绿色位置。,0,0.091579,0.067512
+1854,flow2,so101,431,367,test,3,把零件送到蓝色位置。,3,0.035725,0.038908
+1855,flow2,so101,431,367,test,2,把零件送到黄色位置。,2,0.04033,0.062087
+1856,flow2,so101,432,368,test,2,把零件送到红色位置。,2,0.130948,0.064882
+1857,flow2,so101,432,368,test,1,把零件送到绿色位置。,1,0.091741,0.066264
+1858,flow2,so101,432,368,test,0,把零件送到蓝色位置。,0,0.15011,0.037989
+1859,flow2,so101,432,368,test,3,把零件送到黄色位置。,3,0.455829,0.173186
+1860,flow2,so101,433,369,test,2,Move it to the red slot.,2,0.098477,0.03322
+1861,flow2,so101,433,369,test,1,Move it to the green slot.,1,0.151063,0.008154
+1862,flow2,so101,433,369,test,0,Move it to the blue slot.,0,0.036036,0.014958
+1863,flow2,so101,433,369,test,3,Move it to the yellow slot.,3,0.203067,0.009583
+1864,flow2,so101,434,370,test,2,把零件送到红色位置。,2,0.288719,0.1665
+1865,flow2,so101,434,370,test,1,把零件送到绿色位置。,1,0.074885,0.158171
+1866,flow2,so101,434,370,test,0,把零件送到蓝色位置。,0,0.175144,0.121675
+1867,flow2,so101,434,370,test,3,把零件送到黄色位置。,3,0.121313,0.092216
+1868,flow2,so101,435,371,test,2,Move it to the red slot.,2,0.08397,0.10681
+1869,flow2,so101,435,371,test,1,Move it to the green slot.,1,0.282484,0.132609
+1870,flow2,so101,435,371,test,0,Move it to the blue slot.,0,0.131178,0.034013
+1871,flow2,so101,435,371,test,3,Move it to the yellow slot.,3,0.041179,0.057145
+1872,flow2,so101,436,372,test,2,把零件送到红色位置。,2,0.049733,0.074606
+1873,flow2,so101,436,372,test,1,把零件送到绿色位置。,1,0.251974,0.008589
+1874,flow2,so101,436,372,test,0,把零件送到蓝色位置。,1,0.112029,0.204468
+1875,flow2,so101,436,372,test,3,把零件送到黄色位置。,3,0.116175,0.089852
+1876,flow2,so101,437,373,test,2,Move it to the red slot.,2,0.090082,0.028971
+1877,flow2,so101,437,373,test,1,Move it to the green slot.,1,0.063213,0.025084
+1878,flow2,so101,437,373,test,0,Move it to the blue slot.,0,0.105549,0.093297
+1879,flow2,so101,437,373,test,3,Move it to the yellow slot.,3,0.02548,0.110907
+1880,flow2,so101,438,374,test,2,把零件送到红色位置。,2,0.056956,0.044557
+1881,flow2,so101,438,374,test,1,把零件送到绿色位置。,1,0.132624,0.183729
+1882,flow2,so101,438,374,test,0,把零件送到蓝色位置。,0,0.027834,0.108328
+1883,flow2,so101,438,374,test,3,把零件送到黄色位置。,3,0.070464,0.239821
+1884,flow2,so101,439,375,test,2,Move it to the red slot.,2,0.302724,0.080485
+1885,flow2,so101,439,375,test,1,Move it to the green slot.,1,0.18945,0.046938
+1886,flow2,so101,439,375,test,0,Move it to the blue slot.,0,0.157102,0.03041
+1887,flow2,so101,439,375,test,3,Move it to the yellow slot.,3,0.145121,0.001206
+1888,flow2,so101,440,376,test,3,Move it to the red slot.,3,0.127611,0.036681
+1889,flow2,so101,440,376,test,2,Move it to the green slot.,2,0.35538,0.147654
+1890,flow2,so101,440,376,test,1,Move it to the blue slot.,1,0.332008,0.144973
+1891,flow2,so101,440,376,test,0,Move it to the yellow slot.,0,0.248743,0.021048
+1892,flow2,so101,441,377,test,3,把零件送到红色位置。,3,0.110808,0.127273
+1893,flow2,so101,441,377,test,2,把零件送到绿色位置。,2,0.087727,0.016314
+1894,flow2,so101,441,377,test,1,把零件送到蓝色位置。,1,0.178231,0.180181
+1895,flow2,so101,441,377,test,0,把零件送到黄色位置。,0,0.085263,0.004401
+1896,flow2,so101,442,378,test,3,Move it to the red slot.,3,0.051283,0.067654
+1897,flow2,so101,442,378,test,2,Move it to the green slot.,2,0.138901,0.285526
+1898,flow2,so101,442,378,test,1,Move it to the blue slot.,1,0.039871,0.056941
+1899,flow2,so101,442,378,test,0,Move it to the yellow slot.,0,0.126367,0.033081
+1900,flow2,so101,443,379,test,3,把零件送到红色位置。,1,0.150085,0.152476
+1901,flow2,so101,443,379,test,2,把零件送到绿色位置。,2,0.192313,0.095907
+1902,flow2,so101,443,379,test,1,把零件送到蓝色位置。,1,0.084589,0.029897
+1903,flow2,so101,443,379,test,0,把零件送到黄色位置。,0,0.049625,0.06931
+1904,flow2,so101,444,380,test,3,Move it to the red slot.,3,0.231644,0.036615
+1905,flow2,so101,444,380,test,2,Move it to the green slot.,2,0.305027,0.002336
+1906,flow2,so101,444,380,test,1,Move it to the blue slot.,1,0.139358,0.047334
+1907,flow2,so101,444,380,test,0,Move it to the yellow slot.,0,0.083365,0.053045
+1908,flow2,so101,445,381,test,3,把零件送到红色位置。,3,0.240905,0.183792
+1909,flow2,so101,445,381,test,2,把零件送到绿色位置。,2,0.076752,0.035798
+1910,flow2,so101,445,381,test,1,把零件送到蓝色位置。,1,0.058662,0.106147
+1911,flow2,so101,445,381,test,0,把零件送到黄色位置。,0,0.198548,0.224792
+1912,flow2,so101,446,382,test,3,Move it to the red slot.,3,0.062165,0.008265
+1913,flow2,so101,446,382,test,2,Move it to the green slot.,2,0.216866,0.120703
+1914,flow2,so101,446,382,test,1,Move it to the blue slot.,1,0.084955,0.008922
+1915,flow2,so101,446,382,test,0,Move it to the yellow slot.,0,0.082892,0.003579
+1916,flow2,so101,447,383,test,3,把零件送到红色位置。,1,0.210556,0.020762
+1917,flow2,so101,447,383,test,2,把零件送到绿色位置。,2,0.046961,0.110667
+1918,flow2,so101,447,383,test,1,把零件送到蓝色位置。,1,0.090367,0.176967
+1919,flow2,so101,447,383,test,0,把零件送到黄色位置。,0,0.158728,0.06568
+1920,flow2,so101,448,384,shift,0,把零件送到红色位置。,1,0.091711,0.046185
+1921,flow2,so101,448,384,shift,3,把零件送到绿色位置。,3,0.247635,0.140082
+1922,flow2,so101,448,384,shift,2,把零件送到蓝色位置。,1,0.111233,0.069665
+1923,flow2,so101,448,384,shift,1,把零件送到黄色位置。,1,0.239415,0.277421
+1924,flow2,so101,449,385,shift,0,Move it to the red slot.,0,0.138286,0.132448
+1925,flow2,so101,449,385,shift,3,Move it to the green slot.,3,0.243631,0.076702
+1926,flow2,so101,449,385,shift,2,Move it to the blue slot.,2,0.0825,0.049682
+1927,flow2,so101,449,385,shift,1,Move it to the yellow slot.,1,0.142904,0.135163
+1928,flow2,so101,450,386,shift,0,把零件送到红色位置。,1,0.345118,0.107607
+1929,flow2,so101,450,386,shift,3,把零件送到绿色位置。,3,0.276214,0.035391
+1930,flow2,so101,450,386,shift,2,把零件送到蓝色位置。,2,0.05967,0.209454
+1931,flow2,so101,450,386,shift,1,把零件送到黄色位置。,1,0.145747,0.028927
+1932,flow2,so101,451,387,shift,0,Move it to the red slot.,0,0.042876,0.052787
+1933,flow2,so101,451,387,shift,3,Move it to the green slot.,3,0.047596,0.099447
+1934,flow2,so101,451,387,shift,2,Move it to the blue slot.,2,0.180756,0.099968
+1935,flow2,so101,451,387,shift,1,Move it to the yellow slot.,1,0.08445,0.000171
+1936,flow2,so101,452,388,shift,0,把零件送到红色位置。,1,0.360152,0.055268
+1937,flow2,so101,452,388,shift,3,把零件送到绿色位置。,3,0.044591,0.081407
+1938,flow2,so101,452,388,shift,2,把零件送到蓝色位置。,1,0.150564,0.081041
+1939,flow2,so101,452,388,shift,1,把零件送到黄色位置。,3,0.242466,0.065568
+1940,flow2,so101,453,389,shift,0,Move it to the red slot.,0,0.064009,0.033709
+1941,flow2,so101,453,389,shift,3,Move it to the green slot.,3,0.24844,0.038142
+1942,flow2,so101,453,389,shift,2,Move it to the blue slot.,2,0.052487,0.228373
+1943,flow2,so101,453,389,shift,1,Move it to the yellow slot.,1,0.106144,0.063585
+1944,flow2,so101,454,390,shift,0,把零件送到红色位置。,1,0.091345,0.051208
+1945,flow2,so101,454,390,shift,3,把零件送到绿色位置。,3,0.12634,0.156044
+1946,flow2,so101,454,390,shift,2,把零件送到蓝色位置。,1,0.128495,0.081884
+1947,flow2,so101,454,390,shift,1,把零件送到黄色位置。,1,0.077549,0.109345
+1948,flow2,so101,455,391,shift,0,Move it to the red slot.,0,0.280764,0.133776
+1949,flow2,so101,455,391,shift,3,Move it to the green slot.,3,0.116008,0.129746
+1950,flow2,so101,455,391,shift,2,Move it to the blue slot.,2,0.324274,0.169774
+1951,flow2,so101,455,391,shift,1,Move it to the yellow slot.,1,0.110606,0.317444
+1952,flow2,so101,456,392,shift,1,Move it to the red slot.,1,0.182576,0.002147
+1953,flow2,so101,456,392,shift,0,Move it to the green slot.,0,0.106158,0.16145
+1954,flow2,so101,456,392,shift,3,Move it to the blue slot.,3,0.123603,0.024626
+1955,flow2,so101,456,392,shift,2,Move it to the yellow slot.,2,0.139402,0.061662
+1956,flow2,so101,457,393,shift,1,把零件送到红色位置。,3,0.140378,0.009369
+1957,flow2,so101,457,393,shift,0,把零件送到绿色位置。,2,0.111957,0.022874
+1958,flow2,so101,457,393,shift,3,把零件送到蓝色位置。,3,0.122115,0.054219
+1959,flow2,so101,457,393,shift,2,把零件送到黄色位置。,2,0.074669,0.032656
+1960,flow2,so101,458,394,shift,1,Move it to the red slot.,1,0.673484,0.091347
+1961,flow2,so101,458,394,shift,0,Move it to the green slot.,0,0.100505,0.042023
+1962,flow2,so101,458,394,shift,3,Move it to the blue slot.,3,0.082077,0.043819
+1963,flow2,so101,458,394,shift,2,Move it to the yellow slot.,2,0.097494,0.074875
+1964,flow2,so101,459,395,shift,1,把零件送到红色位置。,1,0.054228,0.099421
+1965,flow2,so101,459,395,shift,0,把零件送到绿色位置。,0,0.07417,0.05895
+1966,flow2,so101,459,395,shift,3,把零件送到蓝色位置。,3,0.192682,0.031336
+1967,flow2,so101,459,395,shift,2,把零件送到黄色位置。,2,0.053275,0.068298
+1968,flow2,so101,460,396,shift,1,Move it to the red slot.,1,0.225739,0.024073
+1969,flow2,so101,460,396,shift,0,Move it to the green slot.,0,0.066467,0.086798
+1970,flow2,so101,460,396,shift,3,Move it to the blue slot.,3,0.148566,0.150985
+1971,flow2,so101,460,396,shift,2,Move it to the yellow slot.,2,0.054415,0.061024
+1972,flow2,so101,461,397,shift,1,把零件送到红色位置。,1,0.033296,0.084113
+1973,flow2,so101,461,397,shift,0,把零件送到绿色位置。,0,0.254402,0.043919
+1974,flow2,so101,461,397,shift,3,把零件送到蓝色位置。,3,0.124509,0.014509
+1975,flow2,so101,461,397,shift,2,把零件送到黄色位置。,2,0.017722,0.064547
+1976,flow2,so101,462,398,shift,1,Move it to the red slot.,1,0.149251,0.092056
+1977,flow2,so101,462,398,shift,0,Move it to the green slot.,0,0.11525,0.152018
+1978,flow2,so101,462,398,shift,3,Move it to the blue slot.,3,0.136643,0.015863
+1979,flow2,so101,462,398,shift,2,Move it to the yellow slot.,2,0.3075,0.256248
+1980,flow2,so101,463,399,shift,1,把零件送到红色位置。,1,0.160943,0.042654
+1981,flow2,so101,463,399,shift,0,把零件送到绿色位置。,1,0.207301,0.11647
+1982,flow2,so101,463,399,shift,3,把零件送到蓝色位置。,3,0.025676,0.219407
+1983,flow2,so101,463,399,shift,2,把零件送到黄色位置。,2,0.204395,0.094488
+1984,flow2,so101,464,400,shift,2,把零件送到红色位置。,2,0.106419,0.124997
+1985,flow2,so101,464,400,shift,1,把零件送到绿色位置。,1,0.096599,0.078178
+1986,flow2,so101,464,400,shift,0,把零件送到蓝色位置。,1,0.198038,0.04157
+1987,flow2,so101,464,400,shift,3,把零件送到黄色位置。,3,0.162046,0.165569
+1988,flow2,so101,465,401,shift,2,Move it to the red slot.,2,0.164449,0.137737
+1989,flow2,so101,465,401,shift,1,Move it to the green slot.,1,0.20409,0.075863
+1990,flow2,so101,465,401,shift,0,Move it to the blue slot.,0,0.133976,0.141205
+1991,flow2,so101,465,401,shift,3,Move it to the yellow slot.,3,0.132488,0.034713
+1992,flow2,so101,466,402,shift,2,把零件送到红色位置。,2,0.098483,0.027091
+1993,flow2,so101,466,402,shift,1,把零件送到绿色位置。,1,0.054974,0.031072
+1994,flow2,so101,466,402,shift,0,把零件送到蓝色位置。,1,0.077665,0.110336
+1995,flow2,so101,466,402,shift,3,把零件送到黄色位置。,3,0.015654,0.040233
+1996,flow2,so101,467,403,shift,2,Move it to the red slot.,2,0.152121,0.022937
+1997,flow2,so101,467,403,shift,1,Move it to the green slot.,1,0.04582,0.039968
+1998,flow2,so101,467,403,shift,0,Move it to the blue slot.,0,0.38117,0.246462
+1999,flow2,so101,467,403,shift,3,Move it to the yellow slot.,3,0.243518,0.297323
+2000,flow2,so101,468,404,shift,2,把零件送到红色位置。,2,0.220295,0.046347
+2001,flow2,so101,468,404,shift,1,把零件送到绿色位置。,1,0.248622,0.029896
+2002,flow2,so101,468,404,shift,0,把零件送到蓝色位置。,0,0.280494,0.065168
+2003,flow2,so101,468,404,shift,3,把零件送到黄色位置。,3,0.062844,0.037988
+2004,flow2,so101,469,405,shift,2,Move it to the red slot.,2,0.045442,0.041934
+2005,flow2,so101,469,405,shift,1,Move it to the green slot.,1,0.128534,0.025996
+2006,flow2,so101,469,405,shift,0,Move it to the blue slot.,0,0.11653,0.257866
+2007,flow2,so101,469,405,shift,3,Move it to the yellow slot.,3,0.157619,0.040195
+2008,flow2,so101,470,406,shift,2,把零件送到红色位置。,2,0.073703,0.100795
+2009,flow2,so101,470,406,shift,1,把零件送到绿色位置。,1,0.092724,0.001847
+2010,flow2,so101,470,406,shift,0,把零件送到蓝色位置。,1,0.134607,0.046001
+2011,flow2,so101,470,406,shift,3,把零件送到黄色位置。,3,0.031671,0.034642
+2012,flow2,so101,471,407,shift,2,Move it to the red slot.,2,0.094694,0.136936
+2013,flow2,so101,471,407,shift,1,Move it to the green slot.,1,0.07299,0.130212
+2014,flow2,so101,471,407,shift,0,Move it to the blue slot.,0,0.14528,0.062787
+2015,flow2,so101,471,407,shift,3,Move it to the yellow slot.,3,0.082524,0.001789
+2016,flow2,so101,472,408,shift,3,Move it to the red slot.,3,0.153403,0.130038
+2017,flow2,so101,472,408,shift,2,Move it to the green slot.,2,0.131039,0.003043
+2018,flow2,so101,472,408,shift,1,Move it to the blue slot.,1,0.087755,0.040049
+2019,flow2,so101,472,408,shift,0,Move it to the yellow slot.,0,0.04335,0.031672
+2020,flow2,so101,473,409,shift,3,把零件送到红色位置。,3,0.03826,0.031836
+2021,flow2,so101,473,409,shift,2,把零件送到绿色位置。,2,0.111189,0.179531
+2022,flow2,so101,473,409,shift,1,把零件送到蓝色位置。,1,0.058382,0.168088
+2023,flow2,so101,473,409,shift,0,把零件送到黄色位置。,0,0.150923,0.170376
+2024,flow2,so101,474,410,shift,3,Move it to the red slot.,3,0.196296,0.383727
+2025,flow2,so101,474,410,shift,2,Move it to the green slot.,2,0.202106,0.155459
+2026,flow2,so101,474,410,shift,1,Move it to the blue slot.,1,0.157324,0.028055
+2027,flow2,so101,474,410,shift,0,Move it to the yellow slot.,0,0.102405,0.16049
+2028,flow2,so101,475,411,shift,3,把零件送到红色位置。,3,0.209385,0.012827
+2029,flow2,so101,475,411,shift,2,把零件送到绿色位置。,2,0.219287,0.132023
+2030,flow2,so101,475,411,shift,1,把零件送到蓝色位置。,1,0.192097,0.064728
+2031,flow2,so101,475,411,shift,0,把零件送到黄色位置。,0,0.243205,0.242027
+2032,flow2,so101,476,412,shift,3,Move it to the red slot.,3,0.179265,0.062211
+2033,flow2,so101,476,412,shift,2,Move it to the green slot.,2,0.106763,0.040332
+2034,flow2,so101,476,412,shift,1,Move it to the blue slot.,1,0.143309,0.023691
+2035,flow2,so101,476,412,shift,0,Move it to the yellow slot.,0,0.275733,0.070255
+2036,flow2,so101,477,413,shift,3,把零件送到红色位置。,3,0.225729,0.209673
+2037,flow2,so101,477,413,shift,2,把零件送到绿色位置。,2,0.12214,0.103778
+2038,flow2,so101,477,413,shift,1,把零件送到蓝色位置。,1,0.137258,0.143725
+2039,flow2,so101,477,413,shift,0,把零件送到黄色位置。,0,0.126401,0.250579
+2040,flow2,so101,478,414,shift,3,Move it to the red slot.,3,0.09141,0.061307
+2041,flow2,so101,478,414,shift,2,Move it to the green slot.,2,0.072965,0.064072
+2042,flow2,so101,478,414,shift,1,Move it to the blue slot.,1,0.035518,0.13341
+2043,flow2,so101,478,414,shift,0,Move it to the yellow slot.,0,0.071329,0.100417
+2044,flow2,so101,479,415,shift,3,把零件送到红色位置。,3,0.311974,0.185006
+2045,flow2,so101,479,415,shift,2,把零件送到绿色位置。,2,0.109366,0.01035
+2046,flow2,so101,479,415,shift,1,把零件送到蓝色位置。,1,0.153239,0.255056
+2047,flow2,so101,479,415,shift,0,把零件送到黄色位置。,0,0.067281,0.111015
+2048,filtered,scara,352,352,test,0,把零件送到红色位置。,0,0.069925,0.006833
+2049,filtered,scara,352,352,test,3,把零件送到绿色位置。,3,0.022489,0.01672
+2050,filtered,scara,352,352,test,2,把零件送到蓝色位置。,2,0.040072,0.011272
+2051,filtered,scara,352,352,test,1,把零件送到黄色位置。,1,0.095196,0.020272
+2052,filtered,scara,353,353,test,0,Move it to the red slot.,0,0.056828,0.001763
+2053,filtered,scara,353,353,test,3,Move it to the green slot.,3,0.055425,0.011117
+2054,filtered,scara,353,353,test,2,Move it to the blue slot.,2,0.054912,0.021643
+2055,filtered,scara,353,353,test,1,Move it to the yellow slot.,1,0.11524,0.000143
+2056,filtered,scara,354,354,test,0,把零件送到红色位置。,0,0.023637,0.023905
+2057,filtered,scara,354,354,test,3,把零件送到绿色位置。,3,0.048971,0.016147
+2058,filtered,scara,354,354,test,2,把零件送到蓝色位置。,2,0.070891,0.02482
+2059,filtered,scara,354,354,test,1,把零件送到黄色位置。,1,0.040592,0.013863
+2060,filtered,scara,355,355,test,0,Move it to the red slot.,0,0.055269,0.051214
+2061,filtered,scara,355,355,test,3,Move it to the green slot.,3,0.058689,0.024528
+2062,filtered,scara,355,355,test,2,Move it to the blue slot.,2,0.031713,0.034299
+2063,filtered,scara,355,355,test,1,Move it to the yellow slot.,1,0.067242,0.002934
+2064,filtered,scara,356,356,test,0,把零件送到红色位置。,0,0.025692,0.037986
+2065,filtered,scara,356,356,test,3,把零件送到绿色位置。,3,0.013731,0.11397
+2066,filtered,scara,356,356,test,2,把零件送到蓝色位置。,1,0.027455,0.007176
+2067,filtered,scara,356,356,test,1,把零件送到黄色位置。,1,0.027986,0.008224
+2068,filtered,scara,357,357,test,0,Move it to the red slot.,0,0.015525,0.071743
+2069,filtered,scara,357,357,test,3,Move it to the green slot.,3,0.103543,0.035079
+2070,filtered,scara,357,357,test,2,Move it to the blue slot.,2,0.04532,0.028792
+2071,filtered,scara,357,357,test,1,Move it to the yellow slot.,1,0.024342,0.001101
+2072,filtered,scara,358,358,test,0,把零件送到红色位置。,0,0.071917,0.049613
+2073,filtered,scara,358,358,test,3,把零件送到绿色位置。,3,0.035542,0.006431
+2074,filtered,scara,358,358,test,2,把零件送到蓝色位置。,2,0.098456,0.02034
+2075,filtered,scara,358,358,test,1,把零件送到黄色位置。,1,0.065838,0.014364
+2076,filtered,scara,359,359,test,0,Move it to the red slot.,0,0.077756,0.101733
+2077,filtered,scara,359,359,test,3,Move it to the green slot.,3,0.059801,0.007736
+2078,filtered,scara,359,359,test,2,Move it to the blue slot.,2,0.04968,0.044436
+2079,filtered,scara,359,359,test,1,Move it to the yellow slot.,1,0.109056,0.059595
+2080,filtered,scara,360,360,test,1,Move it to the red slot.,1,0.010597,0.04259
+2081,filtered,scara,360,360,test,0,Move it to the green slot.,0,0.061237,0.012788
+2082,filtered,scara,360,360,test,3,Move it to the blue slot.,3,0.054746,0.027292
+2083,filtered,scara,360,360,test,2,Move it to the yellow slot.,2,0.051531,0.008943
+2084,filtered,scara,361,361,test,1,把零件送到红色位置。,1,0.07497,0.016438
+2085,filtered,scara,361,361,test,0,把零件送到绿色位置。,0,0.012076,0.009089
+2086,filtered,scara,361,361,test,3,把零件送到蓝色位置。,3,0.026984,0.04475
+2087,filtered,scara,361,361,test,2,把零件送到黄色位置。,2,0.021301,0.019432
+2088,filtered,scara,362,362,test,1,Move it to the red slot.,1,0.017602,0.00567
+2089,filtered,scara,362,362,test,0,Move it to the green slot.,0,0.02423,0.028411
+2090,filtered,scara,362,362,test,3,Move it to the blue slot.,3,0.072465,0.001781
+2091,filtered,scara,362,362,test,2,Move it to the yellow slot.,2,0.050563,0.026278
+2092,filtered,scara,363,363,test,1,把零件送到红色位置。,1,0.04514,0.01537
+2093,filtered,scara,363,363,test,0,把零件送到绿色位置。,0,0.055925,0.001209
+2094,filtered,scara,363,363,test,3,把零件送到蓝色位置。,3,0.071565,0.022805
+2095,filtered,scara,363,363,test,2,把零件送到黄色位置。,2,0.020135,0.000898
+2096,filtered,scara,364,364,test,1,Move it to the red slot.,1,0.034068,0.002323
+2097,filtered,scara,364,364,test,0,Move it to the green slot.,0,0.037946,0.000931
+2098,filtered,scara,364,364,test,3,Move it to the blue slot.,3,0.030848,0.019609
+2099,filtered,scara,364,364,test,2,Move it to the yellow slot.,2,0.057741,0.02461
+2100,filtered,scara,365,365,test,1,把零件送到红色位置。,1,0.030294,1.3e-05
+2101,filtered,scara,365,365,test,0,把零件送到绿色位置。,2,0.021738,0.044595
+2102,filtered,scara,365,365,test,3,把零件送到蓝色位置。,3,0.029295,0.017667
+2103,filtered,scara,365,365,test,2,把零件送到黄色位置。,2,0.038719,0.017592
+2104,filtered,scara,366,366,test,1,Move it to the red slot.,1,0.04056,0.036243
+2105,filtered,scara,366,366,test,0,Move it to the green slot.,0,0.053348,0.010464
+2106,filtered,scara,366,366,test,3,Move it to the blue slot.,3,0.058376,0.019511
+2107,filtered,scara,366,366,test,2,Move it to the yellow slot.,2,0.041393,0.032115
+2108,filtered,scara,367,367,test,1,把零件送到红色位置。,1,0.11355,0.076353
+2109,filtered,scara,367,367,test,0,把零件送到绿色位置。,0,0.02947,0.002014
+2110,filtered,scara,367,367,test,3,把零件送到蓝色位置。,3,0.066372,0.080436
+2111,filtered,scara,367,367,test,2,把零件送到黄色位置。,2,0.047938,0.002887
+2112,filtered,scara,368,368,test,2,把零件送到红色位置。,2,0.01579,0.015403
+2113,filtered,scara,368,368,test,1,把零件送到绿色位置。,1,0.071262,0.011754
+2114,filtered,scara,368,368,test,0,把零件送到蓝色位置。,0,0.074835,0.015063
+2115,filtered,scara,368,368,test,3,把零件送到黄色位置。,3,0.037963,0.032282
+2116,filtered,scara,369,369,test,2,Move it to the red slot.,2,0.08657,0.088846
+2117,filtered,scara,369,369,test,1,Move it to the green slot.,1,0.055126,0.003899
+2118,filtered,scara,369,369,test,0,Move it to the blue slot.,0,0.009132,0.031254
+2119,filtered,scara,369,369,test,3,Move it to the yellow slot.,3,0.05541,0.011651
+2120,filtered,scara,370,370,test,2,把零件送到红色位置。,2,0.022788,0.032981
+2121,filtered,scara,370,370,test,1,把零件送到绿色位置。,1,0.016418,0.005174
+2122,filtered,scara,370,370,test,0,把零件送到蓝色位置。,0,0.016223,0.016898
+2123,filtered,scara,370,370,test,3,把零件送到黄色位置。,3,0.02549,0.004747
+2124,filtered,scara,371,371,test,2,Move it to the red slot.,2,0.024593,0.039687
+2125,filtered,scara,371,371,test,1,Move it to the green slot.,1,0.107468,0.011035
+2126,filtered,scara,371,371,test,0,Move it to the blue slot.,0,0.036073,0.011323
+2127,filtered,scara,371,371,test,3,Move it to the yellow slot.,3,0.1014,0.012833
+2128,filtered,scara,372,372,test,2,把零件送到红色位置。,2,0.034316,0.026138
+2129,filtered,scara,372,372,test,1,把零件送到绿色位置。,1,0.018335,0.026806
+2130,filtered,scara,372,372,test,0,把零件送到蓝色位置。,0,0.006487,0.042476
+2131,filtered,scara,372,372,test,3,把零件送到黄色位置。,3,0.035832,0.034594
+2132,filtered,scara,373,373,test,2,Move it to the red slot.,2,0.071239,0.018435
+2133,filtered,scara,373,373,test,1,Move it to the green slot.,1,0.087488,0.047266
+2134,filtered,scara,373,373,test,0,Move it to the blue slot.,0,0.062536,0.006634
+2135,filtered,scara,373,373,test,3,Move it to the yellow slot.,3,0.057493,0.043581
+2136,filtered,scara,374,374,test,2,把零件送到红色位置。,2,0.034796,0.086232
+2137,filtered,scara,374,374,test,1,把零件送到绿色位置。,1,0.051722,0.010904
+2138,filtered,scara,374,374,test,0,把零件送到蓝色位置。,0,0.040629,0.050167
+2139,filtered,scara,374,374,test,3,把零件送到黄色位置。,3,0.027064,0.000334
+2140,filtered,scara,375,375,test,2,Move it to the red slot.,2,0.05009,0.014131
+2141,filtered,scara,375,375,test,1,Move it to the green slot.,1,0.058441,0.03463
+2142,filtered,scara,375,375,test,0,Move it to the blue slot.,0,0.042435,0.003864
+2143,filtered,scara,375,375,test,3,Move it to the yellow slot.,3,0.04074,0.032675
+2144,filtered,scara,376,376,test,3,Move it to the red slot.,3,0.05731,0.000463
+2145,filtered,scara,376,376,test,2,Move it to the green slot.,2,0.036428,0.027326
+2146,filtered,scara,376,376,test,1,Move it to the blue slot.,1,0.032125,0.052824
+2147,filtered,scara,376,376,test,0,Move it to the yellow slot.,0,0.053148,0.005102
+2148,filtered,scara,377,377,test,3,把零件送到红色位置。,3,0.084231,0.020343
+2149,filtered,scara,377,377,test,2,把零件送到绿色位置。,2,0.046345,0.004966
+2150,filtered,scara,377,377,test,1,把零件送到蓝色位置。,1,0.139478,0.062377
+2151,filtered,scara,377,377,test,0,把零件送到黄色位置。,0,0.050417,0.001709
+2152,filtered,scara,378,378,test,3,Move it to the red slot.,3,0.032274,0.035749
+2153,filtered,scara,378,378,test,2,Move it to the green slot.,2,0.010952,0.063349
+2154,filtered,scara,378,378,test,1,Move it to the blue slot.,1,0.042227,0.018826
+2155,filtered,scara,378,378,test,0,Move it to the yellow slot.,0,0.059218,0.018393
+2156,filtered,scara,379,379,test,3,把零件送到红色位置。,3,0.100946,0.006331
+2157,filtered,scara,379,379,test,2,把零件送到绿色位置。,2,0.049028,0.041118
+2158,filtered,scara,379,379,test,1,把零件送到蓝色位置。,1,0.033652,0.008303
+2159,filtered,scara,379,379,test,0,把零件送到黄色位置。,0,0.037211,0.025034
+2160,filtered,scara,380,380,test,3,Move it to the red slot.,3,0.045352,0.032064
+2161,filtered,scara,380,380,test,2,Move it to the green slot.,2,0.091451,0.008667
+2162,filtered,scara,380,380,test,1,Move it to the blue slot.,1,0.051087,0.008728
+2163,filtered,scara,380,380,test,0,Move it to the yellow slot.,0,0.084083,0.026896
+2164,filtered,scara,381,381,test,3,把零件送到红色位置。,3,0.048142,0.018199
+2165,filtered,scara,381,381,test,2,把零件送到绿色位置。,2,0.018569,0.006038
+2166,filtered,scara,381,381,test,1,把零件送到蓝色位置。,1,0.027443,0.000593
+2167,filtered,scara,381,381,test,0,把零件送到黄色位置。,0,0.119824,0.045004
+2168,filtered,scara,382,382,test,3,Move it to the red slot.,3,0.073453,0.018236
+2169,filtered,scara,382,382,test,2,Move it to the green slot.,0,0.154959,0.099984
+2170,filtered,scara,382,382,test,1,Move it to the blue slot.,1,0.102338,0.07366
+2171,filtered,scara,382,382,test,0,Move it to the yellow slot.,0,0.158035,0.023184
+2172,filtered,scara,383,383,test,3,把零件送到红色位置。,3,0.029261,0.021168
+2173,filtered,scara,383,383,test,2,把零件送到绿色位置。,2,0.030457,0.031599
+2174,filtered,scara,383,383,test,1,把零件送到蓝色位置。,1,0.022475,0.00596
+2175,filtered,scara,383,383,test,0,把零件送到黄色位置。,0,0.05095,0.025059
+2176,filtered,scara,384,384,shift,0,把零件送到红色位置。,0,0.037188,0.001292
+2177,filtered,scara,384,384,shift,3,把零件送到绿色位置。,3,0.061741,0.019594
+2178,filtered,scara,384,384,shift,2,把零件送到蓝色位置。,2,0.050069,0.052597
+2179,filtered,scara,384,384,shift,1,把零件送到黄色位置。,1,0.031066,0.042143
+2180,filtered,scara,385,385,shift,0,Move it to the red slot.,0,0.04519,0.068397
+2181,filtered,scara,385,385,shift,3,Move it to the green slot.,3,0.087166,0.007657
+2182,filtered,scara,385,385,shift,2,Move it to the blue slot.,2,0.036873,0.00231
+2183,filtered,scara,385,385,shift,1,Move it to the yellow slot.,1,0.0122,0.048776
+2184,filtered,scara,386,386,shift,0,把零件送到红色位置。,1,0.047249,0.03573
+2185,filtered,scara,386,386,shift,3,把零件送到绿色位置。,3,0.094121,0.048871
+2186,filtered,scara,386,386,shift,2,把零件送到蓝色位置。,2,0.023771,0.049894
+2187,filtered,scara,386,386,shift,1,把零件送到黄色位置。,1,0.104424,0.004614
+2188,filtered,scara,387,387,shift,0,Move it to the red slot.,0,0.109985,0.013994
+2189,filtered,scara,387,387,shift,3,Move it to the green slot.,3,0.085709,0.022181
+2190,filtered,scara,387,387,shift,2,Move it to the blue slot.,2,0.084886,0.007929
+2191,filtered,scara,387,387,shift,1,Move it to the yellow slot.,1,0.122493,0.047148
+2192,filtered,scara,388,388,shift,0,把零件送到红色位置。,0,0.094291,0.045641
+2193,filtered,scara,388,388,shift,3,把零件送到绿色位置。,3,0.040558,0.111665
+2194,filtered,scara,388,388,shift,2,把零件送到蓝色位置。,2,0.056823,0.01562
+2195,filtered,scara,388,388,shift,1,把零件送到黄色位置。,1,0.072115,0.002713
+2196,filtered,scara,389,389,shift,0,Move it to the red slot.,0,0.045238,0.038778
+2197,filtered,scara,389,389,shift,3,Move it to the green slot.,3,0.056312,0.007765
+2198,filtered,scara,389,389,shift,2,Move it to the blue slot.,2,0.01917,0.016954
+2199,filtered,scara,389,389,shift,1,Move it to the yellow slot.,1,0.040443,0.067845
+2200,filtered,scara,390,390,shift,0,把零件送到红色位置。,0,0.06482,0.048177
+2201,filtered,scara,390,390,shift,3,把零件送到绿色位置。,3,0.053185,0.052484
+2202,filtered,scara,390,390,shift,2,把零件送到蓝色位置。,1,0.102175,0.002109
+2203,filtered,scara,390,390,shift,1,把零件送到黄色位置。,1,0.029094,0.017518
+2204,filtered,scara,391,391,shift,0,Move it to the red slot.,0,0.146969,0.043378
+2205,filtered,scara,391,391,shift,3,Move it to the green slot.,3,0.0341,0.059602
+2206,filtered,scara,391,391,shift,2,Move it to the blue slot.,2,0.049535,0.044433
+2207,filtered,scara,391,391,shift,1,Move it to the yellow slot.,1,0.025339,0.084233
+2208,filtered,scara,392,392,shift,1,Move it to the red slot.,1,0.045608,0.04046
+2209,filtered,scara,392,392,shift,0,Move it to the green slot.,0,0.025759,0.057412
+2210,filtered,scara,392,392,shift,3,Move it to the blue slot.,3,0.03723,0.031504
+2211,filtered,scara,392,392,shift,2,Move it to the yellow slot.,2,0.104995,0.001488
+2212,filtered,scara,393,393,shift,1,把零件送到红色位置。,1,0.132944,0.08006
+2213,filtered,scara,393,393,shift,0,把零件送到绿色位置。,2,0.079578,0.025404
+2214,filtered,scara,393,393,shift,3,把零件送到蓝色位置。,3,0.020193,0.025893
+2215,filtered,scara,393,393,shift,2,把零件送到黄色位置。,2,0.019381,0.019028
+2216,filtered,scara,394,394,shift,1,Move it to the red slot.,1,0.080966,0.059377
+2217,filtered,scara,394,394,shift,0,Move it to the green slot.,0,0.069218,0.035393
+2218,filtered,scara,394,394,shift,3,Move it to the blue slot.,3,0.059409,0.005093
+2219,filtered,scara,394,394,shift,2,Move it to the yellow slot.,2,0.043864,0.03089
+2220,filtered,scara,395,395,shift,1,把零件送到红色位置。,1,0.023582,0.031262
+2221,filtered,scara,395,395,shift,0,把零件送到绿色位置。,0,0.106378,0.003762
+2222,filtered,scara,395,395,shift,3,把零件送到蓝色位置。,3,0.036262,0.018655
+2223,filtered,scara,395,395,shift,2,把零件送到黄色位置。,2,0.013552,0.057814
+2224,filtered,scara,396,396,shift,1,Move it to the red slot.,1,0.097136,0.042957
+2225,filtered,scara,396,396,shift,0,Move it to the green slot.,0,0.048567,0.051136
+2226,filtered,scara,396,396,shift,3,Move it to the blue slot.,3,0.049371,0.049914
+2227,filtered,scara,396,396,shift,2,Move it to the yellow slot.,2,0.05088,0.013
+2228,filtered,scara,397,397,shift,1,把零件送到红色位置。,1,0.037636,0.011573
+2229,filtered,scara,397,397,shift,0,把零件送到绿色位置。,0,0.048822,0.015392
+2230,filtered,scara,397,397,shift,3,把零件送到蓝色位置。,3,0.051858,0.03423
+2231,filtered,scara,397,397,shift,2,把零件送到黄色位置。,2,0.039945,0.028532
+2232,filtered,scara,398,398,shift,1,Move it to the red slot.,1,0.050402,0.046152
+2233,filtered,scara,398,398,shift,0,Move it to the green slot.,0,0.098697,0.043423
+2234,filtered,scara,398,398,shift,3,Move it to the blue slot.,3,0.049705,0.014705
+2235,filtered,scara,398,398,shift,2,Move it to the yellow slot.,2,0.034579,0.018533
+2236,filtered,scara,399,399,shift,1,把零件送到红色位置。,1,0.079934,0.048391
+2237,filtered,scara,399,399,shift,0,把零件送到绿色位置。,0,0.023325,0.026396
+2238,filtered,scara,399,399,shift,3,把零件送到蓝色位置。,2,0.036687,0.066932
+2239,filtered,scara,399,399,shift,2,把零件送到黄色位置。,2,0.038333,0.026614
+2240,filtered,scara,400,400,shift,2,把零件送到红色位置。,2,0.009094,0.075804
+2241,filtered,scara,400,400,shift,1,把零件送到绿色位置。,1,0.042998,0.022023
+2242,filtered,scara,400,400,shift,0,把零件送到蓝色位置。,0,0.112541,0.005164
+2243,filtered,scara,400,400,shift,3,把零件送到黄色位置。,3,0.045193,0.000967
+2244,filtered,scara,401,401,shift,2,Move it to the red slot.,2,0.042135,0.052331
+2245,filtered,scara,401,401,shift,1,Move it to the green slot.,1,0.091313,0.018037
+2246,filtered,scara,401,401,shift,0,Move it to the blue slot.,0,0.070913,0.013825
+2247,filtered,scara,401,401,shift,3,Move it to the yellow slot.,3,0.042315,0.014289
+2248,filtered,scara,402,402,shift,2,把零件送到红色位置。,2,0.006643,0.021091
+2249,filtered,scara,402,402,shift,1,把零件送到绿色位置。,2,0.106911,0.002176
+2250,filtered,scara,402,402,shift,0,把零件送到蓝色位置。,0,0.089769,0.00486
+2251,filtered,scara,402,402,shift,3,把零件送到黄色位置。,3,0.020361,0.109945
+2252,filtered,scara,403,403,shift,2,Move it to the red slot.,2,0.053581,0.057762
+2253,filtered,scara,403,403,shift,1,Move it to the green slot.,1,0.08025,0.010895
+2254,filtered,scara,403,403,shift,0,Move it to the blue slot.,0,0.078183,0.00333
+2255,filtered,scara,403,403,shift,3,Move it to the yellow slot.,3,0.061367,0.025556
+2256,filtered,scara,404,404,shift,2,把零件送到红色位置。,2,0.060194,0.032169
+2257,filtered,scara,404,404,shift,1,把零件送到绿色位置。,1,0.039177,0.025987
+2258,filtered,scara,404,404,shift,0,把零件送到蓝色位置。,0,0.093625,0.026621
+2259,filtered,scara,404,404,shift,3,把零件送到黄色位置。,3,0.030049,0.048831
+2260,filtered,scara,405,405,shift,2,Move it to the red slot.,2,0.034701,0.000788
+2261,filtered,scara,405,405,shift,1,Move it to the green slot.,1,0.108481,0.017415
+2262,filtered,scara,405,405,shift,0,Move it to the blue slot.,0,0.042848,0.022294
+2263,filtered,scara,405,405,shift,3,Move it to the yellow slot.,3,0.017171,0.043651
+2264,filtered,scara,406,406,shift,2,把零件送到红色位置。,2,0.051162,0.030292
+2265,filtered,scara,406,406,shift,1,把零件送到绿色位置。,1,0.033545,0.0273
+2266,filtered,scara,406,406,shift,0,把零件送到蓝色位置。,0,0.046135,0.001118
+2267,filtered,scara,406,406,shift,3,把零件送到黄色位置。,3,0.019203,0.018579
+2268,filtered,scara,407,407,shift,2,Move it to the red slot.,2,0.046663,0.018922
+2269,filtered,scara,407,407,shift,1,Move it to the green slot.,1,0.054171,0.005442
+2270,filtered,scara,407,407,shift,0,Move it to the blue slot.,0,0.083381,0.036581
+2271,filtered,scara,407,407,shift,3,Move it to the yellow slot.,3,0.082853,0.000788
+2272,filtered,scara,408,408,shift,3,Move it to the red slot.,3,0.03024,0.03682
+2273,filtered,scara,408,408,shift,2,Move it to the green slot.,2,0.047201,0.005269
+2274,filtered,scara,408,408,shift,1,Move it to the blue slot.,1,0.108641,0.030127
+2275,filtered,scara,408,408,shift,0,Move it to the yellow slot.,0,0.065969,0.060849
+2276,filtered,scara,409,409,shift,3,把零件送到红色位置。,3,0.02166,0.022006
+2277,filtered,scara,409,409,shift,2,把零件送到绿色位置。,2,0.019512,0.036456
+2278,filtered,scara,409,409,shift,1,把零件送到蓝色位置。,1,0.072382,0.029245
+2279,filtered,scara,409,409,shift,0,把零件送到黄色位置。,0,0.029104,0.040984
+2280,filtered,scara,410,410,shift,3,Move it to the red slot.,3,0.030694,0.034475
+2281,filtered,scara,410,410,shift,2,Move it to the green slot.,2,0.016604,0.02607
+2282,filtered,scara,410,410,shift,1,Move it to the blue slot.,1,0.036255,0.058266
+2283,filtered,scara,410,410,shift,0,Move it to the yellow slot.,0,0.03132,0.097476
+2284,filtered,scara,411,411,shift,3,把零件送到红色位置。,3,0.032844,0.02336
+2285,filtered,scara,411,411,shift,2,把零件送到绿色位置。,2,0.036389,0.031216
+2286,filtered,scara,411,411,shift,1,把零件送到蓝色位置。,0,0.020375,0.034781
+2287,filtered,scara,411,411,shift,0,把零件送到黄色位置。,0,0.078183,0.055449
+2288,filtered,scara,412,412,shift,3,Move it to the red slot.,3,0.032139,0.026249
+2289,filtered,scara,412,412,shift,2,Move it to the green slot.,2,0.016715,0.046296
+2290,filtered,scara,412,412,shift,1,Move it to the blue slot.,1,0.014636,0.029483
+2291,filtered,scara,412,412,shift,0,Move it to the yellow slot.,0,0.103633,0.002344
+2292,filtered,scara,413,413,shift,3,把零件送到红色位置。,3,0.019443,0.034326
+2293,filtered,scara,413,413,shift,2,把零件送到绿色位置。,2,0.084765,0.033268
+2294,filtered,scara,413,413,shift,1,把零件送到蓝色位置。,1,0.09873,0.000158
+2295,filtered,scara,413,413,shift,0,把零件送到黄色位置。,0,0.088214,0.117168
+2296,filtered,scara,414,414,shift,3,Move it to the red slot.,3,0.05624,0.062139
+2297,filtered,scara,414,414,shift,2,Move it to the green slot.,2,0.027508,0.065422
+2298,filtered,scara,414,414,shift,1,Move it to the blue slot.,1,0.070608,0.017747
+2299,filtered,scara,414,414,shift,0,Move it to the yellow slot.,0,0.065508,0.057225
+2300,filtered,scara,415,415,shift,3,把零件送到红色位置。,3,0.053437,0.032747
+2301,filtered,scara,415,415,shift,2,把零件送到绿色位置。,2,0.036591,0.027052
+2302,filtered,scara,415,415,shift,1,把零件送到蓝色位置。,1,0.052376,0.007422
+2303,filtered,scara,415,415,shift,0,把零件送到黄色位置。,0,0.116204,0.039827
+2304,filtered,so101,416,352,test,0,把零件送到红色位置。,1,0.074291,0.002234
+2305,filtered,so101,416,352,test,3,把零件送到绿色位置。,3,0.022488,0.016745
+2306,filtered,so101,416,352,test,2,把零件送到蓝色位置。,2,0.040673,0.010308
+2307,filtered,so101,416,352,test,1,把零件送到黄色位置。,1,0.095198,0.02025
+2308,filtered,so101,417,353,test,0,Move it to the red slot.,0,0.05734,0.001798
+2309,filtered,so101,417,353,test,3,Move it to the green slot.,3,0.055409,0.011116
+2310,filtered,so101,417,353,test,2,Move it to the blue slot.,2,0.054808,0.021388
+2311,filtered,so101,417,353,test,1,Move it to the yellow slot.,1,0.115501,0.000642
+2312,filtered,so101,418,354,test,0,把零件送到红色位置。,1,0.022531,0.033411
+2313,filtered,so101,418,354,test,3,把零件送到绿色位置。,3,0.048961,0.016133
+2314,filtered,so101,418,354,test,2,把零件送到蓝色位置。,2,0.069602,0.025136
+2315,filtered,so101,418,354,test,1,把零件送到黄色位置。,1,0.040409,0.013755
+2316,filtered,so101,419,355,test,0,Move it to the red slot.,0,0.055155,0.051438
+2317,filtered,so101,419,355,test,3,Move it to the green slot.,3,0.058692,0.024511
+2318,filtered,so101,419,355,test,2,Move it to the blue slot.,2,0.031588,0.033728
+2319,filtered,so101,419,355,test,1,Move it to the yellow slot.,1,0.066913,0.003332
+2320,filtered,so101,420,356,test,0,把零件送到红色位置。,1,0.03607,0.031806
+2321,filtered,so101,420,356,test,3,把零件送到绿色位置。,3,0.013707,0.113934
+2322,filtered,so101,420,356,test,2,把零件送到蓝色位置。,1,0.027783,0.006947
+2323,filtered,so101,420,356,test,1,把零件送到黄色位置。,1,0.027786,0.007835
+2324,filtered,so101,421,357,test,0,Move it to the red slot.,0,0.015229,0.072074
+2325,filtered,so101,421,357,test,3,Move it to the green slot.,3,0.103559,0.035072
+2326,filtered,so101,421,357,test,2,Move it to the blue slot.,2,0.040289,0.02825
+2327,filtered,so101,421,357,test,1,Move it to the yellow slot.,1,0.024315,0.000948
+2328,filtered,so101,422,358,test,0,把零件送到红色位置。,1,0.065742,0.069033
+2329,filtered,so101,422,358,test,3,把零件送到绿色位置。,3,0.035531,0.006412
+2330,filtered,so101,422,358,test,2,把零件送到蓝色位置。,2,0.097814,0.020311
+2331,filtered,so101,422,358,test,1,把零件送到黄色位置。,1,0.065624,0.01462
+2332,filtered,so101,423,359,test,0,Move it to the red slot.,0,0.077194,0.101265
+2333,filtered,so101,423,359,test,3,Move it to the green slot.,3,0.059789,0.007744
+2334,filtered,so101,423,359,test,2,Move it to the blue slot.,2,0.048591,0.04453
+2335,filtered,so101,423,359,test,1,Move it to the yellow slot.,1,0.108535,0.059146
+2336,filtered,so101,424,360,test,1,Move it to the red slot.,1,0.010695,0.042308
+2337,filtered,so101,424,360,test,0,Move it to the green slot.,0,0.061024,0.013015
+2338,filtered,so101,424,360,test,3,Move it to the blue slot.,3,0.054737,0.027293
+2339,filtered,so101,424,360,test,2,Move it to the yellow slot.,2,0.049079,0.010052
+2340,filtered,so101,425,361,test,1,把零件送到红色位置。,1,0.074999,0.016338
+2341,filtered,so101,425,361,test,0,把零件送到绿色位置。,0,0.012425,0.008721
+2342,filtered,so101,425,361,test,3,把零件送到蓝色位置。,3,0.026981,0.044723
+2343,filtered,so101,425,361,test,2,把零件送到黄色位置。,2,0.021555,0.019109
+2344,filtered,so101,426,362,test,1,Move it to the red slot.,1,0.01757,0.005989
+2345,filtered,so101,426,362,test,0,Move it to the green slot.,0,0.024532,0.028147
+2346,filtered,so101,426,362,test,3,Move it to the blue slot.,3,0.072458,0.001784
+2347,filtered,so101,426,362,test,2,Move it to the yellow slot.,2,0.05125,0.026305
+2348,filtered,so101,427,363,test,1,把零件送到红色位置。,1,0.045063,0.015347
+2349,filtered,so101,427,363,test,0,把零件送到绿色位置。,0,0.056056,0.000713
+2350,filtered,so101,427,363,test,3,把零件送到蓝色位置。,3,0.071554,0.022808
+2351,filtered,so101,427,363,test,2,把零件送到黄色位置。,2,0.020279,0.000356
+2352,filtered,so101,428,364,test,1,Move it to the red slot.,1,0.034282,0.002118
+2353,filtered,so101,428,364,test,0,Move it to the green slot.,0,0.038207,0.000214
+2354,filtered,so101,428,364,test,3,Move it to the blue slot.,3,0.030841,0.019628
+2355,filtered,so101,428,364,test,2,Move it to the yellow slot.,2,0.056079,0.02444
+2356,filtered,so101,429,365,test,1,把零件送到红色位置。,1,0.030273,9.3e-05
+2357,filtered,so101,429,365,test,0,把零件送到绿色位置。,0,0.025843,0.027443
+2358,filtered,so101,429,365,test,3,把零件送到蓝色位置。,3,0.029305,0.017656
+2359,filtered,so101,429,365,test,2,把零件送到黄色位置。,2,0.039155,0.018123
+2360,filtered,so101,430,366,test,1,Move it to the red slot.,1,0.040358,0.035912
+2361,filtered,so101,430,366,test,0,Move it to the green slot.,0,0.053273,0.0106
+2362,filtered,so101,430,366,test,3,Move it to the blue slot.,3,0.058361,0.019515
+2363,filtered,so101,430,366,test,2,Move it to the yellow slot.,2,0.038906,0.030968
+2364,filtered,so101,431,367,test,1,把零件送到红色位置。,1,0.113582,0.076173
+2365,filtered,so101,431,367,test,0,把零件送到绿色位置。,0,0.029031,0.001817
+2366,filtered,so101,431,367,test,3,把零件送到蓝色位置。,3,0.06638,0.080427
+2367,filtered,so101,431,367,test,2,把零件送到黄色位置。,2,0.047933,0.002365
+2368,filtered,so101,432,368,test,2,把零件送到红色位置。,2,0.015752,0.015137
+2369,filtered,so101,432,368,test,1,把零件送到绿色位置。,1,0.070334,0.012306
+2370,filtered,so101,432,368,test,0,把零件送到蓝色位置。,0,0.074203,0.01465
+2371,filtered,so101,432,368,test,3,把零件送到黄色位置。,3,0.037958,0.032283
+2372,filtered,so101,433,369,test,2,Move it to the red slot.,2,0.083782,0.086806
+2373,filtered,so101,433,369,test,1,Move it to the green slot.,1,0.054268,0.003433
+2374,filtered,so101,433,369,test,0,Move it to the blue slot.,0,0.008824,0.031594
+2375,filtered,so101,433,369,test,3,Move it to the yellow slot.,3,0.055409,0.011667
+2376,filtered,so101,434,370,test,2,把零件送到红色位置。,2,0.023372,0.033067
+2377,filtered,so101,434,370,test,1,把零件送到绿色位置。,1,0.016546,0.005214
+2378,filtered,so101,434,370,test,0,把零件送到蓝色位置。,0,0.016106,0.016881
+2379,filtered,so101,434,370,test,3,把零件送到黄色位置。,3,0.025479,0.004755
+2380,filtered,so101,435,371,test,2,Move it to the red slot.,2,0.025496,0.039331
+2381,filtered,so101,435,371,test,1,Move it to the green slot.,1,0.105885,0.009872
+2382,filtered,so101,435,371,test,0,Move it to the blue slot.,0,0.036016,0.011441
+2383,filtered,so101,435,371,test,3,Move it to the yellow slot.,3,0.101404,0.012823
+2384,filtered,so101,436,372,test,2,把零件送到红色位置。,2,0.033781,0.025642
+2385,filtered,so101,436,372,test,1,把零件送到绿色位置。,1,0.018402,0.026566
+2386,filtered,so101,436,372,test,0,把零件送到蓝色位置。,1,0.011197,0.050419
+2387,filtered,so101,436,372,test,3,把零件送到黄色位置。,3,0.035831,0.034578
+2388,filtered,so101,437,373,test,2,Move it to the red slot.,2,0.069302,0.019643
+2389,filtered,so101,437,373,test,1,Move it to the green slot.,1,0.086681,0.046594
+2390,filtered,so101,437,373,test,0,Move it to the blue slot.,0,0.062348,0.00648
+2391,filtered,so101,437,373,test,3,Move it to the yellow slot.,3,0.057473,0.043575
+2392,filtered,so101,438,374,test,2,把零件送到红色位置。,2,0.034749,0.08538
+2393,filtered,so101,438,374,test,1,把零件送到绿色位置。,1,0.051847,0.011319
+2394,filtered,so101,438,374,test,0,把零件送到蓝色位置。,0,0.040582,0.04998
+2395,filtered,so101,438,374,test,3,把零件送到黄色位置。,3,0.027065,0.000331
+2396,filtered,so101,439,375,test,2,Move it to the red slot.,2,0.050018,0.014345
+2397,filtered,so101,439,375,test,1,Move it to the green slot.,1,0.058244,0.034595
+2398,filtered,so101,439,375,test,0,Move it to the blue slot.,0,0.042658,0.004233
+2399,filtered,so101,439,375,test,3,Move it to the yellow slot.,3,0.040739,0.032644
+2400,filtered,so101,440,376,test,3,Move it to the red slot.,3,0.05732,0.00046
+2401,filtered,so101,440,376,test,2,Move it to the green slot.,2,0.036108,0.026895
+2402,filtered,so101,440,376,test,1,Move it to the blue slot.,1,0.032234,0.052914
+2403,filtered,so101,440,376,test,0,Move it to the yellow slot.,0,0.053456,0.005291
+2404,filtered,so101,441,377,test,3,把零件送到红色位置。,3,0.08424,0.020324
+2405,filtered,so101,441,377,test,2,把零件送到绿色位置。,2,0.046277,0.004405
+2406,filtered,so101,441,377,test,1,把零件送到蓝色位置。,1,0.139701,0.062356
+2407,filtered,so101,441,377,test,0,把零件送到黄色位置。,0,0.050146,0.002009
+2408,filtered,so101,442,378,test,3,Move it to the red slot.,3,0.032274,0.035763
+2409,filtered,so101,442,378,test,2,Move it to the green slot.,2,0.010456,0.063145
+2410,filtered,so101,442,378,test,1,Move it to the blue slot.,1,0.042446,0.018824
+2411,filtered,so101,442,378,test,0,Move it to the yellow slot.,0,0.059787,0.018512
+2412,filtered,so101,443,379,test,3,把零件送到红色位置。,1,0.077134,0.001679
+2413,filtered,so101,443,379,test,2,把零件送到绿色位置。,2,0.049056,0.040988
+2414,filtered,so101,443,379,test,1,把零件送到蓝色位置。,1,0.033739,0.008415
+2415,filtered,so101,443,379,test,0,把零件送到黄色位置。,0,0.037594,0.024771
+2416,filtered,so101,444,380,test,3,Move it to the red slot.,3,0.045359,0.032061
+2417,filtered,so101,444,380,test,2,Move it to the green slot.,2,0.091906,0.009709
+2418,filtered,so101,444,380,test,1,Move it to the blue slot.,1,0.051072,0.008496
+2419,filtered,so101,444,380,test,0,Move it to the yellow slot.,0,0.083765,0.026859
+2420,filtered,so101,445,381,test,3,把零件送到红色位置。,3,0.048142,0.018212
+2421,filtered,so101,445,381,test,2,把零件送到绿色位置。,2,0.018657,0.006174
+2422,filtered,so101,445,381,test,1,把零件送到蓝色位置。,1,0.027368,0.000668
+2423,filtered,so101,445,381,test,0,把零件送到黄色位置。,0,0.119599,0.047053
+2424,filtered,so101,446,382,test,3,Move it to the red slot.,3,0.073476,0.018225
+2425,filtered,so101,446,382,test,2,Move it to the green slot.,2,0.073516,0.094771
+2426,filtered,so101,446,382,test,1,Move it to the blue slot.,1,0.102339,0.073334
+2427,filtered,so101,446,382,test,0,Move it to the yellow slot.,0,0.158672,0.022584
+2428,filtered,so101,447,383,test,3,把零件送到红色位置。,1,0.02866,0.013196
+2429,filtered,so101,447,383,test,2,把零件送到绿色位置。,2,0.029905,0.030571
+2430,filtered,so101,447,383,test,1,把零件送到蓝色位置。,1,0.022223,0.006023
+2431,filtered,so101,447,383,test,0,把零件送到黄色位置。,0,0.050949,0.025422
+2432,filtered,so101,448,384,shift,0,把零件送到红色位置。,1,0.017501,0.005984
+2433,filtered,so101,448,384,shift,3,把零件送到绿色位置。,3,0.061739,0.019588
+2434,filtered,so101,448,384,shift,2,把零件送到蓝色位置。,1,0.030669,0.084239
+2435,filtered,so101,448,384,shift,1,把零件送到黄色位置。,1,0.030931,0.041835
+2436,filtered,so101,449,385,shift,0,Move it to the red slot.,0,0.045247,0.068406
+2437,filtered,so101,449,385,shift,3,Move it to the green slot.,3,0.087187,0.0077
+2438,filtered,so101,449,385,shift,2,Move it to the blue slot.,2,0.033504,0.004459
+2439,filtered,so101,449,385,shift,1,Move it to the yellow slot.,1,0.012608,0.049019
+2440,filtered,so101,450,386,shift,0,把零件送到红色位置。,1,0.047111,0.035218
+2441,filtered,so101,450,386,shift,3,把零件送到绿色位置。,3,0.094116,0.04887
+2442,filtered,so101,450,386,shift,2,把零件送到蓝色位置。,2,0.025575,0.048552
+2443,filtered,so101,450,386,shift,1,把零件送到黄色位置。,1,0.103976,0.003937
+2444,filtered,so101,451,387,shift,0,Move it to the red slot.,0,0.109755,0.013668
+2445,filtered,so101,451,387,shift,3,Move it to the green slot.,3,0.085713,0.02216
+2446,filtered,so101,451,387,shift,2,Move it to the blue slot.,2,0.085203,0.009515
+2447,filtered,so101,451,387,shift,1,Move it to the yellow slot.,1,0.122336,0.046695
+2448,filtered,so101,452,388,shift,0,把零件送到红色位置。,1,0.090374,0.032236
+2449,filtered,so101,452,388,shift,3,把零件送到绿色位置。,3,0.040571,0.111638
+2450,filtered,so101,452,388,shift,2,把零件送到蓝色位置。,1,0.02805,0.026086
+2451,filtered,so101,452,388,shift,1,把零件送到黄色位置。,3,0.022863,0.017399
+2452,filtered,so101,453,389,shift,0,Move it to the red slot.,0,0.045007,0.038664
+2453,filtered,so101,453,389,shift,3,Move it to the green slot.,3,0.056257,0.007756
+2454,filtered,so101,453,389,shift,2,Move it to the blue slot.,2,0.019888,0.017416
+2455,filtered,so101,453,389,shift,1,Move it to the yellow slot.,1,0.040363,0.067344
+2456,filtered,so101,454,390,shift,0,把零件送到红色位置。,1,0.045539,0.0579
+2457,filtered,so101,454,390,shift,3,把零件送到绿色位置。,3,0.053211,0.052461
+2458,filtered,so101,454,390,shift,2,把零件送到蓝色位置。,1,0.101133,0.000506
+2459,filtered,so101,454,390,shift,1,把零件送到黄色位置。,1,0.028454,0.017056
+2460,filtered,so101,455,391,shift,0,Move it to the red slot.,0,0.147104,0.043783
+2461,filtered,so101,455,391,shift,3,Move it to the green slot.,3,0.034112,0.059589
+2462,filtered,so101,455,391,shift,2,Move it to the blue slot.,2,0.050781,0.045643
+2463,filtered,so101,455,391,shift,1,Move it to the yellow slot.,1,0.02477,0.082799
+2464,filtered,so101,456,392,shift,1,Move it to the red slot.,1,0.045395,0.039498
+2465,filtered,so101,456,392,shift,0,Move it to the green slot.,0,0.02514,0.057445
+2466,filtered,so101,456,392,shift,3,Move it to the blue slot.,3,0.037223,0.031488
+2467,filtered,so101,456,392,shift,2,Move it to the yellow slot.,2,0.103213,0.000673
+2468,filtered,so101,457,393,shift,1,把零件送到红色位置。,3,0.055468,0.066644
+2469,filtered,so101,457,393,shift,0,把零件送到绿色位置。,2,0.079606,0.024889
+2470,filtered,so101,457,393,shift,3,把零件送到蓝色位置。,3,0.020174,0.025855
+2471,filtered,so101,457,393,shift,2,把零件送到黄色位置。,2,0.019946,0.018761
+2472,filtered,so101,458,394,shift,1,Move it to the red slot.,1,0.08035,0.058102
+2473,filtered,so101,458,394,shift,0,Move it to the green slot.,0,0.068362,0.034609
+2474,filtered,so101,458,394,shift,3,Move it to the blue slot.,3,0.059406,0.005058
+2475,filtered,so101,458,394,shift,2,Move it to the yellow slot.,2,0.043587,0.029833
+2476,filtered,so101,459,395,shift,1,把零件送到红色位置。,1,0.023023,0.030193
+2477,filtered,so101,459,395,shift,0,把零件送到绿色位置。,0,0.106151,0.003864
+2478,filtered,so101,459,395,shift,3,把零件送到蓝色位置。,3,0.036228,0.018592
+2479,filtered,so101,459,395,shift,2,把零件送到黄色位置。,2,0.013795,0.053938
+2480,filtered,so101,460,396,shift,1,Move it to the red slot.,1,0.09711,0.043303
+2481,filtered,so101,460,396,shift,0,Move it to the green slot.,0,0.048683,0.051363
+2482,filtered,so101,460,396,shift,3,Move it to the blue slot.,3,0.049367,0.049908
+2483,filtered,so101,460,396,shift,2,Move it to the yellow slot.,2,0.048858,0.011526
+2484,filtered,so101,461,397,shift,1,把零件送到红色位置。,1,0.037825,0.011031
+2485,filtered,so101,461,397,shift,0,把零件送到绿色位置。,0,0.048935,0.016082
+2486,filtered,so101,461,397,shift,3,把零件送到蓝色位置。,3,0.051838,0.034181
+2487,filtered,so101,461,397,shift,2,把零件送到黄色位置。,2,0.036354,0.028136
+2488,filtered,so101,462,398,shift,1,Move it to the red slot.,1,0.049131,0.04402
+2489,filtered,so101,462,398,shift,0,Move it to the green slot.,0,0.099158,0.044258
+2490,filtered,so101,462,398,shift,3,Move it to the blue slot.,3,0.049692,0.014685
+2491,filtered,so101,462,398,shift,2,Move it to the yellow slot.,2,0.035034,0.016518
+2492,filtered,so101,463,399,shift,1,把零件送到红色位置。,1,0.079367,0.047499
+2493,filtered,so101,463,399,shift,0,把零件送到绿色位置。,1,0.057928,0.006975
+2494,filtered,so101,463,399,shift,3,把零件送到蓝色位置。,3,0.013671,0.063816
+2495,filtered,so101,463,399,shift,2,把零件送到黄色位置。,2,0.037992,0.025617
+2496,filtered,so101,464,400,shift,2,把零件送到红色位置。,2,0.009523,0.074951
+2497,filtered,so101,464,400,shift,1,把零件送到绿色位置。,1,0.042078,0.020598
+2498,filtered,so101,464,400,shift,0,把零件送到蓝色位置。,1,0.066987,0.001661
+2499,filtered,so101,464,400,shift,3,把零件送到黄色位置。,3,0.045196,0.000986
+2500,filtered,so101,465,401,shift,2,Move it to the red slot.,2,0.041619,0.052222
+2501,filtered,so101,465,401,shift,1,Move it to the green slot.,1,0.092086,0.018372
+2502,filtered,so101,465,401,shift,0,Move it to the blue slot.,0,0.071537,0.014456
+2503,filtered,so101,465,401,shift,3,Move it to the yellow slot.,3,0.042323,0.014271
+2504,filtered,so101,466,402,shift,2,把零件送到红色位置。,2,0.006492,0.022377
+2505,filtered,so101,466,402,shift,1,把零件送到绿色位置。,1,0.084872,0.002488
+2506,filtered,so101,466,402,shift,0,把零件送到蓝色位置。,1,0.044467,0.034457
+2507,filtered,so101,466,402,shift,3,把零件送到黄色位置。,3,0.020354,0.109936
+2508,filtered,so101,467,403,shift,2,Move it to the red slot.,2,0.053628,0.054293
+2509,filtered,so101,467,403,shift,1,Move it to the green slot.,1,0.078226,0.012919
+2510,filtered,so101,467,403,shift,0,Move it to the blue slot.,0,0.078773,0.003117
+2511,filtered,so101,467,403,shift,3,Move it to the yellow slot.,3,0.061381,0.025565
+2512,filtered,so101,468,404,shift,2,把零件送到红色位置。,2,0.055656,0.032044
+2513,filtered,so101,468,404,shift,1,把零件送到绿色位置。,1,0.038415,0.025608
+2514,filtered,so101,468,404,shift,0,把零件送到蓝色位置。,0,0.09339,0.026941
+2515,filtered,so101,468,404,shift,3,把零件送到黄色位置。,3,0.03004,0.048831
+2516,filtered,so101,469,405,shift,2,Move it to the red slot.,2,0.034944,0.000994
+2517,filtered,so101,469,405,shift,1,Move it to the green slot.,1,0.107559,0.016297
+2518,filtered,so101,469,405,shift,0,Move it to the blue slot.,0,0.042759,0.022375
+2519,filtered,so101,469,405,shift,3,Move it to the yellow slot.,3,0.017178,0.043621
+2520,filtered,so101,470,406,shift,2,把零件送到红色位置。,2,0.045818,0.028803
+2521,filtered,so101,470,406,shift,1,把零件送到绿色位置。,1,0.03298,0.026364
+2522,filtered,so101,470,406,shift,0,把零件送到蓝色位置。,1,0.011363,0.01674
+2523,filtered,so101,470,406,shift,3,把零件送到黄色位置。,3,0.019218,0.018593
+2524,filtered,so101,471,407,shift,2,Move it to the red slot.,2,0.042061,0.016766
+2525,filtered,so101,471,407,shift,1,Move it to the green slot.,1,0.053266,0.006072
+2526,filtered,so101,471,407,shift,0,Move it to the blue slot.,0,0.083363,0.036701
+2527,filtered,so101,471,407,shift,3,Move it to the yellow slot.,3,0.082869,0.000776
+2528,filtered,so101,472,408,shift,3,Move it to the red slot.,3,0.030252,0.036815
+2529,filtered,so101,472,408,shift,2,Move it to the green slot.,2,0.048275,0.006782
+2530,filtered,so101,472,408,shift,1,Move it to the blue slot.,1,0.107989,0.029121
+2531,filtered,so101,472,408,shift,0,Move it to the yellow slot.,0,0.065912,0.06068
+2532,filtered,so101,473,409,shift,3,把零件送到红色位置。,3,0.021652,0.022013
+2533,filtered,so101,473,409,shift,2,把零件送到绿色位置。,2,0.016821,0.035777
+2534,filtered,so101,473,409,shift,1,把零件送到蓝色位置。,1,0.072315,0.029119
+2535,filtered,so101,473,409,shift,0,把零件送到黄色位置。,0,0.028839,0.041417
+2536,filtered,so101,474,410,shift,3,Move it to the red slot.,3,0.030689,0.034477
+2537,filtered,so101,474,410,shift,2,Move it to the green slot.,2,0.015945,0.026281
+2538,filtered,so101,474,410,shift,1,Move it to the blue slot.,1,0.036318,0.058517
+2539,filtered,so101,474,410,shift,0,Move it to the yellow slot.,0,0.034119,0.096284
+2540,filtered,so101,475,411,shift,3,把零件送到红色位置。,3,0.032843,0.023364
+2541,filtered,so101,475,411,shift,2,把零件送到绿色位置。,2,0.03711,0.03026
+2542,filtered,so101,475,411,shift,1,把零件送到蓝色位置。,1,0.024681,0.032588
+2543,filtered,so101,475,411,shift,0,把零件送到黄色位置。,0,0.076926,0.054242
+2544,filtered,so101,476,412,shift,3,Move it to the red slot.,3,0.032143,0.026253
+2545,filtered,so101,476,412,shift,2,Move it to the green slot.,2,0.017412,0.045022
+2546,filtered,so101,476,412,shift,1,Move it to the blue slot.,1,0.014736,0.029582
+2547,filtered,so101,476,412,shift,0,Move it to the yellow slot.,0,0.10479,0.002765
+2548,filtered,so101,477,413,shift,3,把零件送到红色位置。,3,0.019452,0.03432
+2549,filtered,so101,477,413,shift,2,把零件送到绿色位置。,2,0.08534,0.031181
+2550,filtered,so101,477,413,shift,1,把零件送到蓝色位置。,1,0.098427,0.000203
+2551,filtered,so101,477,413,shift,0,把零件送到黄色位置。,0,0.08817,0.116697
+2552,filtered,so101,478,414,shift,3,Move it to the red slot.,3,0.056232,0.062146
+2553,filtered,so101,478,414,shift,2,Move it to the green slot.,2,0.027555,0.06534
+2554,filtered,so101,478,414,shift,1,Move it to the blue slot.,1,0.070863,0.018191
+2555,filtered,so101,478,414,shift,0,Move it to the yellow slot.,0,0.065673,0.057655
+2556,filtered,so101,479,415,shift,3,把零件送到红色位置。,3,0.053445,0.032726
+2557,filtered,so101,479,415,shift,2,把零件送到绿色位置。,2,0.035829,0.027678
+2558,filtered,so101,479,415,shift,1,把零件送到蓝色位置。,1,0.051689,0.00787
+2559,filtered,so101,479,415,shift,0,把零件送到黄色位置。,0,0.116194,0.039825
