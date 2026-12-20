@@ -1,0 +1,9 @@
+{
+  "seed": 1319,
+  "selected": 5,
+  "train_pairs": 2304,
+  "val_pairs": 192,
+  "seconds": 104.85156264000034,
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "peak_mib": 2911.69873046875
+}

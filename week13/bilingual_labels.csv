@@ -1,0 +1,2497 @@
+robot,scene,frame,split,kind,instruction,target
+scara,0,0,train,single,Place the part in the red socket.,0
+scara,0,0,train,first,"Use the red fixture, not the green one.",0
+scara,0,0,train,last,Ignore the green fixture. Use the red one.,0
+scara,0,0,train,zh_one,选择红色夹具。,0
+scara,0,0,train,zh_two,放入红色的槽位。,0
+scara,0,0,train,zh_contrast,不要绿色，请选红色。,0
+scara,0,0,train,single,Place the part in the green socket.,1
+scara,0,0,train,first,"Use the green fixture, not the blue one.",1
+scara,0,0,train,last,Ignore the blue fixture. Use the green one.,1
+scara,0,0,train,zh_one,选择绿色夹具。,1
+scara,0,0,train,zh_two,放入绿色的槽位。,1
+scara,0,0,train,zh_contrast,不要蓝色，请选绿色。,1
+scara,0,0,train,single,Place the part in the blue socket.,2
+scara,0,0,train,first,"Use the blue fixture, not the yellow one.",2
+scara,0,0,train,last,Ignore the yellow fixture. Use the blue one.,2
+scara,0,0,train,zh_one,选择蓝色夹具。,2
+scara,0,0,train,zh_two,放入蓝色的槽位。,2
+scara,0,0,train,zh_contrast,不要黄色，请选蓝色。,2
+scara,0,0,train,single,Place the part in the yellow socket.,3
+scara,0,0,train,first,"Use the yellow fixture, not the red one.",3
+scara,0,0,train,last,Ignore the red fixture. Use the yellow one.,3
+scara,0,0,train,zh_one,选择黄色夹具。,3
+scara,0,0,train,zh_two,放入黄色的槽位。,3
+scara,0,0,train,zh_contrast,不要红色，请选黄色。,3
+scara,1,1,train,single,Place the part in the red socket.,0
+scara,1,1,train,first,"Use the red fixture, not the blue one.",0
+scara,1,1,train,last,Ignore the blue fixture. Use the red one.,0
+scara,1,1,train,zh_one,选择红色夹具。,0
+scara,1,1,train,zh_two,放入红色的槽位。,0
+scara,1,1,train,zh_contrast,不要蓝色，请选红色。,0
+scara,1,1,train,single,Place the part in the green socket.,1
+scara,1,1,train,first,"Use the green fixture, not the yellow one.",1
+scara,1,1,train,last,Ignore the yellow fixture. Use the green one.,1
+scara,1,1,train,zh_one,选择绿色夹具。,1
+scara,1,1,train,zh_two,放入绿色的槽位。,1
+scara,1,1,train,zh_contrast,不要黄色，请选绿色。,1
+scara,1,1,train,single,Place the part in the blue socket.,2
+scara,1,1,train,first,"Use the blue fixture, not the red one.",2
+scara,1,1,train,last,Ignore the red fixture. Use the blue one.,2
+scara,1,1,train,zh_one,选择蓝色夹具。,2
+scara,1,1,train,zh_two,放入蓝色的槽位。,2
+scara,1,1,train,zh_contrast,不要红色，请选蓝色。,2
+scara,1,1,train,single,Place the part in the yellow socket.,3
+scara,1,1,train,first,"Use the yellow fixture, not the green one.",3
+scara,1,1,train,last,Ignore the green fixture. Use the yellow one.,3
+scara,1,1,train,zh_one,选择黄色夹具。,3
+scara,1,1,train,zh_two,放入黄色的槽位。,3
+scara,1,1,train,zh_contrast,不要绿色，请选黄色。,3
+scara,2,2,train,single,Place the part in the red socket.,0
+scara,2,2,train,first,"Use the red fixture, not the yellow one.",0
+scara,2,2,train,last,Ignore the yellow fixture. Use the red one.,0
+scara,2,2,train,zh_one,选择红色夹具。,0
+scara,2,2,train,zh_two,放入红色的槽位。,0
+scara,2,2,train,zh_contrast,不要黄色，请选红色。,0
+scara,2,2,train,single,Place the part in the green socket.,1
+scara,2,2,train,first,"Use the green fixture, not the red one.",1
+scara,2,2,train,last,Ignore the red fixture. Use the green one.,1
+scara,2,2,train,zh_one,选择绿色夹具。,1
+scara,2,2,train,zh_two,放入绿色的槽位。,1
+scara,2,2,train,zh_contrast,不要红色，请选绿色。,1
+scara,2,2,train,single,Place the part in the blue socket.,2
+scara,2,2,train,first,"Use the blue fixture, not the green one.",2
+scara,2,2,train,last,Ignore the green fixture. Use the blue one.,2
+scara,2,2,train,zh_one,选择蓝色夹具。,2
+scara,2,2,train,zh_two,放入蓝色的槽位。,2
+scara,2,2,train,zh_contrast,不要绿色，请选蓝色。,2
+scara,2,2,train,single,Place the part in the yellow socket.,3
+scara,2,2,train,first,"Use the yellow fixture, not the blue one.",3
+scara,2,2,train,last,Ignore the blue fixture. Use the yellow one.,3
+scara,2,2,train,zh_one,选择黄色夹具。,3
+scara,2,2,train,zh_two,放入黄色的槽位。,3
+scara,2,2,train,zh_contrast,不要蓝色，请选黄色。,3
+scara,3,3,train,single,Place the part in the red socket.,0
+scara,3,3,train,first,"Use the red fixture, not the green one.",0
+scara,3,3,train,last,Ignore the green fixture. Use the red one.,0
+scara,3,3,train,zh_one,选择红色夹具。,0
+scara,3,3,train,zh_two,放入红色的槽位。,0
+scara,3,3,train,zh_contrast,不要绿色，请选红色。,0
+scara,3,3,train,single,Place the part in the green socket.,1
+scara,3,3,train,first,"Use the green fixture, not the blue one.",1
+scara,3,3,train,last,Ignore the blue fixture. Use the green one.,1
+scara,3,3,train,zh_one,选择绿色夹具。,1
+scara,3,3,train,zh_two,放入绿色的槽位。,1
+scara,3,3,train,zh_contrast,不要蓝色，请选绿色。,1
+scara,3,3,train,single,Place the part in the blue socket.,2
+scara,3,3,train,first,"Use the blue fixture, not the yellow one.",2
+scara,3,3,train,last,Ignore the yellow fixture. Use the blue one.,2
+scara,3,3,train,zh_one,选择蓝色夹具。,2
+scara,3,3,train,zh_two,放入蓝色的槽位。,2
+scara,3,3,train,zh_contrast,不要黄色，请选蓝色。,2
+scara,3,3,train,single,Place the part in the yellow socket.,3
+scara,3,3,train,first,"Use the yellow fixture, not the red one.",3
+scara,3,3,train,last,Ignore the red fixture. Use the yellow one.,3
+scara,3,3,train,zh_one,选择黄色夹具。,3
+scara,3,3,train,zh_two,放入黄色的槽位。,3
+scara,3,3,train,zh_contrast,不要红色，请选黄色。,3
+scara,4,4,train,single,Place the part in the red socket.,0
+scara,4,4,train,first,"Use the red fixture, not the blue one.",0
+scara,4,4,train,last,Ignore the blue fixture. Use the red one.,0
+scara,4,4,train,zh_one,选择红色夹具。,0
+scara,4,4,train,zh_two,放入红色的槽位。,0
+scara,4,4,train,zh_contrast,不要蓝色，请选红色。,0
+scara,4,4,train,single,Place the part in the green socket.,1
+scara,4,4,train,first,"Use the green fixture, not the yellow one.",1
+scara,4,4,train,last,Ignore the yellow fixture. Use the green one.,1
+scara,4,4,train,zh_one,选择绿色夹具。,1
+scara,4,4,train,zh_two,放入绿色的槽位。,1
+scara,4,4,train,zh_contrast,不要黄色，请选绿色。,1
+scara,4,4,train,single,Place the part in the blue socket.,2
+scara,4,4,train,first,"Use the blue fixture, not the red one.",2
+scara,4,4,train,last,Ignore the red fixture. Use the blue one.,2
+scara,4,4,train,zh_one,选择蓝色夹具。,2
+scara,4,4,train,zh_two,放入蓝色的槽位。,2
+scara,4,4,train,zh_contrast,不要红色，请选蓝色。,2
+scara,4,4,train,single,Place the part in the yellow socket.,3
+scara,4,4,train,first,"Use the yellow fixture, not the green one.",3
+scara,4,4,train,last,Ignore the green fixture. Use the yellow one.,3
+scara,4,4,train,zh_one,选择黄色夹具。,3
+scara,4,4,train,zh_two,放入黄色的槽位。,3
+scara,4,4,train,zh_contrast,不要绿色，请选黄色。,3
+scara,5,5,train,single,Place the part in the red socket.,0
+scara,5,5,train,first,"Use the red fixture, not the yellow one.",0
+scara,5,5,train,last,Ignore the yellow fixture. Use the red one.,0
+scara,5,5,train,zh_one,选择红色夹具。,0
+scara,5,5,train,zh_two,放入红色的槽位。,0
+scara,5,5,train,zh_contrast,不要黄色，请选红色。,0
+scara,5,5,train,single,Place the part in the green socket.,1
+scara,5,5,train,first,"Use the green fixture, not the red one.",1
+scara,5,5,train,last,Ignore the red fixture. Use the green one.,1
+scara,5,5,train,zh_one,选择绿色夹具。,1
+scara,5,5,train,zh_two,放入绿色的槽位。,1
+scara,5,5,train,zh_contrast,不要红色，请选绿色。,1
+scara,5,5,train,single,Place the part in the blue socket.,2
+scara,5,5,train,first,"Use the blue fixture, not the green one.",2
+scara,5,5,train,last,Ignore the green fixture. Use the blue one.,2
+scara,5,5,train,zh_one,选择蓝色夹具。,2
+scara,5,5,train,zh_two,放入蓝色的槽位。,2
+scara,5,5,train,zh_contrast,不要绿色，请选蓝色。,2
+scara,5,5,train,single,Place the part in the yellow socket.,3
+scara,5,5,train,first,"Use the yellow fixture, not the blue one.",3
+scara,5,5,train,last,Ignore the blue fixture. Use the yellow one.,3
+scara,5,5,train,zh_one,选择黄色夹具。,3
+scara,5,5,train,zh_two,放入黄色的槽位。,3
+scara,5,5,train,zh_contrast,不要蓝色，请选黄色。,3
+scara,6,6,train,single,Place the part in the red socket.,3
+scara,6,6,train,first,"Use the red fixture, not the green one.",3
+scara,6,6,train,last,Ignore the green fixture. Use the red one.,3
+scara,6,6,train,zh_one,选择红色夹具。,3
+scara,6,6,train,zh_two,放入红色的槽位。,3
+scara,6,6,train,zh_contrast,不要绿色，请选红色。,3
+scara,6,6,train,single,Place the part in the green socket.,0
+scara,6,6,train,first,"Use the green fixture, not the blue one.",0
+scara,6,6,train,last,Ignore the blue fixture. Use the green one.,0
+scara,6,6,train,zh_one,选择绿色夹具。,0
+scara,6,6,train,zh_two,放入绿色的槽位。,0
+scara,6,6,train,zh_contrast,不要蓝色，请选绿色。,0
+scara,6,6,train,single,Place the part in the blue socket.,1
+scara,6,6,train,first,"Use the blue fixture, not the yellow one.",1
+scara,6,6,train,last,Ignore the yellow fixture. Use the blue one.,1
+scara,6,6,train,zh_one,选择蓝色夹具。,1
+scara,6,6,train,zh_two,放入蓝色的槽位。,1
+scara,6,6,train,zh_contrast,不要黄色，请选蓝色。,1
+scara,6,6,train,single,Place the part in the yellow socket.,2
+scara,6,6,train,first,"Use the yellow fixture, not the red one.",2
+scara,6,6,train,last,Ignore the red fixture. Use the yellow one.,2
+scara,6,6,train,zh_one,选择黄色夹具。,2
+scara,6,6,train,zh_two,放入黄色的槽位。,2
+scara,6,6,train,zh_contrast,不要红色，请选黄色。,2
+scara,7,7,train,single,Place the part in the red socket.,3
+scara,7,7,train,first,"Use the red fixture, not the blue one.",3
+scara,7,7,train,last,Ignore the blue fixture. Use the red one.,3
+scara,7,7,train,zh_one,选择红色夹具。,3
+scara,7,7,train,zh_two,放入红色的槽位。,3
+scara,7,7,train,zh_contrast,不要蓝色，请选红色。,3
+scara,7,7,train,single,Place the part in the green socket.,0
+scara,7,7,train,first,"Use the green fixture, not the yellow one.",0
+scara,7,7,train,last,Ignore the yellow fixture. Use the green one.,0
+scara,7,7,train,zh_one,选择绿色夹具。,0
+scara,7,7,train,zh_two,放入绿色的槽位。,0
+scara,7,7,train,zh_contrast,不要黄色，请选绿色。,0
+scara,7,7,train,single,Place the part in the blue socket.,1
+scara,7,7,train,first,"Use the blue fixture, not the red one.",1
+scara,7,7,train,last,Ignore the red fixture. Use the blue one.,1
+scara,7,7,train,zh_one,选择蓝色夹具。,1
+scara,7,7,train,zh_two,放入蓝色的槽位。,1
+scara,7,7,train,zh_contrast,不要红色，请选蓝色。,1
+scara,7,7,train,single,Place the part in the yellow socket.,2
+scara,7,7,train,first,"Use the yellow fixture, not the green one.",2
+scara,7,7,train,last,Ignore the green fixture. Use the yellow one.,2
+scara,7,7,train,zh_one,选择黄色夹具。,2
+scara,7,7,train,zh_two,放入黄色的槽位。,2
+scara,7,7,train,zh_contrast,不要绿色，请选黄色。,2
+scara,8,8,train,single,Place the part in the red socket.,3
+scara,8,8,train,first,"Use the red fixture, not the yellow one.",3
+scara,8,8,train,last,Ignore the yellow fixture. Use the red one.,3
+scara,8,8,train,zh_one,选择红色夹具。,3
+scara,8,8,train,zh_two,放入红色的槽位。,3
+scara,8,8,train,zh_contrast,不要黄色，请选红色。,3
+scara,8,8,train,single,Place the part in the green socket.,0
+scara,8,8,train,first,"Use the green fixture, not the red one.",0
+scara,8,8,train,last,Ignore the red fixture. Use the green one.,0
+scara,8,8,train,zh_one,选择绿色夹具。,0
+scara,8,8,train,zh_two,放入绿色的槽位。,0
+scara,8,8,train,zh_contrast,不要红色，请选绿色。,0
+scara,8,8,train,single,Place the part in the blue socket.,1
+scara,8,8,train,first,"Use the blue fixture, not the green one.",1
+scara,8,8,train,last,Ignore the green fixture. Use the blue one.,1
+scara,8,8,train,zh_one,选择蓝色夹具。,1
+scara,8,8,train,zh_two,放入蓝色的槽位。,1
+scara,8,8,train,zh_contrast,不要绿色，请选蓝色。,1
+scara,8,8,train,single,Place the part in the yellow socket.,2
+scara,8,8,train,first,"Use the yellow fixture, not the blue one.",2
+scara,8,8,train,last,Ignore the blue fixture. Use the yellow one.,2
+scara,8,8,train,zh_one,选择黄色夹具。,2
+scara,8,8,train,zh_two,放入黄色的槽位。,2
+scara,8,8,train,zh_contrast,不要蓝色，请选黄色。,2
+scara,9,9,train,single,Place the part in the red socket.,3
+scara,9,9,train,first,"Use the red fixture, not the green one.",3
+scara,9,9,train,last,Ignore the green fixture. Use the red one.,3
+scara,9,9,train,zh_one,选择红色夹具。,3
+scara,9,9,train,zh_two,放入红色的槽位。,3
+scara,9,9,train,zh_contrast,不要绿色，请选红色。,3
+scara,9,9,train,single,Place the part in the green socket.,0
+scara,9,9,train,first,"Use the green fixture, not the blue one.",0
+scara,9,9,train,last,Ignore the blue fixture. Use the green one.,0
+scara,9,9,train,zh_one,选择绿色夹具。,0
+scara,9,9,train,zh_two,放入绿色的槽位。,0
+scara,9,9,train,zh_contrast,不要蓝色，请选绿色。,0
+scara,9,9,train,single,Place the part in the blue socket.,1
+scara,9,9,train,first,"Use the blue fixture, not the yellow one.",1
+scara,9,9,train,last,Ignore the yellow fixture. Use the blue one.,1
+scara,9,9,train,zh_one,选择蓝色夹具。,1
+scara,9,9,train,zh_two,放入蓝色的槽位。,1
+scara,9,9,train,zh_contrast,不要黄色，请选蓝色。,1
+scara,9,9,train,single,Place the part in the yellow socket.,2
+scara,9,9,train,first,"Use the yellow fixture, not the red one.",2
+scara,9,9,train,last,Ignore the red fixture. Use the yellow one.,2
+scara,9,9,train,zh_one,选择黄色夹具。,2
+scara,9,9,train,zh_two,放入黄色的槽位。,2
+scara,9,9,train,zh_contrast,不要红色，请选黄色。,2
+scara,10,10,train,single,Place the part in the red socket.,3
+scara,10,10,train,first,"Use the red fixture, not the blue one.",3
+scara,10,10,train,last,Ignore the blue fixture. Use the red one.,3
+scara,10,10,train,zh_one,选择红色夹具。,3
+scara,10,10,train,zh_two,放入红色的槽位。,3
+scara,10,10,train,zh_contrast,不要蓝色，请选红色。,3
+scara,10,10,train,single,Place the part in the green socket.,0
+scara,10,10,train,first,"Use the green fixture, not the yellow one.",0
+scara,10,10,train,last,Ignore the yellow fixture. Use the green one.,0
+scara,10,10,train,zh_one,选择绿色夹具。,0
+scara,10,10,train,zh_two,放入绿色的槽位。,0
+scara,10,10,train,zh_contrast,不要黄色，请选绿色。,0
+scara,10,10,train,single,Place the part in the blue socket.,1
+scara,10,10,train,first,"Use the blue fixture, not the red one.",1
+scara,10,10,train,last,Ignore the red fixture. Use the blue one.,1
+scara,10,10,train,zh_one,选择蓝色夹具。,1
+scara,10,10,train,zh_two,放入蓝色的槽位。,1
+scara,10,10,train,zh_contrast,不要红色，请选蓝色。,1
+scara,10,10,train,single,Place the part in the yellow socket.,2
+scara,10,10,train,first,"Use the yellow fixture, not the green one.",2
+scara,10,10,train,last,Ignore the green fixture. Use the yellow one.,2
+scara,10,10,train,zh_one,选择黄色夹具。,2
+scara,10,10,train,zh_two,放入黄色的槽位。,2
+scara,10,10,train,zh_contrast,不要绿色，请选黄色。,2
+scara,11,11,train,single,Place the part in the red socket.,3
+scara,11,11,train,first,"Use the red fixture, not the yellow one.",3
+scara,11,11,train,last,Ignore the yellow fixture. Use the red one.,3
+scara,11,11,train,zh_one,选择红色夹具。,3
+scara,11,11,train,zh_two,放入红色的槽位。,3
+scara,11,11,train,zh_contrast,不要黄色，请选红色。,3
+scara,11,11,train,single,Place the part in the green socket.,0
+scara,11,11,train,first,"Use the green fixture, not the red one.",0
+scara,11,11,train,last,Ignore the red fixture. Use the green one.,0
+scara,11,11,train,zh_one,选择绿色夹具。,0
+scara,11,11,train,zh_two,放入绿色的槽位。,0
+scara,11,11,train,zh_contrast,不要红色，请选绿色。,0
+scara,11,11,train,single,Place the part in the blue socket.,1
+scara,11,11,train,first,"Use the blue fixture, not the green one.",1
+scara,11,11,train,last,Ignore the green fixture. Use the blue one.,1
+scara,11,11,train,zh_one,选择蓝色夹具。,1
+scara,11,11,train,zh_two,放入蓝色的槽位。,1
+scara,11,11,train,zh_contrast,不要绿色，请选蓝色。,1
+scara,11,11,train,single,Place the part in the yellow socket.,2
+scara,11,11,train,first,"Use the yellow fixture, not the blue one.",2
+scara,11,11,train,last,Ignore the blue fixture. Use the yellow one.,2
+scara,11,11,train,zh_one,选择黄色夹具。,2
+scara,11,11,train,zh_two,放入黄色的槽位。,2
+scara,11,11,train,zh_contrast,不要蓝色，请选黄色。,2
+scara,12,12,train,single,Place the part in the red socket.,2
+scara,12,12,train,first,"Use the red fixture, not the green one.",2
+scara,12,12,train,last,Ignore the green fixture. Use the red one.,2
+scara,12,12,train,zh_one,选择红色夹具。,2
+scara,12,12,train,zh_two,放入红色的槽位。,2
+scara,12,12,train,zh_contrast,不要绿色，请选红色。,2
+scara,12,12,train,single,Place the part in the green socket.,3
+scara,12,12,train,first,"Use the green fixture, not the blue one.",3
+scara,12,12,train,last,Ignore the blue fixture. Use the green one.,3
+scara,12,12,train,zh_one,选择绿色夹具。,3
+scara,12,12,train,zh_two,放入绿色的槽位。,3
+scara,12,12,train,zh_contrast,不要蓝色，请选绿色。,3
+scara,12,12,train,single,Place the part in the blue socket.,0
+scara,12,12,train,first,"Use the blue fixture, not the yellow one.",0
+scara,12,12,train,last,Ignore the yellow fixture. Use the blue one.,0
+scara,12,12,train,zh_one,选择蓝色夹具。,0
+scara,12,12,train,zh_two,放入蓝色的槽位。,0
+scara,12,12,train,zh_contrast,不要黄色，请选蓝色。,0
+scara,12,12,train,single,Place the part in the yellow socket.,1
+scara,12,12,train,first,"Use the yellow fixture, not the red one.",1
+scara,12,12,train,last,Ignore the red fixture. Use the yellow one.,1
+scara,12,12,train,zh_one,选择黄色夹具。,1
+scara,12,12,train,zh_two,放入黄色的槽位。,1
+scara,12,12,train,zh_contrast,不要红色，请选黄色。,1
+scara,13,13,train,single,Place the part in the red socket.,2
+scara,13,13,train,first,"Use the red fixture, not the blue one.",2
+scara,13,13,train,last,Ignore the blue fixture. Use the red one.,2
+scara,13,13,train,zh_one,选择红色夹具。,2
+scara,13,13,train,zh_two,放入红色的槽位。,2
+scara,13,13,train,zh_contrast,不要蓝色，请选红色。,2
+scara,13,13,train,single,Place the part in the green socket.,3
+scara,13,13,train,first,"Use the green fixture, not the yellow one.",3
+scara,13,13,train,last,Ignore the yellow fixture. Use the green one.,3
+scara,13,13,train,zh_one,选择绿色夹具。,3
+scara,13,13,train,zh_two,放入绿色的槽位。,3
+scara,13,13,train,zh_contrast,不要黄色，请选绿色。,3
+scara,13,13,train,single,Place the part in the blue socket.,0
+scara,13,13,train,first,"Use the blue fixture, not the red one.",0
+scara,13,13,train,last,Ignore the red fixture. Use the blue one.,0
+scara,13,13,train,zh_one,选择蓝色夹具。,0
+scara,13,13,train,zh_two,放入蓝色的槽位。,0
+scara,13,13,train,zh_contrast,不要红色，请选蓝色。,0
+scara,13,13,train,single,Place the part in the yellow socket.,1
+scara,13,13,train,first,"Use the yellow fixture, not the green one.",1
+scara,13,13,train,last,Ignore the green fixture. Use the yellow one.,1
+scara,13,13,train,zh_one,选择黄色夹具。,1
+scara,13,13,train,zh_two,放入黄色的槽位。,1
+scara,13,13,train,zh_contrast,不要绿色，请选黄色。,1
+scara,14,14,train,single,Place the part in the red socket.,2
+scara,14,14,train,first,"Use the red fixture, not the yellow one.",2
+scara,14,14,train,last,Ignore the yellow fixture. Use the red one.,2
+scara,14,14,train,zh_one,选择红色夹具。,2
+scara,14,14,train,zh_two,放入红色的槽位。,2
+scara,14,14,train,zh_contrast,不要黄色，请选红色。,2
+scara,14,14,train,single,Place the part in the green socket.,3
+scara,14,14,train,first,"Use the green fixture, not the red one.",3
+scara,14,14,train,last,Ignore the red fixture. Use the green one.,3
+scara,14,14,train,zh_one,选择绿色夹具。,3
+scara,14,14,train,zh_two,放入绿色的槽位。,3
+scara,14,14,train,zh_contrast,不要红色，请选绿色。,3
+scara,14,14,train,single,Place the part in the blue socket.,0
+scara,14,14,train,first,"Use the blue fixture, not the green one.",0
+scara,14,14,train,last,Ignore the green fixture. Use the blue one.,0
+scara,14,14,train,zh_one,选择蓝色夹具。,0
+scara,14,14,train,zh_two,放入蓝色的槽位。,0
+scara,14,14,train,zh_contrast,不要绿色，请选蓝色。,0
+scara,14,14,train,single,Place the part in the yellow socket.,1
+scara,14,14,train,first,"Use the yellow fixture, not the blue one.",1
+scara,14,14,train,last,Ignore the blue fixture. Use the yellow one.,1
+scara,14,14,train,zh_one,选择黄色夹具。,1
+scara,14,14,train,zh_two,放入黄色的槽位。,1
+scara,14,14,train,zh_contrast,不要蓝色，请选黄色。,1
+scara,15,15,train,single,Place the part in the red socket.,2
+scara,15,15,train,first,"Use the red fixture, not the green one.",2
+scara,15,15,train,last,Ignore the green fixture. Use the red one.,2
+scara,15,15,train,zh_one,选择红色夹具。,2
+scara,15,15,train,zh_two,放入红色的槽位。,2
+scara,15,15,train,zh_contrast,不要绿色，请选红色。,2
+scara,15,15,train,single,Place the part in the green socket.,3
+scara,15,15,train,first,"Use the green fixture, not the blue one.",3
+scara,15,15,train,last,Ignore the blue fixture. Use the green one.,3
+scara,15,15,train,zh_one,选择绿色夹具。,3
+scara,15,15,train,zh_two,放入绿色的槽位。,3
+scara,15,15,train,zh_contrast,不要蓝色，请选绿色。,3
+scara,15,15,train,single,Place the part in the blue socket.,0
+scara,15,15,train,first,"Use the blue fixture, not the yellow one.",0
+scara,15,15,train,last,Ignore the yellow fixture. Use the blue one.,0
+scara,15,15,train,zh_one,选择蓝色夹具。,0
+scara,15,15,train,zh_two,放入蓝色的槽位。,0
+scara,15,15,train,zh_contrast,不要黄色，请选蓝色。,0
+scara,15,15,train,single,Place the part in the yellow socket.,1
+scara,15,15,train,first,"Use the yellow fixture, not the red one.",1
+scara,15,15,train,last,Ignore the red fixture. Use the yellow one.,1
+scara,15,15,train,zh_one,选择黄色夹具。,1
+scara,15,15,train,zh_two,放入黄色的槽位。,1
+scara,15,15,train,zh_contrast,不要红色，请选黄色。,1
+scara,16,16,train,single,Place the part in the red socket.,2
+scara,16,16,train,first,"Use the red fixture, not the blue one.",2
+scara,16,16,train,last,Ignore the blue fixture. Use the red one.,2
+scara,16,16,train,zh_one,选择红色夹具。,2
+scara,16,16,train,zh_two,放入红色的槽位。,2
+scara,16,16,train,zh_contrast,不要蓝色，请选红色。,2
+scara,16,16,train,single,Place the part in the green socket.,3
+scara,16,16,train,first,"Use the green fixture, not the yellow one.",3
+scara,16,16,train,last,Ignore the yellow fixture. Use the green one.,3
+scara,16,16,train,zh_one,选择绿色夹具。,3
+scara,16,16,train,zh_two,放入绿色的槽位。,3
+scara,16,16,train,zh_contrast,不要黄色，请选绿色。,3
+scara,16,16,train,single,Place the part in the blue socket.,0
+scara,16,16,train,first,"Use the blue fixture, not the red one.",0
+scara,16,16,train,last,Ignore the red fixture. Use the blue one.,0
+scara,16,16,train,zh_one,选择蓝色夹具。,0
+scara,16,16,train,zh_two,放入蓝色的槽位。,0
+scara,16,16,train,zh_contrast,不要红色，请选蓝色。,0
+scara,16,16,train,single,Place the part in the yellow socket.,1
+scara,16,16,train,first,"Use the yellow fixture, not the green one.",1
+scara,16,16,train,last,Ignore the green fixture. Use the yellow one.,1
+scara,16,16,train,zh_one,选择黄色夹具。,1
+scara,16,16,train,zh_two,放入黄色的槽位。,1
+scara,16,16,train,zh_contrast,不要绿色，请选黄色。,1
+scara,17,17,train,single,Place the part in the red socket.,2
+scara,17,17,train,first,"Use the red fixture, not the yellow one.",2
+scara,17,17,train,last,Ignore the yellow fixture. Use the red one.,2
+scara,17,17,train,zh_one,选择红色夹具。,2
+scara,17,17,train,zh_two,放入红色的槽位。,2
+scara,17,17,train,zh_contrast,不要黄色，请选红色。,2
+scara,17,17,train,single,Place the part in the green socket.,3
+scara,17,17,train,first,"Use the green fixture, not the red one.",3
+scara,17,17,train,last,Ignore the red fixture. Use the green one.,3
+scara,17,17,train,zh_one,选择绿色夹具。,3
+scara,17,17,train,zh_two,放入绿色的槽位。,3
+scara,17,17,train,zh_contrast,不要红色，请选绿色。,3
+scara,17,17,train,single,Place the part in the blue socket.,0
+scara,17,17,train,first,"Use the blue fixture, not the green one.",0
+scara,17,17,train,last,Ignore the green fixture. Use the blue one.,0
+scara,17,17,train,zh_one,选择蓝色夹具。,0
+scara,17,17,train,zh_two,放入蓝色的槽位。,0
+scara,17,17,train,zh_contrast,不要绿色，请选蓝色。,0
+scara,17,17,train,single,Place the part in the yellow socket.,1
+scara,17,17,train,first,"Use the yellow fixture, not the blue one.",1
+scara,17,17,train,last,Ignore the blue fixture. Use the yellow one.,1
+scara,17,17,train,zh_one,选择黄色夹具。,1
+scara,17,17,train,zh_two,放入黄色的槽位。,1
+scara,17,17,train,zh_contrast,不要蓝色，请选黄色。,1
+scara,18,18,train,single,Place the part in the red socket.,1
+scara,18,18,train,first,"Use the red fixture, not the green one.",1
+scara,18,18,train,last,Ignore the green fixture. Use the red one.,1
+scara,18,18,train,zh_one,选择红色夹具。,1
+scara,18,18,train,zh_two,放入红色的槽位。,1
+scara,18,18,train,zh_contrast,不要绿色，请选红色。,1
+scara,18,18,train,single,Place the part in the green socket.,2
+scara,18,18,train,first,"Use the green fixture, not the blue one.",2
+scara,18,18,train,last,Ignore the blue fixture. Use the green one.,2
+scara,18,18,train,zh_one,选择绿色夹具。,2
+scara,18,18,train,zh_two,放入绿色的槽位。,2
+scara,18,18,train,zh_contrast,不要蓝色，请选绿色。,2
+scara,18,18,train,single,Place the part in the blue socket.,3
+scara,18,18,train,first,"Use the blue fixture, not the yellow one.",3
+scara,18,18,train,last,Ignore the yellow fixture. Use the blue one.,3
+scara,18,18,train,zh_one,选择蓝色夹具。,3
+scara,18,18,train,zh_two,放入蓝色的槽位。,3
+scara,18,18,train,zh_contrast,不要黄色，请选蓝色。,3
+scara,18,18,train,single,Place the part in the yellow socket.,0
+scara,18,18,train,first,"Use the yellow fixture, not the red one.",0
+scara,18,18,train,last,Ignore the red fixture. Use the yellow one.,0
+scara,18,18,train,zh_one,选择黄色夹具。,0
+scara,18,18,train,zh_two,放入黄色的槽位。,0
+scara,18,18,train,zh_contrast,不要红色，请选黄色。,0
+scara,19,19,train,single,Place the part in the red socket.,1
+scara,19,19,train,first,"Use the red fixture, not the blue one.",1
+scara,19,19,train,last,Ignore the blue fixture. Use the red one.,1
+scara,19,19,train,zh_one,选择红色夹具。,1
+scara,19,19,train,zh_two,放入红色的槽位。,1
+scara,19,19,train,zh_contrast,不要蓝色，请选红色。,1
+scara,19,19,train,single,Place the part in the green socket.,2
+scara,19,19,train,first,"Use the green fixture, not the yellow one.",2
+scara,19,19,train,last,Ignore the yellow fixture. Use the green one.,2
+scara,19,19,train,zh_one,选择绿色夹具。,2
+scara,19,19,train,zh_two,放入绿色的槽位。,2
+scara,19,19,train,zh_contrast,不要黄色，请选绿色。,2
+scara,19,19,train,single,Place the part in the blue socket.,3
+scara,19,19,train,first,"Use the blue fixture, not the red one.",3
+scara,19,19,train,last,Ignore the red fixture. Use the blue one.,3
+scara,19,19,train,zh_one,选择蓝色夹具。,3
+scara,19,19,train,zh_two,放入蓝色的槽位。,3
+scara,19,19,train,zh_contrast,不要红色，请选蓝色。,3
+scara,19,19,train,single,Place the part in the yellow socket.,0
+scara,19,19,train,first,"Use the yellow fixture, not the green one.",0
+scara,19,19,train,last,Ignore the green fixture. Use the yellow one.,0
+scara,19,19,train,zh_one,选择黄色夹具。,0
+scara,19,19,train,zh_two,放入黄色的槽位。,0
+scara,19,19,train,zh_contrast,不要绿色，请选黄色。,0
+scara,20,20,train,single,Place the part in the red socket.,1
+scara,20,20,train,first,"Use the red fixture, not the yellow one.",1
+scara,20,20,train,last,Ignore the yellow fixture. Use the red one.,1
+scara,20,20,train,zh_one,选择红色夹具。,1
+scara,20,20,train,zh_two,放入红色的槽位。,1
+scara,20,20,train,zh_contrast,不要黄色，请选红色。,1
+scara,20,20,train,single,Place the part in the green socket.,2
+scara,20,20,train,first,"Use the green fixture, not the red one.",2
+scara,20,20,train,last,Ignore the red fixture. Use the green one.,2
+scara,20,20,train,zh_one,选择绿色夹具。,2
+scara,20,20,train,zh_two,放入绿色的槽位。,2
+scara,20,20,train,zh_contrast,不要红色，请选绿色。,2
+scara,20,20,train,single,Place the part in the blue socket.,3
+scara,20,20,train,first,"Use the blue fixture, not the green one.",3
+scara,20,20,train,last,Ignore the green fixture. Use the blue one.,3
+scara,20,20,train,zh_one,选择蓝色夹具。,3
+scara,20,20,train,zh_two,放入蓝色的槽位。,3
+scara,20,20,train,zh_contrast,不要绿色，请选蓝色。,3
+scara,20,20,train,single,Place the part in the yellow socket.,0
+scara,20,20,train,first,"Use the yellow fixture, not the blue one.",0
+scara,20,20,train,last,Ignore the blue fixture. Use the yellow one.,0
+scara,20,20,train,zh_one,选择黄色夹具。,0
+scara,20,20,train,zh_two,放入黄色的槽位。,0
+scara,20,20,train,zh_contrast,不要蓝色，请选黄色。,0
+scara,21,21,train,single,Place the part in the red socket.,1
+scara,21,21,train,first,"Use the red fixture, not the green one.",1
+scara,21,21,train,last,Ignore the green fixture. Use the red one.,1
+scara,21,21,train,zh_one,选择红色夹具。,1
+scara,21,21,train,zh_two,放入红色的槽位。,1
+scara,21,21,train,zh_contrast,不要绿色，请选红色。,1
+scara,21,21,train,single,Place the part in the green socket.,2
+scara,21,21,train,first,"Use the green fixture, not the blue one.",2
+scara,21,21,train,last,Ignore the blue fixture. Use the green one.,2
+scara,21,21,train,zh_one,选择绿色夹具。,2
+scara,21,21,train,zh_two,放入绿色的槽位。,2
+scara,21,21,train,zh_contrast,不要蓝色，请选绿色。,2
+scara,21,21,train,single,Place the part in the blue socket.,3
+scara,21,21,train,first,"Use the blue fixture, not the yellow one.",3
+scara,21,21,train,last,Ignore the yellow fixture. Use the blue one.,3
+scara,21,21,train,zh_one,选择蓝色夹具。,3
+scara,21,21,train,zh_two,放入蓝色的槽位。,3
+scara,21,21,train,zh_contrast,不要黄色，请选蓝色。,3
+scara,21,21,train,single,Place the part in the yellow socket.,0
+scara,21,21,train,first,"Use the yellow fixture, not the red one.",0
+scara,21,21,train,last,Ignore the red fixture. Use the yellow one.,0
+scara,21,21,train,zh_one,选择黄色夹具。,0
+scara,21,21,train,zh_two,放入黄色的槽位。,0
+scara,21,21,train,zh_contrast,不要红色，请选黄色。,0
+scara,22,22,train,single,Place the part in the red socket.,1
+scara,22,22,train,first,"Use the red fixture, not the blue one.",1
+scara,22,22,train,last,Ignore the blue fixture. Use the red one.,1
+scara,22,22,train,zh_one,选择红色夹具。,1
+scara,22,22,train,zh_two,放入红色的槽位。,1
+scara,22,22,train,zh_contrast,不要蓝色，请选红色。,1
+scara,22,22,train,single,Place the part in the green socket.,2
+scara,22,22,train,first,"Use the green fixture, not the yellow one.",2
+scara,22,22,train,last,Ignore the yellow fixture. Use the green one.,2
+scara,22,22,train,zh_one,选择绿色夹具。,2
+scara,22,22,train,zh_two,放入绿色的槽位。,2
+scara,22,22,train,zh_contrast,不要黄色，请选绿色。,2
+scara,22,22,train,single,Place the part in the blue socket.,3
+scara,22,22,train,first,"Use the blue fixture, not the red one.",3
+scara,22,22,train,last,Ignore the red fixture. Use the blue one.,3
+scara,22,22,train,zh_one,选择蓝色夹具。,3
+scara,22,22,train,zh_two,放入蓝色的槽位。,3
+scara,22,22,train,zh_contrast,不要红色，请选蓝色。,3
+scara,22,22,train,single,Place the part in the yellow socket.,0
+scara,22,22,train,first,"Use the yellow fixture, not the green one.",0
+scara,22,22,train,last,Ignore the green fixture. Use the yellow one.,0
+scara,22,22,train,zh_one,选择黄色夹具。,0
+scara,22,22,train,zh_two,放入黄色的槽位。,0
+scara,22,22,train,zh_contrast,不要绿色，请选黄色。,0
+scara,23,23,train,single,Place the part in the red socket.,1
+scara,23,23,train,first,"Use the red fixture, not the yellow one.",1
+scara,23,23,train,last,Ignore the yellow fixture. Use the red one.,1
+scara,23,23,train,zh_one,选择红色夹具。,1
+scara,23,23,train,zh_two,放入红色的槽位。,1
+scara,23,23,train,zh_contrast,不要黄色，请选红色。,1
+scara,23,23,train,single,Place the part in the green socket.,2
+scara,23,23,train,first,"Use the green fixture, not the red one.",2
+scara,23,23,train,last,Ignore the red fixture. Use the green one.,2
+scara,23,23,train,zh_one,选择绿色夹具。,2
+scara,23,23,train,zh_two,放入绿色的槽位。,2
+scara,23,23,train,zh_contrast,不要红色，请选绿色。,2
+scara,23,23,train,single,Place the part in the blue socket.,3
+scara,23,23,train,first,"Use the blue fixture, not the green one.",3
+scara,23,23,train,last,Ignore the green fixture. Use the blue one.,3
+scara,23,23,train,zh_one,选择蓝色夹具。,3
+scara,23,23,train,zh_two,放入蓝色的槽位。,3
+scara,23,23,train,zh_contrast,不要绿色，请选蓝色。,3
+scara,23,23,train,single,Place the part in the yellow socket.,0
+scara,23,23,train,first,"Use the yellow fixture, not the blue one.",0
+scara,23,23,train,last,Ignore the blue fixture. Use the yellow one.,0
+scara,23,23,train,zh_one,选择黄色夹具。,0
+scara,23,23,train,zh_two,放入黄色的槽位。,0
+scara,23,23,train,zh_contrast,不要蓝色，请选黄色。,0
+scara,24,24,train,single,Place the part in the red socket.,0
+scara,24,24,train,first,"Use the red fixture, not the green one.",0
+scara,24,24,train,last,Ignore the green fixture. Use the red one.,0
+scara,24,24,train,zh_one,选择红色夹具。,0
+scara,24,24,train,zh_two,放入红色的槽位。,0
+scara,24,24,train,zh_contrast,不要绿色，请选红色。,0
+scara,24,24,train,single,Place the part in the green socket.,1
+scara,24,24,train,first,"Use the green fixture, not the blue one.",1
+scara,24,24,train,last,Ignore the blue fixture. Use the green one.,1
+scara,24,24,train,zh_one,选择绿色夹具。,1
+scara,24,24,train,zh_two,放入绿色的槽位。,1
+scara,24,24,train,zh_contrast,不要蓝色，请选绿色。,1
+scara,24,24,train,single,Place the part in the blue socket.,3
+scara,24,24,train,first,"Use the blue fixture, not the yellow one.",3
+scara,24,24,train,last,Ignore the yellow fixture. Use the blue one.,3
+scara,24,24,train,zh_one,选择蓝色夹具。,3
+scara,24,24,train,zh_two,放入蓝色的槽位。,3
+scara,24,24,train,zh_contrast,不要黄色，请选蓝色。,3
+scara,24,24,train,single,Place the part in the yellow socket.,2
+scara,24,24,train,first,"Use the yellow fixture, not the red one.",2
+scara,24,24,train,last,Ignore the red fixture. Use the yellow one.,2
+scara,24,24,train,zh_one,选择黄色夹具。,2
+scara,24,24,train,zh_two,放入黄色的槽位。,2
+scara,24,24,train,zh_contrast,不要红色，请选黄色。,2
+scara,25,25,train,single,Place the part in the red socket.,0
+scara,25,25,train,first,"Use the red fixture, not the blue one.",0
+scara,25,25,train,last,Ignore the blue fixture. Use the red one.,0
+scara,25,25,train,zh_one,选择红色夹具。,0
+scara,25,25,train,zh_two,放入红色的槽位。,0
+scara,25,25,train,zh_contrast,不要蓝色，请选红色。,0
+scara,25,25,train,single,Place the part in the green socket.,1
+scara,25,25,train,first,"Use the green fixture, not the yellow one.",1
+scara,25,25,train,last,Ignore the yellow fixture. Use the green one.,1
+scara,25,25,train,zh_one,选择绿色夹具。,1
+scara,25,25,train,zh_two,放入绿色的槽位。,1
+scara,25,25,train,zh_contrast,不要黄色，请选绿色。,1
+scara,25,25,train,single,Place the part in the blue socket.,3
+scara,25,25,train,first,"Use the blue fixture, not the red one.",3
+scara,25,25,train,last,Ignore the red fixture. Use the blue one.,3
+scara,25,25,train,zh_one,选择蓝色夹具。,3
+scara,25,25,train,zh_two,放入蓝色的槽位。,3
+scara,25,25,train,zh_contrast,不要红色，请选蓝色。,3
+scara,25,25,train,single,Place the part in the yellow socket.,2
+scara,25,25,train,first,"Use the yellow fixture, not the green one.",2
+scara,25,25,train,last,Ignore the green fixture. Use the yellow one.,2
+scara,25,25,train,zh_one,选择黄色夹具。,2
+scara,25,25,train,zh_two,放入黄色的槽位。,2
+scara,25,25,train,zh_contrast,不要绿色，请选黄色。,2
+scara,26,26,train,single,Place the part in the red socket.,0
+scara,26,26,train,first,"Use the red fixture, not the yellow one.",0
+scara,26,26,train,last,Ignore the yellow fixture. Use the red one.,0
+scara,26,26,train,zh_one,选择红色夹具。,0
+scara,26,26,train,zh_two,放入红色的槽位。,0
+scara,26,26,train,zh_contrast,不要黄色，请选红色。,0
+scara,26,26,train,single,Place the part in the green socket.,1
+scara,26,26,train,first,"Use the green fixture, not the red one.",1
+scara,26,26,train,last,Ignore the red fixture. Use the green one.,1
+scara,26,26,train,zh_one,选择绿色夹具。,1
+scara,26,26,train,zh_two,放入绿色的槽位。,1
+scara,26,26,train,zh_contrast,不要红色，请选绿色。,1
+scara,26,26,train,single,Place the part in the blue socket.,3
+scara,26,26,train,first,"Use the blue fixture, not the green one.",3
+scara,26,26,train,last,Ignore the green fixture. Use the blue one.,3
+scara,26,26,train,zh_one,选择蓝色夹具。,3
+scara,26,26,train,zh_two,放入蓝色的槽位。,3
+scara,26,26,train,zh_contrast,不要绿色，请选蓝色。,3
+scara,26,26,train,single,Place the part in the yellow socket.,2
+scara,26,26,train,first,"Use the yellow fixture, not the blue one.",2
+scara,26,26,train,last,Ignore the blue fixture. Use the yellow one.,2
+scara,26,26,train,zh_one,选择黄色夹具。,2
+scara,26,26,train,zh_two,放入黄色的槽位。,2
+scara,26,26,train,zh_contrast,不要蓝色，请选黄色。,2
+scara,27,27,train,single,Place the part in the red socket.,0
+scara,27,27,train,first,"Use the red fixture, not the green one.",0
+scara,27,27,train,last,Ignore the green fixture. Use the red one.,0
+scara,27,27,train,zh_one,选择红色夹具。,0
+scara,27,27,train,zh_two,放入红色的槽位。,0
+scara,27,27,train,zh_contrast,不要绿色，请选红色。,0
+scara,27,27,train,single,Place the part in the green socket.,1
+scara,27,27,train,first,"Use the green fixture, not the blue one.",1
+scara,27,27,train,last,Ignore the blue fixture. Use the green one.,1
+scara,27,27,train,zh_one,选择绿色夹具。,1
+scara,27,27,train,zh_two,放入绿色的槽位。,1
+scara,27,27,train,zh_contrast,不要蓝色，请选绿色。,1
+scara,27,27,train,single,Place the part in the blue socket.,3
+scara,27,27,train,first,"Use the blue fixture, not the yellow one.",3
+scara,27,27,train,last,Ignore the yellow fixture. Use the blue one.,3
+scara,27,27,train,zh_one,选择蓝色夹具。,3
+scara,27,27,train,zh_two,放入蓝色的槽位。,3
+scara,27,27,train,zh_contrast,不要黄色，请选蓝色。,3
+scara,27,27,train,single,Place the part in the yellow socket.,2
+scara,27,27,train,first,"Use the yellow fixture, not the red one.",2
+scara,27,27,train,last,Ignore the red fixture. Use the yellow one.,2
+scara,27,27,train,zh_one,选择黄色夹具。,2
+scara,27,27,train,zh_two,放入黄色的槽位。,2
+scara,27,27,train,zh_contrast,不要红色，请选黄色。,2
+scara,28,28,train,single,Place the part in the red socket.,0
+scara,28,28,train,first,"Use the red fixture, not the blue one.",0
+scara,28,28,train,last,Ignore the blue fixture. Use the red one.,0
+scara,28,28,train,zh_one,选择红色夹具。,0
+scara,28,28,train,zh_two,放入红色的槽位。,0
+scara,28,28,train,zh_contrast,不要蓝色，请选红色。,0
+scara,28,28,train,single,Place the part in the green socket.,1
+scara,28,28,train,first,"Use the green fixture, not the yellow one.",1
+scara,28,28,train,last,Ignore the yellow fixture. Use the green one.,1
+scara,28,28,train,zh_one,选择绿色夹具。,1
+scara,28,28,train,zh_two,放入绿色的槽位。,1
+scara,28,28,train,zh_contrast,不要黄色，请选绿色。,1
+scara,28,28,train,single,Place the part in the blue socket.,3
+scara,28,28,train,first,"Use the blue fixture, not the red one.",3
+scara,28,28,train,last,Ignore the red fixture. Use the blue one.,3
+scara,28,28,train,zh_one,选择蓝色夹具。,3
+scara,28,28,train,zh_two,放入蓝色的槽位。,3
+scara,28,28,train,zh_contrast,不要红色，请选蓝色。,3
+scara,28,28,train,single,Place the part in the yellow socket.,2
+scara,28,28,train,first,"Use the yellow fixture, not the green one.",2
+scara,28,28,train,last,Ignore the green fixture. Use the yellow one.,2
+scara,28,28,train,zh_one,选择黄色夹具。,2
+scara,28,28,train,zh_two,放入黄色的槽位。,2
+scara,28,28,train,zh_contrast,不要绿色，请选黄色。,2
+scara,29,29,train,single,Place the part in the red socket.,0
+scara,29,29,train,first,"Use the red fixture, not the yellow one.",0
+scara,29,29,train,last,Ignore the yellow fixture. Use the red one.,0
+scara,29,29,train,zh_one,选择红色夹具。,0
+scara,29,29,train,zh_two,放入红色的槽位。,0
+scara,29,29,train,zh_contrast,不要黄色，请选红色。,0
+scara,29,29,train,single,Place the part in the green socket.,1
+scara,29,29,train,first,"Use the green fixture, not the red one.",1
+scara,29,29,train,last,Ignore the red fixture. Use the green one.,1
+scara,29,29,train,zh_one,选择绿色夹具。,1
+scara,29,29,train,zh_two,放入绿色的槽位。,1
+scara,29,29,train,zh_contrast,不要红色，请选绿色。,1
+scara,29,29,train,single,Place the part in the blue socket.,3
+scara,29,29,train,first,"Use the blue fixture, not the green one.",3
+scara,29,29,train,last,Ignore the green fixture. Use the blue one.,3
+scara,29,29,train,zh_one,选择蓝色夹具。,3
+scara,29,29,train,zh_two,放入蓝色的槽位。,3
+scara,29,29,train,zh_contrast,不要绿色，请选蓝色。,3
+scara,29,29,train,single,Place the part in the yellow socket.,2
+scara,29,29,train,first,"Use the yellow fixture, not the blue one.",2
+scara,29,29,train,last,Ignore the blue fixture. Use the yellow one.,2
+scara,29,29,train,zh_one,选择黄色夹具。,2
+scara,29,29,train,zh_two,放入黄色的槽位。,2
+scara,29,29,train,zh_contrast,不要蓝色，请选黄色。,2
+scara,30,30,train,single,Place the part in the red socket.,2
+scara,30,30,train,first,"Use the red fixture, not the green one.",2
+scara,30,30,train,last,Ignore the green fixture. Use the red one.,2
+scara,30,30,train,zh_one,选择红色夹具。,2
+scara,30,30,train,zh_two,放入红色的槽位。,2
+scara,30,30,train,zh_contrast,不要绿色，请选红色。,2
+scara,30,30,train,single,Place the part in the green socket.,0
+scara,30,30,train,first,"Use the green fixture, not the blue one.",0
+scara,30,30,train,last,Ignore the blue fixture. Use the green one.,0
+scara,30,30,train,zh_one,选择绿色夹具。,0
+scara,30,30,train,zh_two,放入绿色的槽位。,0
+scara,30,30,train,zh_contrast,不要蓝色，请选绿色。,0
+scara,30,30,train,single,Place the part in the blue socket.,1
+scara,30,30,train,first,"Use the blue fixture, not the yellow one.",1
+scara,30,30,train,last,Ignore the yellow fixture. Use the blue one.,1
+scara,30,30,train,zh_one,选择蓝色夹具。,1
+scara,30,30,train,zh_two,放入蓝色的槽位。,1
+scara,30,30,train,zh_contrast,不要黄色，请选蓝色。,1
+scara,30,30,train,single,Place the part in the yellow socket.,3
+scara,30,30,train,first,"Use the yellow fixture, not the red one.",3
+scara,30,30,train,last,Ignore the red fixture. Use the yellow one.,3
+scara,30,30,train,zh_one,选择黄色夹具。,3
+scara,30,30,train,zh_two,放入黄色的槽位。,3
+scara,30,30,train,zh_contrast,不要红色，请选黄色。,3
+scara,31,31,train,single,Place the part in the red socket.,2
+scara,31,31,train,first,"Use the red fixture, not the blue one.",2
+scara,31,31,train,last,Ignore the blue fixture. Use the red one.,2
+scara,31,31,train,zh_one,选择红色夹具。,2
+scara,31,31,train,zh_two,放入红色的槽位。,2
+scara,31,31,train,zh_contrast,不要蓝色，请选红色。,2
+scara,31,31,train,single,Place the part in the green socket.,0
+scara,31,31,train,first,"Use the green fixture, not the yellow one.",0
+scara,31,31,train,last,Ignore the yellow fixture. Use the green one.,0
+scara,31,31,train,zh_one,选择绿色夹具。,0
+scara,31,31,train,zh_two,放入绿色的槽位。,0
+scara,31,31,train,zh_contrast,不要黄色，请选绿色。,0
+scara,31,31,train,single,Place the part in the blue socket.,1
+scara,31,31,train,first,"Use the blue fixture, not the red one.",1
+scara,31,31,train,last,Ignore the red fixture. Use the blue one.,1
+scara,31,31,train,zh_one,选择蓝色夹具。,1
+scara,31,31,train,zh_two,放入蓝色的槽位。,1
+scara,31,31,train,zh_contrast,不要红色，请选蓝色。,1
+scara,31,31,train,single,Place the part in the yellow socket.,3
+scara,31,31,train,first,"Use the yellow fixture, not the green one.",3
+scara,31,31,train,last,Ignore the green fixture. Use the yellow one.,3
+scara,31,31,train,zh_one,选择黄色夹具。,3
+scara,31,31,train,zh_two,放入黄色的槽位。,3
+scara,31,31,train,zh_contrast,不要绿色，请选黄色。,3
+scara,32,32,train,single,Place the part in the red socket.,2
+scara,32,32,train,first,"Use the red fixture, not the yellow one.",2
+scara,32,32,train,last,Ignore the yellow fixture. Use the red one.,2
+scara,32,32,train,zh_one,选择红色夹具。,2
+scara,32,32,train,zh_two,放入红色的槽位。,2
+scara,32,32,train,zh_contrast,不要黄色，请选红色。,2
+scara,32,32,train,single,Place the part in the green socket.,0
+scara,32,32,train,first,"Use the green fixture, not the red one.",0
+scara,32,32,train,last,Ignore the red fixture. Use the green one.,0
+scara,32,32,train,zh_one,选择绿色夹具。,0
+scara,32,32,train,zh_two,放入绿色的槽位。,0
+scara,32,32,train,zh_contrast,不要红色，请选绿色。,0
+scara,32,32,train,single,Place the part in the blue socket.,1
+scara,32,32,train,first,"Use the blue fixture, not the green one.",1
+scara,32,32,train,last,Ignore the green fixture. Use the blue one.,1
+scara,32,32,train,zh_one,选择蓝色夹具。,1
+scara,32,32,train,zh_two,放入蓝色的槽位。,1
+scara,32,32,train,zh_contrast,不要绿色，请选蓝色。,1
+scara,32,32,train,single,Place the part in the yellow socket.,3
+scara,32,32,train,first,"Use the yellow fixture, not the blue one.",3
+scara,32,32,train,last,Ignore the blue fixture. Use the yellow one.,3
+scara,32,32,train,zh_one,选择黄色夹具。,3
+scara,32,32,train,zh_two,放入黄色的槽位。,3
+scara,32,32,train,zh_contrast,不要蓝色，请选黄色。,3
+scara,33,33,train,single,Place the part in the red socket.,2
+scara,33,33,train,first,"Use the red fixture, not the green one.",2
+scara,33,33,train,last,Ignore the green fixture. Use the red one.,2
+scara,33,33,train,zh_one,选择红色夹具。,2
+scara,33,33,train,zh_two,放入红色的槽位。,2
+scara,33,33,train,zh_contrast,不要绿色，请选红色。,2
+scara,33,33,train,single,Place the part in the green socket.,0
+scara,33,33,train,first,"Use the green fixture, not the blue one.",0
+scara,33,33,train,last,Ignore the blue fixture. Use the green one.,0
+scara,33,33,train,zh_one,选择绿色夹具。,0
+scara,33,33,train,zh_two,放入绿色的槽位。,0
+scara,33,33,train,zh_contrast,不要蓝色，请选绿色。,0
+scara,33,33,train,single,Place the part in the blue socket.,1
+scara,33,33,train,first,"Use the blue fixture, not the yellow one.",1
+scara,33,33,train,last,Ignore the yellow fixture. Use the blue one.,1
+scara,33,33,train,zh_one,选择蓝色夹具。,1
+scara,33,33,train,zh_two,放入蓝色的槽位。,1
+scara,33,33,train,zh_contrast,不要黄色，请选蓝色。,1
+scara,33,33,train,single,Place the part in the yellow socket.,3
+scara,33,33,train,first,"Use the yellow fixture, not the red one.",3
+scara,33,33,train,last,Ignore the red fixture. Use the yellow one.,3
+scara,33,33,train,zh_one,选择黄色夹具。,3
+scara,33,33,train,zh_two,放入黄色的槽位。,3
+scara,33,33,train,zh_contrast,不要红色，请选黄色。,3
+scara,34,34,train,single,Place the part in the red socket.,2
+scara,34,34,train,first,"Use the red fixture, not the blue one.",2
+scara,34,34,train,last,Ignore the blue fixture. Use the red one.,2
+scara,34,34,train,zh_one,选择红色夹具。,2
+scara,34,34,train,zh_two,放入红色的槽位。,2
+scara,34,34,train,zh_contrast,不要蓝色，请选红色。,2
+scara,34,34,train,single,Place the part in the green socket.,0
+scara,34,34,train,first,"Use the green fixture, not the yellow one.",0
+scara,34,34,train,last,Ignore the yellow fixture. Use the green one.,0
+scara,34,34,train,zh_one,选择绿色夹具。,0
+scara,34,34,train,zh_two,放入绿色的槽位。,0
+scara,34,34,train,zh_contrast,不要黄色，请选绿色。,0
+scara,34,34,train,single,Place the part in the blue socket.,1
+scara,34,34,train,first,"Use the blue fixture, not the red one.",1
+scara,34,34,train,last,Ignore the red fixture. Use the blue one.,1
+scara,34,34,train,zh_one,选择蓝色夹具。,1
+scara,34,34,train,zh_two,放入蓝色的槽位。,1
+scara,34,34,train,zh_contrast,不要红色，请选蓝色。,1
+scara,34,34,train,single,Place the part in the yellow socket.,3
+scara,34,34,train,first,"Use the yellow fixture, not the green one.",3
+scara,34,34,train,last,Ignore the green fixture. Use the yellow one.,3
+scara,34,34,train,zh_one,选择黄色夹具。,3
+scara,34,34,train,zh_two,放入黄色的槽位。,3
+scara,34,34,train,zh_contrast,不要绿色，请选黄色。,3
+scara,35,35,train,single,Place the part in the red socket.,2
+scara,35,35,train,first,"Use the red fixture, not the yellow one.",2
+scara,35,35,train,last,Ignore the yellow fixture. Use the red one.,2
+scara,35,35,train,zh_one,选择红色夹具。,2
+scara,35,35,train,zh_two,放入红色的槽位。,2
+scara,35,35,train,zh_contrast,不要黄色，请选红色。,2
+scara,35,35,train,single,Place the part in the green socket.,0
+scara,35,35,train,first,"Use the green fixture, not the red one.",0
+scara,35,35,train,last,Ignore the red fixture. Use the green one.,0
+scara,35,35,train,zh_one,选择绿色夹具。,0
+scara,35,35,train,zh_two,放入绿色的槽位。,0
+scara,35,35,train,zh_contrast,不要红色，请选绿色。,0
+scara,35,35,train,single,Place the part in the blue socket.,1
+scara,35,35,train,first,"Use the blue fixture, not the green one.",1
+scara,35,35,train,last,Ignore the green fixture. Use the blue one.,1
+scara,35,35,train,zh_one,选择蓝色夹具。,1
+scara,35,35,train,zh_two,放入蓝色的槽位。,1
+scara,35,35,train,zh_contrast,不要绿色，请选蓝色。,1
+scara,35,35,train,single,Place the part in the yellow socket.,3
+scara,35,35,train,first,"Use the yellow fixture, not the blue one.",3
+scara,35,35,train,last,Ignore the blue fixture. Use the yellow one.,3
+scara,35,35,train,zh_one,选择黄色夹具。,3
+scara,35,35,train,zh_two,放入黄色的槽位。,3
+scara,35,35,train,zh_contrast,不要蓝色，请选黄色。,3
+scara,36,36,train,single,Place the part in the red socket.,3
+scara,36,36,train,first,"Use the red fixture, not the green one.",3
+scara,36,36,train,last,Ignore the green fixture. Use the red one.,3
+scara,36,36,train,zh_one,选择红色夹具。,3
+scara,36,36,train,zh_two,放入红色的槽位。,3
+scara,36,36,train,zh_contrast,不要绿色，请选红色。,3
+scara,36,36,train,single,Place the part in the green socket.,2
+scara,36,36,train,first,"Use the green fixture, not the blue one.",2
+scara,36,36,train,last,Ignore the blue fixture. Use the green one.,2
+scara,36,36,train,zh_one,选择绿色夹具。,2
+scara,36,36,train,zh_two,放入绿色的槽位。,2
+scara,36,36,train,zh_contrast,不要蓝色，请选绿色。,2
+scara,36,36,train,single,Place the part in the blue socket.,0
+scara,36,36,train,first,"Use the blue fixture, not the yellow one.",0
+scara,36,36,train,last,Ignore the yellow fixture. Use the blue one.,0
+scara,36,36,train,zh_one,选择蓝色夹具。,0
+scara,36,36,train,zh_two,放入蓝色的槽位。,0
+scara,36,36,train,zh_contrast,不要黄色，请选蓝色。,0
+scara,36,36,train,single,Place the part in the yellow socket.,1
+scara,36,36,train,first,"Use the yellow fixture, not the red one.",1
+scara,36,36,train,last,Ignore the red fixture. Use the yellow one.,1
+scara,36,36,train,zh_one,选择黄色夹具。,1
+scara,36,36,train,zh_two,放入黄色的槽位。,1
+scara,36,36,train,zh_contrast,不要红色，请选黄色。,1
+scara,37,37,train,single,Place the part in the red socket.,3
+scara,37,37,train,first,"Use the red fixture, not the blue one.",3
+scara,37,37,train,last,Ignore the blue fixture. Use the red one.,3
+scara,37,37,train,zh_one,选择红色夹具。,3
+scara,37,37,train,zh_two,放入红色的槽位。,3
+scara,37,37,train,zh_contrast,不要蓝色，请选红色。,3
+scara,37,37,train,single,Place the part in the green socket.,2
+scara,37,37,train,first,"Use the green fixture, not the yellow one.",2
+scara,37,37,train,last,Ignore the yellow fixture. Use the green one.,2
+scara,37,37,train,zh_one,选择绿色夹具。,2
+scara,37,37,train,zh_two,放入绿色的槽位。,2
+scara,37,37,train,zh_contrast,不要黄色，请选绿色。,2
+scara,37,37,train,single,Place the part in the blue socket.,0
+scara,37,37,train,first,"Use the blue fixture, not the red one.",0
+scara,37,37,train,last,Ignore the red fixture. Use the blue one.,0
+scara,37,37,train,zh_one,选择蓝色夹具。,0
+scara,37,37,train,zh_two,放入蓝色的槽位。,0
+scara,37,37,train,zh_contrast,不要红色，请选蓝色。,0
+scara,37,37,train,single,Place the part in the yellow socket.,1
+scara,37,37,train,first,"Use the yellow fixture, not the green one.",1
+scara,37,37,train,last,Ignore the green fixture. Use the yellow one.,1
+scara,37,37,train,zh_one,选择黄色夹具。,1
+scara,37,37,train,zh_two,放入黄色的槽位。,1
+scara,37,37,train,zh_contrast,不要绿色，请选黄色。,1
+scara,38,38,train,single,Place the part in the red socket.,3
+scara,38,38,train,first,"Use the red fixture, not the yellow one.",3
+scara,38,38,train,last,Ignore the yellow fixture. Use the red one.,3
+scara,38,38,train,zh_one,选择红色夹具。,3
+scara,38,38,train,zh_two,放入红色的槽位。,3
+scara,38,38,train,zh_contrast,不要黄色，请选红色。,3
+scara,38,38,train,single,Place the part in the green socket.,2
+scara,38,38,train,first,"Use the green fixture, not the red one.",2
+scara,38,38,train,last,Ignore the red fixture. Use the green one.,2
+scara,38,38,train,zh_one,选择绿色夹具。,2
+scara,38,38,train,zh_two,放入绿色的槽位。,2
+scara,38,38,train,zh_contrast,不要红色，请选绿色。,2
+scara,38,38,train,single,Place the part in the blue socket.,0
+scara,38,38,train,first,"Use the blue fixture, not the green one.",0
+scara,38,38,train,last,Ignore the green fixture. Use the blue one.,0
+scara,38,38,train,zh_one,选择蓝色夹具。,0
+scara,38,38,train,zh_two,放入蓝色的槽位。,0
+scara,38,38,train,zh_contrast,不要绿色，请选蓝色。,0
+scara,38,38,train,single,Place the part in the yellow socket.,1
+scara,38,38,train,first,"Use the yellow fixture, not the blue one.",1
+scara,38,38,train,last,Ignore the blue fixture. Use the yellow one.,1
+scara,38,38,train,zh_one,选择黄色夹具。,1
+scara,38,38,train,zh_two,放入黄色的槽位。,1
+scara,38,38,train,zh_contrast,不要蓝色，请选黄色。,1
+scara,39,39,train,single,Place the part in the red socket.,3
+scara,39,39,train,first,"Use the red fixture, not the green one.",3
+scara,39,39,train,last,Ignore the green fixture. Use the red one.,3
+scara,39,39,train,zh_one,选择红色夹具。,3
+scara,39,39,train,zh_two,放入红色的槽位。,3
+scara,39,39,train,zh_contrast,不要绿色，请选红色。,3
+scara,39,39,train,single,Place the part in the green socket.,2
+scara,39,39,train,first,"Use the green fixture, not the blue one.",2
+scara,39,39,train,last,Ignore the blue fixture. Use the green one.,2
+scara,39,39,train,zh_one,选择绿色夹具。,2
+scara,39,39,train,zh_two,放入绿色的槽位。,2
+scara,39,39,train,zh_contrast,不要蓝色，请选绿色。,2
+scara,39,39,train,single,Place the part in the blue socket.,0
+scara,39,39,train,first,"Use the blue fixture, not the yellow one.",0
+scara,39,39,train,last,Ignore the yellow fixture. Use the blue one.,0
+scara,39,39,train,zh_one,选择蓝色夹具。,0
+scara,39,39,train,zh_two,放入蓝色的槽位。,0
+scara,39,39,train,zh_contrast,不要黄色，请选蓝色。,0
+scara,39,39,train,single,Place the part in the yellow socket.,1
+scara,39,39,train,first,"Use the yellow fixture, not the red one.",1
+scara,39,39,train,last,Ignore the red fixture. Use the yellow one.,1
+scara,39,39,train,zh_one,选择黄色夹具。,1
+scara,39,39,train,zh_two,放入黄色的槽位。,1
+scara,39,39,train,zh_contrast,不要红色，请选黄色。,1
+scara,40,40,train,single,Place the part in the red socket.,3
+scara,40,40,train,first,"Use the red fixture, not the blue one.",3
+scara,40,40,train,last,Ignore the blue fixture. Use the red one.,3
+scara,40,40,train,zh_one,选择红色夹具。,3
+scara,40,40,train,zh_two,放入红色的槽位。,3
+scara,40,40,train,zh_contrast,不要蓝色，请选红色。,3
+scara,40,40,train,single,Place the part in the green socket.,2
+scara,40,40,train,first,"Use the green fixture, not the yellow one.",2
+scara,40,40,train,last,Ignore the yellow fixture. Use the green one.,2
+scara,40,40,train,zh_one,选择绿色夹具。,2
+scara,40,40,train,zh_two,放入绿色的槽位。,2
+scara,40,40,train,zh_contrast,不要黄色，请选绿色。,2
+scara,40,40,train,single,Place the part in the blue socket.,0
+scara,40,40,train,first,"Use the blue fixture, not the red one.",0
+scara,40,40,train,last,Ignore the red fixture. Use the blue one.,0
+scara,40,40,train,zh_one,选择蓝色夹具。,0
+scara,40,40,train,zh_two,放入蓝色的槽位。,0
+scara,40,40,train,zh_contrast,不要红色，请选蓝色。,0
+scara,40,40,train,single,Place the part in the yellow socket.,1
+scara,40,40,train,first,"Use the yellow fixture, not the green one.",1
+scara,40,40,train,last,Ignore the green fixture. Use the yellow one.,1
+scara,40,40,train,zh_one,选择黄色夹具。,1
+scara,40,40,train,zh_two,放入黄色的槽位。,1
+scara,40,40,train,zh_contrast,不要绿色，请选黄色。,1
+scara,41,41,train,single,Place the part in the red socket.,3
+scara,41,41,train,first,"Use the red fixture, not the yellow one.",3
+scara,41,41,train,last,Ignore the yellow fixture. Use the red one.,3
+scara,41,41,train,zh_one,选择红色夹具。,3
+scara,41,41,train,zh_two,放入红色的槽位。,3
+scara,41,41,train,zh_contrast,不要黄色，请选红色。,3
+scara,41,41,train,single,Place the part in the green socket.,2
+scara,41,41,train,first,"Use the green fixture, not the red one.",2
+scara,41,41,train,last,Ignore the red fixture. Use the green one.,2
+scara,41,41,train,zh_one,选择绿色夹具。,2
+scara,41,41,train,zh_two,放入绿色的槽位。,2
+scara,41,41,train,zh_contrast,不要红色，请选绿色。,2
+scara,41,41,train,single,Place the part in the blue socket.,0
+scara,41,41,train,first,"Use the blue fixture, not the green one.",0
+scara,41,41,train,last,Ignore the green fixture. Use the blue one.,0
+scara,41,41,train,zh_one,选择蓝色夹具。,0
+scara,41,41,train,zh_two,放入蓝色的槽位。,0
+scara,41,41,train,zh_contrast,不要绿色，请选蓝色。,0
+scara,41,41,train,single,Place the part in the yellow socket.,1
+scara,41,41,train,first,"Use the yellow fixture, not the blue one.",1
+scara,41,41,train,last,Ignore the blue fixture. Use the yellow one.,1
+scara,41,41,train,zh_one,选择黄色夹具。,1
+scara,41,41,train,zh_two,放入黄色的槽位。,1
+scara,41,41,train,zh_contrast,不要蓝色，请选黄色。,1
+scara,42,42,train,single,Place the part in the red socket.,1
+scara,42,42,train,first,"Use the red fixture, not the green one.",1
+scara,42,42,train,last,Ignore the green fixture. Use the red one.,1
+scara,42,42,train,zh_one,选择红色夹具。,1
+scara,42,42,train,zh_two,放入红色的槽位。,1
+scara,42,42,train,zh_contrast,不要绿色，请选红色。,1
+scara,42,42,train,single,Place the part in the green socket.,3
+scara,42,42,train,first,"Use the green fixture, not the blue one.",3
+scara,42,42,train,last,Ignore the blue fixture. Use the green one.,3
+scara,42,42,train,zh_one,选择绿色夹具。,3
+scara,42,42,train,zh_two,放入绿色的槽位。,3
+scara,42,42,train,zh_contrast,不要蓝色，请选绿色。,3
+scara,42,42,train,single,Place the part in the blue socket.,2
+scara,42,42,train,first,"Use the blue fixture, not the yellow one.",2
+scara,42,42,train,last,Ignore the yellow fixture. Use the blue one.,2
+scara,42,42,train,zh_one,选择蓝色夹具。,2
+scara,42,42,train,zh_two,放入蓝色的槽位。,2
+scara,42,42,train,zh_contrast,不要黄色，请选蓝色。,2
+scara,42,42,train,single,Place the part in the yellow socket.,0
+scara,42,42,train,first,"Use the yellow fixture, not the red one.",0
+scara,42,42,train,last,Ignore the red fixture. Use the yellow one.,0
+scara,42,42,train,zh_one,选择黄色夹具。,0
+scara,42,42,train,zh_two,放入黄色的槽位。,0
+scara,42,42,train,zh_contrast,不要红色，请选黄色。,0
+scara,43,43,train,single,Place the part in the red socket.,1
+scara,43,43,train,first,"Use the red fixture, not the blue one.",1
+scara,43,43,train,last,Ignore the blue fixture. Use the red one.,1
+scara,43,43,train,zh_one,选择红色夹具。,1
+scara,43,43,train,zh_two,放入红色的槽位。,1
+scara,43,43,train,zh_contrast,不要蓝色，请选红色。,1
+scara,43,43,train,single,Place the part in the green socket.,3
+scara,43,43,train,first,"Use the green fixture, not the yellow one.",3
+scara,43,43,train,last,Ignore the yellow fixture. Use the green one.,3
+scara,43,43,train,zh_one,选择绿色夹具。,3
+scara,43,43,train,zh_two,放入绿色的槽位。,3
+scara,43,43,train,zh_contrast,不要黄色，请选绿色。,3
+scara,43,43,train,single,Place the part in the blue socket.,2
+scara,43,43,train,first,"Use the blue fixture, not the red one.",2
+scara,43,43,train,last,Ignore the red fixture. Use the blue one.,2
+scara,43,43,train,zh_one,选择蓝色夹具。,2
+scara,43,43,train,zh_two,放入蓝色的槽位。,2
+scara,43,43,train,zh_contrast,不要红色，请选蓝色。,2
+scara,43,43,train,single,Place the part in the yellow socket.,0
+scara,43,43,train,first,"Use the yellow fixture, not the green one.",0
+scara,43,43,train,last,Ignore the green fixture. Use the yellow one.,0
+scara,43,43,train,zh_one,选择黄色夹具。,0
+scara,43,43,train,zh_two,放入黄色的槽位。,0
+scara,43,43,train,zh_contrast,不要绿色，请选黄色。,0
+scara,44,44,train,single,Place the part in the red socket.,1
+scara,44,44,train,first,"Use the red fixture, not the yellow one.",1
+scara,44,44,train,last,Ignore the yellow fixture. Use the red one.,1
+scara,44,44,train,zh_one,选择红色夹具。,1
+scara,44,44,train,zh_two,放入红色的槽位。,1
+scara,44,44,train,zh_contrast,不要黄色，请选红色。,1
+scara,44,44,train,single,Place the part in the green socket.,3
+scara,44,44,train,first,"Use the green fixture, not the red one.",3
+scara,44,44,train,last,Ignore the red fixture. Use the green one.,3
+scara,44,44,train,zh_one,选择绿色夹具。,3
+scara,44,44,train,zh_two,放入绿色的槽位。,3
+scara,44,44,train,zh_contrast,不要红色，请选绿色。,3
+scara,44,44,train,single,Place the part in the blue socket.,2
+scara,44,44,train,first,"Use the blue fixture, not the green one.",2
+scara,44,44,train,last,Ignore the green fixture. Use the blue one.,2
+scara,44,44,train,zh_one,选择蓝色夹具。,2
+scara,44,44,train,zh_two,放入蓝色的槽位。,2
+scara,44,44,train,zh_contrast,不要绿色，请选蓝色。,2
+scara,44,44,train,single,Place the part in the yellow socket.,0
+scara,44,44,train,first,"Use the yellow fixture, not the blue one.",0
+scara,44,44,train,last,Ignore the blue fixture. Use the yellow one.,0
+scara,44,44,train,zh_one,选择黄色夹具。,0
+scara,44,44,train,zh_two,放入黄色的槽位。,0
+scara,44,44,train,zh_contrast,不要蓝色，请选黄色。,0
+scara,45,45,train,single,Place the part in the red socket.,1
+scara,45,45,train,first,"Use the red fixture, not the green one.",1
+scara,45,45,train,last,Ignore the green fixture. Use the red one.,1
+scara,45,45,train,zh_one,选择红色夹具。,1
+scara,45,45,train,zh_two,放入红色的槽位。,1
+scara,45,45,train,zh_contrast,不要绿色，请选红色。,1
+scara,45,45,train,single,Place the part in the green socket.,3
+scara,45,45,train,first,"Use the green fixture, not the blue one.",3
+scara,45,45,train,last,Ignore the blue fixture. Use the green one.,3
+scara,45,45,train,zh_one,选择绿色夹具。,3
+scara,45,45,train,zh_two,放入绿色的槽位。,3
+scara,45,45,train,zh_contrast,不要蓝色，请选绿色。,3
+scara,45,45,train,single,Place the part in the blue socket.,2
+scara,45,45,train,first,"Use the blue fixture, not the yellow one.",2
+scara,45,45,train,last,Ignore the yellow fixture. Use the blue one.,2
+scara,45,45,train,zh_one,选择蓝色夹具。,2
+scara,45,45,train,zh_two,放入蓝色的槽位。,2
+scara,45,45,train,zh_contrast,不要黄色，请选蓝色。,2
+scara,45,45,train,single,Place the part in the yellow socket.,0
+scara,45,45,train,first,"Use the yellow fixture, not the red one.",0
+scara,45,45,train,last,Ignore the red fixture. Use the yellow one.,0
+scara,45,45,train,zh_one,选择黄色夹具。,0
+scara,45,45,train,zh_two,放入黄色的槽位。,0
+scara,45,45,train,zh_contrast,不要红色，请选黄色。,0
+scara,46,46,train,single,Place the part in the red socket.,1
+scara,46,46,train,first,"Use the red fixture, not the blue one.",1
+scara,46,46,train,last,Ignore the blue fixture. Use the red one.,1
+scara,46,46,train,zh_one,选择红色夹具。,1
+scara,46,46,train,zh_two,放入红色的槽位。,1
+scara,46,46,train,zh_contrast,不要蓝色，请选红色。,1
+scara,46,46,train,single,Place the part in the green socket.,3
+scara,46,46,train,first,"Use the green fixture, not the yellow one.",3
+scara,46,46,train,last,Ignore the yellow fixture. Use the green one.,3
+scara,46,46,train,zh_one,选择绿色夹具。,3
+scara,46,46,train,zh_two,放入绿色的槽位。,3
+scara,46,46,train,zh_contrast,不要黄色，请选绿色。,3
+scara,46,46,train,single,Place the part in the blue socket.,2
+scara,46,46,train,first,"Use the blue fixture, not the red one.",2
+scara,46,46,train,last,Ignore the red fixture. Use the blue one.,2
+scara,46,46,train,zh_one,选择蓝色夹具。,2
+scara,46,46,train,zh_two,放入蓝色的槽位。,2
+scara,46,46,train,zh_contrast,不要红色，请选蓝色。,2
+scara,46,46,train,single,Place the part in the yellow socket.,0
+scara,46,46,train,first,"Use the yellow fixture, not the green one.",0
+scara,46,46,train,last,Ignore the green fixture. Use the yellow one.,0
+scara,46,46,train,zh_one,选择黄色夹具。,0
+scara,46,46,train,zh_two,放入黄色的槽位。,0
+scara,46,46,train,zh_contrast,不要绿色，请选黄色。,0
+scara,47,47,train,single,Place the part in the red socket.,1
+scara,47,47,train,first,"Use the red fixture, not the yellow one.",1
+scara,47,47,train,last,Ignore the yellow fixture. Use the red one.,1
+scara,47,47,train,zh_one,选择红色夹具。,1
+scara,47,47,train,zh_two,放入红色的槽位。,1
+scara,47,47,train,zh_contrast,不要黄色，请选红色。,1
+scara,47,47,train,single,Place the part in the green socket.,3
+scara,47,47,train,first,"Use the green fixture, not the red one.",3
+scara,47,47,train,last,Ignore the red fixture. Use the green one.,3
+scara,47,47,train,zh_one,选择绿色夹具。,3
+scara,47,47,train,zh_two,放入绿色的槽位。,3
+scara,47,47,train,zh_contrast,不要红色，请选绿色。,3
+scara,47,47,train,single,Place the part in the blue socket.,2
+scara,47,47,train,first,"Use the blue fixture, not the green one.",2
+scara,47,47,train,last,Ignore the green fixture. Use the blue one.,2
+scara,47,47,train,zh_one,选择蓝色夹具。,2
+scara,47,47,train,zh_two,放入蓝色的槽位。,2
+scara,47,47,train,zh_contrast,不要绿色，请选蓝色。,2
+scara,47,47,train,single,Place the part in the yellow socket.,0
+scara,47,47,train,first,"Use the yellow fixture, not the blue one.",0
+scara,47,47,train,last,Ignore the blue fixture. Use the yellow one.,0
+scara,47,47,train,zh_one,选择黄色夹具。,0
+scara,47,47,train,zh_two,放入黄色的槽位。,0
+scara,47,47,train,zh_contrast,不要蓝色，请选黄色。,0
+scara,48,48,train,single,Place the part in the red socket.,0
+scara,48,48,train,first,"Use the red fixture, not the green one.",0
+scara,48,48,train,last,Ignore the green fixture. Use the red one.,0
+scara,48,48,train,zh_one,选择红色夹具。,0
+scara,48,48,train,zh_two,放入红色的槽位。,0
+scara,48,48,train,zh_contrast,不要绿色，请选红色。,0
+scara,48,48,train,single,Place the part in the green socket.,2
+scara,48,48,train,first,"Use the green fixture, not the blue one.",2
+scara,48,48,train,last,Ignore the blue fixture. Use the green one.,2
+scara,48,48,train,zh_one,选择绿色夹具。,2
+scara,48,48,train,zh_two,放入绿色的槽位。,2
+scara,48,48,train,zh_contrast,不要蓝色，请选绿色。,2
+scara,48,48,train,single,Place the part in the blue socket.,1
+scara,48,48,train,first,"Use the blue fixture, not the yellow one.",1
+scara,48,48,train,last,Ignore the yellow fixture. Use the blue one.,1
+scara,48,48,train,zh_one,选择蓝色夹具。,1
+scara,48,48,train,zh_two,放入蓝色的槽位。,1
+scara,48,48,train,zh_contrast,不要黄色，请选蓝色。,1
+scara,48,48,train,single,Place the part in the yellow socket.,3
+scara,48,48,train,first,"Use the yellow fixture, not the red one.",3
+scara,48,48,train,last,Ignore the red fixture. Use the yellow one.,3
+scara,48,48,train,zh_one,选择黄色夹具。,3
+scara,48,48,train,zh_two,放入黄色的槽位。,3
+scara,48,48,train,zh_contrast,不要红色，请选黄色。,3
+scara,49,49,train,single,Place the part in the red socket.,0
+scara,49,49,train,first,"Use the red fixture, not the blue one.",0
+scara,49,49,train,last,Ignore the blue fixture. Use the red one.,0
+scara,49,49,train,zh_one,选择红色夹具。,0
+scara,49,49,train,zh_two,放入红色的槽位。,0
+scara,49,49,train,zh_contrast,不要蓝色，请选红色。,0
+scara,49,49,train,single,Place the part in the green socket.,2
+scara,49,49,train,first,"Use the green fixture, not the yellow one.",2
+scara,49,49,train,last,Ignore the yellow fixture. Use the green one.,2
+scara,49,49,train,zh_one,选择绿色夹具。,2
+scara,49,49,train,zh_two,放入绿色的槽位。,2
+scara,49,49,train,zh_contrast,不要黄色，请选绿色。,2
+scara,49,49,train,single,Place the part in the blue socket.,1
+scara,49,49,train,first,"Use the blue fixture, not the red one.",1
+scara,49,49,train,last,Ignore the red fixture. Use the blue one.,1
+scara,49,49,train,zh_one,选择蓝色夹具。,1
+scara,49,49,train,zh_two,放入蓝色的槽位。,1
+scara,49,49,train,zh_contrast,不要红色，请选蓝色。,1
+scara,49,49,train,single,Place the part in the yellow socket.,3
+scara,49,49,train,first,"Use the yellow fixture, not the green one.",3
+scara,49,49,train,last,Ignore the green fixture. Use the yellow one.,3
+scara,49,49,train,zh_one,选择黄色夹具。,3
+scara,49,49,train,zh_two,放入黄色的槽位。,3
+scara,49,49,train,zh_contrast,不要绿色，请选黄色。,3
+scara,50,50,train,single,Place the part in the red socket.,0
+scara,50,50,train,first,"Use the red fixture, not the yellow one.",0
+scara,50,50,train,last,Ignore the yellow fixture. Use the red one.,0
+scara,50,50,train,zh_one,选择红色夹具。,0
+scara,50,50,train,zh_two,放入红色的槽位。,0
+scara,50,50,train,zh_contrast,不要黄色，请选红色。,0
+scara,50,50,train,single,Place the part in the green socket.,2
+scara,50,50,train,first,"Use the green fixture, not the red one.",2
+scara,50,50,train,last,Ignore the red fixture. Use the green one.,2
+scara,50,50,train,zh_one,选择绿色夹具。,2
+scara,50,50,train,zh_two,放入绿色的槽位。,2
+scara,50,50,train,zh_contrast,不要红色，请选绿色。,2
+scara,50,50,train,single,Place the part in the blue socket.,1
+scara,50,50,train,first,"Use the blue fixture, not the green one.",1
+scara,50,50,train,last,Ignore the green fixture. Use the blue one.,1
+scara,50,50,train,zh_one,选择蓝色夹具。,1
+scara,50,50,train,zh_two,放入蓝色的槽位。,1
+scara,50,50,train,zh_contrast,不要绿色，请选蓝色。,1
+scara,50,50,train,single,Place the part in the yellow socket.,3
+scara,50,50,train,first,"Use the yellow fixture, not the blue one.",3
+scara,50,50,train,last,Ignore the blue fixture. Use the yellow one.,3
+scara,50,50,train,zh_one,选择黄色夹具。,3
+scara,50,50,train,zh_two,放入黄色的槽位。,3
+scara,50,50,train,zh_contrast,不要蓝色，请选黄色。,3
+scara,51,51,train,single,Place the part in the red socket.,0
+scara,51,51,train,first,"Use the red fixture, not the green one.",0
+scara,51,51,train,last,Ignore the green fixture. Use the red one.,0
+scara,51,51,train,zh_one,选择红色夹具。,0
+scara,51,51,train,zh_two,放入红色的槽位。,0
+scara,51,51,train,zh_contrast,不要绿色，请选红色。,0
+scara,51,51,train,single,Place the part in the green socket.,2
+scara,51,51,train,first,"Use the green fixture, not the blue one.",2
+scara,51,51,train,last,Ignore the blue fixture. Use the green one.,2
+scara,51,51,train,zh_one,选择绿色夹具。,2
+scara,51,51,train,zh_two,放入绿色的槽位。,2
+scara,51,51,train,zh_contrast,不要蓝色，请选绿色。,2
+scara,51,51,train,single,Place the part in the blue socket.,1
+scara,51,51,train,first,"Use the blue fixture, not the yellow one.",1
+scara,51,51,train,last,Ignore the yellow fixture. Use the blue one.,1
+scara,51,51,train,zh_one,选择蓝色夹具。,1
+scara,51,51,train,zh_two,放入蓝色的槽位。,1
+scara,51,51,train,zh_contrast,不要黄色，请选蓝色。,1
+scara,51,51,train,single,Place the part in the yellow socket.,3
+scara,51,51,train,first,"Use the yellow fixture, not the red one.",3
+scara,51,51,train,last,Ignore the red fixture. Use the yellow one.,3
+scara,51,51,train,zh_one,选择黄色夹具。,3
+scara,51,51,train,zh_two,放入黄色的槽位。,3
+scara,51,51,train,zh_contrast,不要红色，请选黄色。,3
+scara,52,52,train,single,Place the part in the red socket.,0
+scara,52,52,train,first,"Use the red fixture, not the blue one.",0
+scara,52,52,train,last,Ignore the blue fixture. Use the red one.,0
+scara,52,52,train,zh_one,选择红色夹具。,0
+scara,52,52,train,zh_two,放入红色的槽位。,0
+scara,52,52,train,zh_contrast,不要蓝色，请选红色。,0
+scara,52,52,train,single,Place the part in the green socket.,2
+scara,52,52,train,first,"Use the green fixture, not the yellow one.",2
+scara,52,52,train,last,Ignore the yellow fixture. Use the green one.,2
+scara,52,52,train,zh_one,选择绿色夹具。,2
+scara,52,52,train,zh_two,放入绿色的槽位。,2
+scara,52,52,train,zh_contrast,不要黄色，请选绿色。,2
+scara,52,52,train,single,Place the part in the blue socket.,1
+scara,52,52,train,first,"Use the blue fixture, not the red one.",1
+scara,52,52,train,last,Ignore the red fixture. Use the blue one.,1
+scara,52,52,train,zh_one,选择蓝色夹具。,1
+scara,52,52,train,zh_two,放入蓝色的槽位。,1
+scara,52,52,train,zh_contrast,不要红色，请选蓝色。,1
+scara,52,52,train,single,Place the part in the yellow socket.,3
+scara,52,52,train,first,"Use the yellow fixture, not the green one.",3
+scara,52,52,train,last,Ignore the green fixture. Use the yellow one.,3
+scara,52,52,train,zh_one,选择黄色夹具。,3
+scara,52,52,train,zh_two,放入黄色的槽位。,3
+scara,52,52,train,zh_contrast,不要绿色，请选黄色。,3
+scara,53,53,train,single,Place the part in the red socket.,0
+scara,53,53,train,first,"Use the red fixture, not the yellow one.",0
+scara,53,53,train,last,Ignore the yellow fixture. Use the red one.,0
+scara,53,53,train,zh_one,选择红色夹具。,0
+scara,53,53,train,zh_two,放入红色的槽位。,0
+scara,53,53,train,zh_contrast,不要黄色，请选红色。,0
+scara,53,53,train,single,Place the part in the green socket.,2
+scara,53,53,train,first,"Use the green fixture, not the red one.",2
+scara,53,53,train,last,Ignore the red fixture. Use the green one.,2
+scara,53,53,train,zh_one,选择绿色夹具。,2
+scara,53,53,train,zh_two,放入绿色的槽位。,2
+scara,53,53,train,zh_contrast,不要红色，请选绿色。,2
+scara,53,53,train,single,Place the part in the blue socket.,1
+scara,53,53,train,first,"Use the blue fixture, not the green one.",1
+scara,53,53,train,last,Ignore the green fixture. Use the blue one.,1
+scara,53,53,train,zh_one,选择蓝色夹具。,1
+scara,53,53,train,zh_two,放入蓝色的槽位。,1
+scara,53,53,train,zh_contrast,不要绿色，请选蓝色。,1
+scara,53,53,train,single,Place the part in the yellow socket.,3
+scara,53,53,train,first,"Use the yellow fixture, not the blue one.",3
+scara,53,53,train,last,Ignore the blue fixture. Use the yellow one.,3
+scara,53,53,train,zh_one,选择黄色夹具。,3
+scara,53,53,train,zh_two,放入黄色的槽位。,3
+scara,53,53,train,zh_contrast,不要蓝色，请选黄色。,3
+scara,54,54,train,single,Place the part in the red socket.,3
+scara,54,54,train,first,"Use the red fixture, not the green one.",3
+scara,54,54,train,last,Ignore the green fixture. Use the red one.,3
+scara,54,54,train,zh_one,选择红色夹具。,3
+scara,54,54,train,zh_two,放入红色的槽位。,3
+scara,54,54,train,zh_contrast,不要绿色，请选红色。,3
+scara,54,54,train,single,Place the part in the green socket.,0
+scara,54,54,train,first,"Use the green fixture, not the blue one.",0
+scara,54,54,train,last,Ignore the blue fixture. Use the green one.,0
+scara,54,54,train,zh_one,选择绿色夹具。,0
+scara,54,54,train,zh_two,放入绿色的槽位。,0
+scara,54,54,train,zh_contrast,不要蓝色，请选绿色。,0
+scara,54,54,train,single,Place the part in the blue socket.,2
+scara,54,54,train,first,"Use the blue fixture, not the yellow one.",2
+scara,54,54,train,last,Ignore the yellow fixture. Use the blue one.,2
+scara,54,54,train,zh_one,选择蓝色夹具。,2
+scara,54,54,train,zh_two,放入蓝色的槽位。,2
+scara,54,54,train,zh_contrast,不要黄色，请选蓝色。,2
+scara,54,54,train,single,Place the part in the yellow socket.,1
+scara,54,54,train,first,"Use the yellow fixture, not the red one.",1
+scara,54,54,train,last,Ignore the red fixture. Use the yellow one.,1
+scara,54,54,train,zh_one,选择黄色夹具。,1
+scara,54,54,train,zh_two,放入黄色的槽位。,1
+scara,54,54,train,zh_contrast,不要红色，请选黄色。,1
+scara,55,55,train,single,Place the part in the red socket.,3
+scara,55,55,train,first,"Use the red fixture, not the blue one.",3
+scara,55,55,train,last,Ignore the blue fixture. Use the red one.,3
+scara,55,55,train,zh_one,选择红色夹具。,3
+scara,55,55,train,zh_two,放入红色的槽位。,3
+scara,55,55,train,zh_contrast,不要蓝色，请选红色。,3
+scara,55,55,train,single,Place the part in the green socket.,0
+scara,55,55,train,first,"Use the green fixture, not the yellow one.",0
+scara,55,55,train,last,Ignore the yellow fixture. Use the green one.,0
+scara,55,55,train,zh_one,选择绿色夹具。,0
+scara,55,55,train,zh_two,放入绿色的槽位。,0
+scara,55,55,train,zh_contrast,不要黄色，请选绿色。,0
+scara,55,55,train,single,Place the part in the blue socket.,2
+scara,55,55,train,first,"Use the blue fixture, not the red one.",2
+scara,55,55,train,last,Ignore the red fixture. Use the blue one.,2
+scara,55,55,train,zh_one,选择蓝色夹具。,2
+scara,55,55,train,zh_two,放入蓝色的槽位。,2
+scara,55,55,train,zh_contrast,不要红色，请选蓝色。,2
+scara,55,55,train,single,Place the part in the yellow socket.,1
+scara,55,55,train,first,"Use the yellow fixture, not the green one.",1
+scara,55,55,train,last,Ignore the green fixture. Use the yellow one.,1
+scara,55,55,train,zh_one,选择黄色夹具。,1
+scara,55,55,train,zh_two,放入黄色的槽位。,1
+scara,55,55,train,zh_contrast,不要绿色，请选黄色。,1
+scara,56,56,train,single,Place the part in the red socket.,3
+scara,56,56,train,first,"Use the red fixture, not the yellow one.",3
+scara,56,56,train,last,Ignore the yellow fixture. Use the red one.,3
+scara,56,56,train,zh_one,选择红色夹具。,3
+scara,56,56,train,zh_two,放入红色的槽位。,3
+scara,56,56,train,zh_contrast,不要黄色，请选红色。,3
+scara,56,56,train,single,Place the part in the green socket.,0
+scara,56,56,train,first,"Use the green fixture, not the red one.",0
+scara,56,56,train,last,Ignore the red fixture. Use the green one.,0
+scara,56,56,train,zh_one,选择绿色夹具。,0
+scara,56,56,train,zh_two,放入绿色的槽位。,0
+scara,56,56,train,zh_contrast,不要红色，请选绿色。,0
+scara,56,56,train,single,Place the part in the blue socket.,2
+scara,56,56,train,first,"Use the blue fixture, not the green one.",2
+scara,56,56,train,last,Ignore the green fixture. Use the blue one.,2
+scara,56,56,train,zh_one,选择蓝色夹具。,2
+scara,56,56,train,zh_two,放入蓝色的槽位。,2
+scara,56,56,train,zh_contrast,不要绿色，请选蓝色。,2
+scara,56,56,train,single,Place the part in the yellow socket.,1
+scara,56,56,train,first,"Use the yellow fixture, not the blue one.",1
+scara,56,56,train,last,Ignore the blue fixture. Use the yellow one.,1
+scara,56,56,train,zh_one,选择黄色夹具。,1
+scara,56,56,train,zh_two,放入黄色的槽位。,1
+scara,56,56,train,zh_contrast,不要蓝色，请选黄色。,1
+scara,57,57,train,single,Place the part in the red socket.,3
+scara,57,57,train,first,"Use the red fixture, not the green one.",3
+scara,57,57,train,last,Ignore the green fixture. Use the red one.,3
+scara,57,57,train,zh_one,选择红色夹具。,3
+scara,57,57,train,zh_two,放入红色的槽位。,3
+scara,57,57,train,zh_contrast,不要绿色，请选红色。,3
+scara,57,57,train,single,Place the part in the green socket.,0
+scara,57,57,train,first,"Use the green fixture, not the blue one.",0
+scara,57,57,train,last,Ignore the blue fixture. Use the green one.,0
+scara,57,57,train,zh_one,选择绿色夹具。,0
+scara,57,57,train,zh_two,放入绿色的槽位。,0
+scara,57,57,train,zh_contrast,不要蓝色，请选绿色。,0
+scara,57,57,train,single,Place the part in the blue socket.,2
+scara,57,57,train,first,"Use the blue fixture, not the yellow one.",2
+scara,57,57,train,last,Ignore the yellow fixture. Use the blue one.,2
+scara,57,57,train,zh_one,选择蓝色夹具。,2
+scara,57,57,train,zh_two,放入蓝色的槽位。,2
+scara,57,57,train,zh_contrast,不要黄色，请选蓝色。,2
+scara,57,57,train,single,Place the part in the yellow socket.,1
+scara,57,57,train,first,"Use the yellow fixture, not the red one.",1
+scara,57,57,train,last,Ignore the red fixture. Use the yellow one.,1
+scara,57,57,train,zh_one,选择黄色夹具。,1
+scara,57,57,train,zh_two,放入黄色的槽位。,1
+scara,57,57,train,zh_contrast,不要红色，请选黄色。,1
+scara,58,58,train,single,Place the part in the red socket.,3
+scara,58,58,train,first,"Use the red fixture, not the blue one.",3
+scara,58,58,train,last,Ignore the blue fixture. Use the red one.,3
+scara,58,58,train,zh_one,选择红色夹具。,3
+scara,58,58,train,zh_two,放入红色的槽位。,3
+scara,58,58,train,zh_contrast,不要蓝色，请选红色。,3
+scara,58,58,train,single,Place the part in the green socket.,0
+scara,58,58,train,first,"Use the green fixture, not the yellow one.",0
+scara,58,58,train,last,Ignore the yellow fixture. Use the green one.,0
+scara,58,58,train,zh_one,选择绿色夹具。,0
+scara,58,58,train,zh_two,放入绿色的槽位。,0
+scara,58,58,train,zh_contrast,不要黄色，请选绿色。,0
+scara,58,58,train,single,Place the part in the blue socket.,2
+scara,58,58,train,first,"Use the blue fixture, not the red one.",2
+scara,58,58,train,last,Ignore the red fixture. Use the blue one.,2
+scara,58,58,train,zh_one,选择蓝色夹具。,2
+scara,58,58,train,zh_two,放入蓝色的槽位。,2
+scara,58,58,train,zh_contrast,不要红色，请选蓝色。,2
+scara,58,58,train,single,Place the part in the yellow socket.,1
+scara,58,58,train,first,"Use the yellow fixture, not the green one.",1
+scara,58,58,train,last,Ignore the green fixture. Use the yellow one.,1
+scara,58,58,train,zh_one,选择黄色夹具。,1
+scara,58,58,train,zh_two,放入黄色的槽位。,1
+scara,58,58,train,zh_contrast,不要绿色，请选黄色。,1
+scara,59,59,train,single,Place the part in the red socket.,3
+scara,59,59,train,first,"Use the red fixture, not the yellow one.",3
+scara,59,59,train,last,Ignore the yellow fixture. Use the red one.,3
+scara,59,59,train,zh_one,选择红色夹具。,3
+scara,59,59,train,zh_two,放入红色的槽位。,3
+scara,59,59,train,zh_contrast,不要黄色，请选红色。,3
+scara,59,59,train,single,Place the part in the green socket.,0
+scara,59,59,train,first,"Use the green fixture, not the red one.",0
+scara,59,59,train,last,Ignore the red fixture. Use the green one.,0
+scara,59,59,train,zh_one,选择绿色夹具。,0
+scara,59,59,train,zh_two,放入绿色的槽位。,0
+scara,59,59,train,zh_contrast,不要红色，请选绿色。,0
+scara,59,59,train,single,Place the part in the blue socket.,2
+scara,59,59,train,first,"Use the blue fixture, not the green one.",2
+scara,59,59,train,last,Ignore the green fixture. Use the blue one.,2
+scara,59,59,train,zh_one,选择蓝色夹具。,2
+scara,59,59,train,zh_two,放入蓝色的槽位。,2
+scara,59,59,train,zh_contrast,不要绿色，请选蓝色。,2
+scara,59,59,train,single,Place the part in the yellow socket.,1
+scara,59,59,train,first,"Use the yellow fixture, not the blue one.",1
+scara,59,59,train,last,Ignore the blue fixture. Use the yellow one.,1
+scara,59,59,train,zh_one,选择黄色夹具。,1
+scara,59,59,train,zh_two,放入黄色的槽位。,1
+scara,59,59,train,zh_contrast,不要蓝色，请选黄色。,1
+scara,60,60,train,single,Place the part in the red socket.,1
+scara,60,60,train,first,"Use the red fixture, not the green one.",1
+scara,60,60,train,last,Ignore the green fixture. Use the red one.,1
+scara,60,60,train,zh_one,选择红色夹具。,1
+scara,60,60,train,zh_two,放入红色的槽位。,1
+scara,60,60,train,zh_contrast,不要绿色，请选红色。,1
+scara,60,60,train,single,Place the part in the green socket.,3
+scara,60,60,train,first,"Use the green fixture, not the blue one.",3
+scara,60,60,train,last,Ignore the blue fixture. Use the green one.,3
+scara,60,60,train,zh_one,选择绿色夹具。,3
+scara,60,60,train,zh_two,放入绿色的槽位。,3
+scara,60,60,train,zh_contrast,不要蓝色，请选绿色。,3
+scara,60,60,train,single,Place the part in the blue socket.,0
+scara,60,60,train,first,"Use the blue fixture, not the yellow one.",0
+scara,60,60,train,last,Ignore the yellow fixture. Use the blue one.,0
+scara,60,60,train,zh_one,选择蓝色夹具。,0
+scara,60,60,train,zh_two,放入蓝色的槽位。,0
+scara,60,60,train,zh_contrast,不要黄色，请选蓝色。,0
+scara,60,60,train,single,Place the part in the yellow socket.,2
+scara,60,60,train,first,"Use the yellow fixture, not the red one.",2
+scara,60,60,train,last,Ignore the red fixture. Use the yellow one.,2
+scara,60,60,train,zh_one,选择黄色夹具。,2
+scara,60,60,train,zh_two,放入黄色的槽位。,2
+scara,60,60,train,zh_contrast,不要红色，请选黄色。,2
+scara,61,61,train,single,Place the part in the red socket.,1
+scara,61,61,train,first,"Use the red fixture, not the blue one.",1
+scara,61,61,train,last,Ignore the blue fixture. Use the red one.,1
+scara,61,61,train,zh_one,选择红色夹具。,1
+scara,61,61,train,zh_two,放入红色的槽位。,1
+scara,61,61,train,zh_contrast,不要蓝色，请选红色。,1
+scara,61,61,train,single,Place the part in the green socket.,3
+scara,61,61,train,first,"Use the green fixture, not the yellow one.",3
+scara,61,61,train,last,Ignore the yellow fixture. Use the green one.,3
+scara,61,61,train,zh_one,选择绿色夹具。,3
+scara,61,61,train,zh_two,放入绿色的槽位。,3
+scara,61,61,train,zh_contrast,不要黄色，请选绿色。,3
+scara,61,61,train,single,Place the part in the blue socket.,0
+scara,61,61,train,first,"Use the blue fixture, not the red one.",0
+scara,61,61,train,last,Ignore the red fixture. Use the blue one.,0
+scara,61,61,train,zh_one,选择蓝色夹具。,0
+scara,61,61,train,zh_two,放入蓝色的槽位。,0
+scara,61,61,train,zh_contrast,不要红色，请选蓝色。,0
+scara,61,61,train,single,Place the part in the yellow socket.,2
+scara,61,61,train,first,"Use the yellow fixture, not the green one.",2
+scara,61,61,train,last,Ignore the green fixture. Use the yellow one.,2
+scara,61,61,train,zh_one,选择黄色夹具。,2
+scara,61,61,train,zh_two,放入黄色的槽位。,2
+scara,61,61,train,zh_contrast,不要绿色，请选黄色。,2
+scara,62,62,train,single,Place the part in the red socket.,1
+scara,62,62,train,first,"Use the red fixture, not the yellow one.",1
+scara,62,62,train,last,Ignore the yellow fixture. Use the red one.,1
+scara,62,62,train,zh_one,选择红色夹具。,1
+scara,62,62,train,zh_two,放入红色的槽位。,1
+scara,62,62,train,zh_contrast,不要黄色，请选红色。,1
+scara,62,62,train,single,Place the part in the green socket.,3
+scara,62,62,train,first,"Use the green fixture, not the red one.",3
+scara,62,62,train,last,Ignore the red fixture. Use the green one.,3
+scara,62,62,train,zh_one,选择绿色夹具。,3
+scara,62,62,train,zh_two,放入绿色的槽位。,3
+scara,62,62,train,zh_contrast,不要红色，请选绿色。,3
+scara,62,62,train,single,Place the part in the blue socket.,0
+scara,62,62,train,first,"Use the blue fixture, not the green one.",0
+scara,62,62,train,last,Ignore the green fixture. Use the blue one.,0
+scara,62,62,train,zh_one,选择蓝色夹具。,0
+scara,62,62,train,zh_two,放入蓝色的槽位。,0
+scara,62,62,train,zh_contrast,不要绿色，请选蓝色。,0
+scara,62,62,train,single,Place the part in the yellow socket.,2
+scara,62,62,train,first,"Use the yellow fixture, not the blue one.",2
+scara,62,62,train,last,Ignore the blue fixture. Use the yellow one.,2
+scara,62,62,train,zh_one,选择黄色夹具。,2
+scara,62,62,train,zh_two,放入黄色的槽位。,2
+scara,62,62,train,zh_contrast,不要蓝色，请选黄色。,2
+scara,63,63,train,single,Place the part in the red socket.,1
+scara,63,63,train,first,"Use the red fixture, not the green one.",1
+scara,63,63,train,last,Ignore the green fixture. Use the red one.,1
+scara,63,63,train,zh_one,选择红色夹具。,1
+scara,63,63,train,zh_two,放入红色的槽位。,1
+scara,63,63,train,zh_contrast,不要绿色，请选红色。,1
+scara,63,63,train,single,Place the part in the green socket.,3
+scara,63,63,train,first,"Use the green fixture, not the blue one.",3
+scara,63,63,train,last,Ignore the blue fixture. Use the green one.,3
+scara,63,63,train,zh_one,选择绿色夹具。,3
+scara,63,63,train,zh_two,放入绿色的槽位。,3
+scara,63,63,train,zh_contrast,不要蓝色，请选绿色。,3
+scara,63,63,train,single,Place the part in the blue socket.,0
+scara,63,63,train,first,"Use the blue fixture, not the yellow one.",0
+scara,63,63,train,last,Ignore the yellow fixture. Use the blue one.,0
+scara,63,63,train,zh_one,选择蓝色夹具。,0
+scara,63,63,train,zh_two,放入蓝色的槽位。,0
+scara,63,63,train,zh_contrast,不要黄色，请选蓝色。,0
+scara,63,63,train,single,Place the part in the yellow socket.,2
+scara,63,63,train,first,"Use the yellow fixture, not the red one.",2
+scara,63,63,train,last,Ignore the red fixture. Use the yellow one.,2
+scara,63,63,train,zh_one,选择黄色夹具。,2
+scara,63,63,train,zh_two,放入黄色的槽位。,2
+scara,63,63,train,zh_contrast,不要红色，请选黄色。,2
+scara,64,64,train,single,Place the part in the red socket.,1
+scara,64,64,train,first,"Use the red fixture, not the blue one.",1
+scara,64,64,train,last,Ignore the blue fixture. Use the red one.,1
+scara,64,64,train,zh_one,选择红色夹具。,1
+scara,64,64,train,zh_two,放入红色的槽位。,1
+scara,64,64,train,zh_contrast,不要蓝色，请选红色。,1
+scara,64,64,train,single,Place the part in the green socket.,3
+scara,64,64,train,first,"Use the green fixture, not the yellow one.",3
+scara,64,64,train,last,Ignore the yellow fixture. Use the green one.,3
+scara,64,64,train,zh_one,选择绿色夹具。,3
+scara,64,64,train,zh_two,放入绿色的槽位。,3
+scara,64,64,train,zh_contrast,不要黄色，请选绿色。,3
+scara,64,64,train,single,Place the part in the blue socket.,0
+scara,64,64,train,first,"Use the blue fixture, not the red one.",0
+scara,64,64,train,last,Ignore the red fixture. Use the blue one.,0
+scara,64,64,train,zh_one,选择蓝色夹具。,0
+scara,64,64,train,zh_two,放入蓝色的槽位。,0
+scara,64,64,train,zh_contrast,不要红色，请选蓝色。,0
+scara,64,64,train,single,Place the part in the yellow socket.,2
+scara,64,64,train,first,"Use the yellow fixture, not the green one.",2
+scara,64,64,train,last,Ignore the green fixture. Use the yellow one.,2
+scara,64,64,train,zh_one,选择黄色夹具。,2
+scara,64,64,train,zh_two,放入黄色的槽位。,2
+scara,64,64,train,zh_contrast,不要绿色，请选黄色。,2
+scara,65,65,train,single,Place the part in the red socket.,1
+scara,65,65,train,first,"Use the red fixture, not the yellow one.",1
+scara,65,65,train,last,Ignore the yellow fixture. Use the red one.,1
+scara,65,65,train,zh_one,选择红色夹具。,1
+scara,65,65,train,zh_two,放入红色的槽位。,1
+scara,65,65,train,zh_contrast,不要黄色，请选红色。,1
+scara,65,65,train,single,Place the part in the green socket.,3
+scara,65,65,train,first,"Use the green fixture, not the red one.",3
+scara,65,65,train,last,Ignore the red fixture. Use the green one.,3
+scara,65,65,train,zh_one,选择绿色夹具。,3
+scara,65,65,train,zh_two,放入绿色的槽位。,3
+scara,65,65,train,zh_contrast,不要红色，请选绿色。,3
+scara,65,65,train,single,Place the part in the blue socket.,0
+scara,65,65,train,first,"Use the blue fixture, not the green one.",0
+scara,65,65,train,last,Ignore the green fixture. Use the blue one.,0
+scara,65,65,train,zh_one,选择蓝色夹具。,0
+scara,65,65,train,zh_two,放入蓝色的槽位。,0
+scara,65,65,train,zh_contrast,不要绿色，请选蓝色。,0
+scara,65,65,train,single,Place the part in the yellow socket.,2
+scara,65,65,train,first,"Use the yellow fixture, not the blue one.",2
+scara,65,65,train,last,Ignore the blue fixture. Use the yellow one.,2
+scara,65,65,train,zh_one,选择黄色夹具。,2
+scara,65,65,train,zh_two,放入黄色的槽位。,2
+scara,65,65,train,zh_contrast,不要蓝色，请选黄色。,2
+scara,66,66,train,single,Place the part in the red socket.,2
+scara,66,66,train,first,"Use the red fixture, not the green one.",2
+scara,66,66,train,last,Ignore the green fixture. Use the red one.,2
+scara,66,66,train,zh_one,选择红色夹具。,2
+scara,66,66,train,zh_two,放入红色的槽位。,2
+scara,66,66,train,zh_contrast,不要绿色，请选红色。,2
+scara,66,66,train,single,Place the part in the green socket.,1
+scara,66,66,train,first,"Use the green fixture, not the blue one.",1
+scara,66,66,train,last,Ignore the blue fixture. Use the green one.,1
+scara,66,66,train,zh_one,选择绿色夹具。,1
+scara,66,66,train,zh_two,放入绿色的槽位。,1
+scara,66,66,train,zh_contrast,不要蓝色，请选绿色。,1
+scara,66,66,train,single,Place the part in the blue socket.,3
+scara,66,66,train,first,"Use the blue fixture, not the yellow one.",3
+scara,66,66,train,last,Ignore the yellow fixture. Use the blue one.,3
+scara,66,66,train,zh_one,选择蓝色夹具。,3
+scara,66,66,train,zh_two,放入蓝色的槽位。,3
+scara,66,66,train,zh_contrast,不要黄色，请选蓝色。,3
+scara,66,66,train,single,Place the part in the yellow socket.,0
+scara,66,66,train,first,"Use the yellow fixture, not the red one.",0
+scara,66,66,train,last,Ignore the red fixture. Use the yellow one.,0
+scara,66,66,train,zh_one,选择黄色夹具。,0
+scara,66,66,train,zh_two,放入黄色的槽位。,0
+scara,66,66,train,zh_contrast,不要红色，请选黄色。,0
+scara,67,67,train,single,Place the part in the red socket.,2
+scara,67,67,train,first,"Use the red fixture, not the blue one.",2
+scara,67,67,train,last,Ignore the blue fixture. Use the red one.,2
+scara,67,67,train,zh_one,选择红色夹具。,2
+scara,67,67,train,zh_two,放入红色的槽位。,2
+scara,67,67,train,zh_contrast,不要蓝色，请选红色。,2
+scara,67,67,train,single,Place the part in the green socket.,1
+scara,67,67,train,first,"Use the green fixture, not the yellow one.",1
+scara,67,67,train,last,Ignore the yellow fixture. Use the green one.,1
+scara,67,67,train,zh_one,选择绿色夹具。,1
+scara,67,67,train,zh_two,放入绿色的槽位。,1
+scara,67,67,train,zh_contrast,不要黄色，请选绿色。,1
+scara,67,67,train,single,Place the part in the blue socket.,3
+scara,67,67,train,first,"Use the blue fixture, not the red one.",3
+scara,67,67,train,last,Ignore the red fixture. Use the blue one.,3
+scara,67,67,train,zh_one,选择蓝色夹具。,3
+scara,67,67,train,zh_two,放入蓝色的槽位。,3
+scara,67,67,train,zh_contrast,不要红色，请选蓝色。,3
+scara,67,67,train,single,Place the part in the yellow socket.,0
+scara,67,67,train,first,"Use the yellow fixture, not the green one.",0
+scara,67,67,train,last,Ignore the green fixture. Use the yellow one.,0
+scara,67,67,train,zh_one,选择黄色夹具。,0
+scara,67,67,train,zh_two,放入黄色的槽位。,0
+scara,67,67,train,zh_contrast,不要绿色，请选黄色。,0
+scara,68,68,train,single,Place the part in the red socket.,2
+scara,68,68,train,first,"Use the red fixture, not the yellow one.",2
+scara,68,68,train,last,Ignore the yellow fixture. Use the red one.,2
+scara,68,68,train,zh_one,选择红色夹具。,2
+scara,68,68,train,zh_two,放入红色的槽位。,2
+scara,68,68,train,zh_contrast,不要黄色，请选红色。,2
+scara,68,68,train,single,Place the part in the green socket.,1
+scara,68,68,train,first,"Use the green fixture, not the red one.",1
+scara,68,68,train,last,Ignore the red fixture. Use the green one.,1
+scara,68,68,train,zh_one,选择绿色夹具。,1
+scara,68,68,train,zh_two,放入绿色的槽位。,1
+scara,68,68,train,zh_contrast,不要红色，请选绿色。,1
+scara,68,68,train,single,Place the part in the blue socket.,3
+scara,68,68,train,first,"Use the blue fixture, not the green one.",3
+scara,68,68,train,last,Ignore the green fixture. Use the blue one.,3
+scara,68,68,train,zh_one,选择蓝色夹具。,3
+scara,68,68,train,zh_two,放入蓝色的槽位。,3
+scara,68,68,train,zh_contrast,不要绿色，请选蓝色。,3
+scara,68,68,train,single,Place the part in the yellow socket.,0
+scara,68,68,train,first,"Use the yellow fixture, not the blue one.",0
+scara,68,68,train,last,Ignore the blue fixture. Use the yellow one.,0
+scara,68,68,train,zh_one,选择黄色夹具。,0
+scara,68,68,train,zh_two,放入黄色的槽位。,0
+scara,68,68,train,zh_contrast,不要蓝色，请选黄色。,0
+scara,69,69,train,single,Place the part in the red socket.,2
+scara,69,69,train,first,"Use the red fixture, not the green one.",2
+scara,69,69,train,last,Ignore the green fixture. Use the red one.,2
+scara,69,69,train,zh_one,选择红色夹具。,2
+scara,69,69,train,zh_two,放入红色的槽位。,2
+scara,69,69,train,zh_contrast,不要绿色，请选红色。,2
+scara,69,69,train,single,Place the part in the green socket.,1
+scara,69,69,train,first,"Use the green fixture, not the blue one.",1
+scara,69,69,train,last,Ignore the blue fixture. Use the green one.,1
+scara,69,69,train,zh_one,选择绿色夹具。,1
+scara,69,69,train,zh_two,放入绿色的槽位。,1
+scara,69,69,train,zh_contrast,不要蓝色，请选绿色。,1
+scara,69,69,train,single,Place the part in the blue socket.,3
+scara,69,69,train,first,"Use the blue fixture, not the yellow one.",3
+scara,69,69,train,last,Ignore the yellow fixture. Use the blue one.,3
+scara,69,69,train,zh_one,选择蓝色夹具。,3
+scara,69,69,train,zh_two,放入蓝色的槽位。,3
+scara,69,69,train,zh_contrast,不要黄色，请选蓝色。,3
+scara,69,69,train,single,Place the part in the yellow socket.,0
+scara,69,69,train,first,"Use the yellow fixture, not the red one.",0
+scara,69,69,train,last,Ignore the red fixture. Use the yellow one.,0
+scara,69,69,train,zh_one,选择黄色夹具。,0
+scara,69,69,train,zh_two,放入黄色的槽位。,0
+scara,69,69,train,zh_contrast,不要红色，请选黄色。,0
+scara,70,70,train,single,Place the part in the red socket.,2
+scara,70,70,train,first,"Use the red fixture, not the blue one.",2
+scara,70,70,train,last,Ignore the blue fixture. Use the red one.,2
+scara,70,70,train,zh_one,选择红色夹具。,2
+scara,70,70,train,zh_two,放入红色的槽位。,2
+scara,70,70,train,zh_contrast,不要蓝色，请选红色。,2
+scara,70,70,train,single,Place the part in the green socket.,1
+scara,70,70,train,first,"Use the green fixture, not the yellow one.",1
+scara,70,70,train,last,Ignore the yellow fixture. Use the green one.,1
+scara,70,70,train,zh_one,选择绿色夹具。,1
+scara,70,70,train,zh_two,放入绿色的槽位。,1
+scara,70,70,train,zh_contrast,不要黄色，请选绿色。,1
+scara,70,70,train,single,Place the part in the blue socket.,3
+scara,70,70,train,first,"Use the blue fixture, not the red one.",3
+scara,70,70,train,last,Ignore the red fixture. Use the blue one.,3
+scara,70,70,train,zh_one,选择蓝色夹具。,3
+scara,70,70,train,zh_two,放入蓝色的槽位。,3
+scara,70,70,train,zh_contrast,不要红色，请选蓝色。,3
+scara,70,70,train,single,Place the part in the yellow socket.,0
+scara,70,70,train,first,"Use the yellow fixture, not the green one.",0
+scara,70,70,train,last,Ignore the green fixture. Use the yellow one.,0
+scara,70,70,train,zh_one,选择黄色夹具。,0
+scara,70,70,train,zh_two,放入黄色的槽位。,0
+scara,70,70,train,zh_contrast,不要绿色，请选黄色。,0
+scara,71,71,train,single,Place the part in the red socket.,2
+scara,71,71,train,first,"Use the red fixture, not the yellow one.",2
+scara,71,71,train,last,Ignore the yellow fixture. Use the red one.,2
+scara,71,71,train,zh_one,选择红色夹具。,2
+scara,71,71,train,zh_two,放入红色的槽位。,2
+scara,71,71,train,zh_contrast,不要黄色，请选红色。,2
+scara,71,71,train,single,Place the part in the green socket.,1
+scara,71,71,train,first,"Use the green fixture, not the red one.",1
+scara,71,71,train,last,Ignore the red fixture. Use the green one.,1
+scara,71,71,train,zh_one,选择绿色夹具。,1
+scara,71,71,train,zh_two,放入绿色的槽位。,1
+scara,71,71,train,zh_contrast,不要红色，请选绿色。,1
+scara,71,71,train,single,Place the part in the blue socket.,3
+scara,71,71,train,first,"Use the blue fixture, not the green one.",3
+scara,71,71,train,last,Ignore the green fixture. Use the blue one.,3
+scara,71,71,train,zh_one,选择蓝色夹具。,3
+scara,71,71,train,zh_two,放入蓝色的槽位。,3
+scara,71,71,train,zh_contrast,不要绿色，请选蓝色。,3
+scara,71,71,train,single,Place the part in the yellow socket.,0
+scara,71,71,train,first,"Use the yellow fixture, not the blue one.",0
+scara,71,71,train,last,Ignore the blue fixture. Use the yellow one.,0
+scara,71,71,train,zh_one,选择黄色夹具。,0
+scara,71,71,train,zh_two,放入黄色的槽位。,0
+scara,71,71,train,zh_contrast,不要蓝色，请选黄色。,0
+scara,72,72,train,single,Place the part in the red socket.,0
+scara,72,72,train,first,"Use the red fixture, not the green one.",0
+scara,72,72,train,last,Ignore the green fixture. Use the red one.,0
+scara,72,72,train,zh_one,选择红色夹具。,0
+scara,72,72,train,zh_two,放入红色的槽位。,0
+scara,72,72,train,zh_contrast,不要绿色，请选红色。,0
+scara,72,72,train,single,Place the part in the green socket.,3
+scara,72,72,train,first,"Use the green fixture, not the blue one.",3
+scara,72,72,train,last,Ignore the blue fixture. Use the green one.,3
+scara,72,72,train,zh_one,选择绿色夹具。,3
+scara,72,72,train,zh_two,放入绿色的槽位。,3
+scara,72,72,train,zh_contrast,不要蓝色，请选绿色。,3
+scara,72,72,train,single,Place the part in the blue socket.,1
+scara,72,72,train,first,"Use the blue fixture, not the yellow one.",1
+scara,72,72,train,last,Ignore the yellow fixture. Use the blue one.,1
+scara,72,72,train,zh_one,选择蓝色夹具。,1
+scara,72,72,train,zh_two,放入蓝色的槽位。,1
+scara,72,72,train,zh_contrast,不要黄色，请选蓝色。,1
+scara,72,72,train,single,Place the part in the yellow socket.,2
+scara,72,72,train,first,"Use the yellow fixture, not the red one.",2
+scara,72,72,train,last,Ignore the red fixture. Use the yellow one.,2
+scara,72,72,train,zh_one,选择黄色夹具。,2
+scara,72,72,train,zh_two,放入黄色的槽位。,2
+scara,72,72,train,zh_contrast,不要红色，请选黄色。,2
+scara,73,73,train,single,Place the part in the red socket.,0
+scara,73,73,train,first,"Use the red fixture, not the blue one.",0
+scara,73,73,train,last,Ignore the blue fixture. Use the red one.,0
+scara,73,73,train,zh_one,选择红色夹具。,0
+scara,73,73,train,zh_two,放入红色的槽位。,0
+scara,73,73,train,zh_contrast,不要蓝色，请选红色。,0
+scara,73,73,train,single,Place the part in the green socket.,3
+scara,73,73,train,first,"Use the green fixture, not the yellow one.",3
+scara,73,73,train,last,Ignore the yellow fixture. Use the green one.,3
+scara,73,73,train,zh_one,选择绿色夹具。,3
+scara,73,73,train,zh_two,放入绿色的槽位。,3
+scara,73,73,train,zh_contrast,不要黄色，请选绿色。,3
+scara,73,73,train,single,Place the part in the blue socket.,1
+scara,73,73,train,first,"Use the blue fixture, not the red one.",1
+scara,73,73,train,last,Ignore the red fixture. Use the blue one.,1
+scara,73,73,train,zh_one,选择蓝色夹具。,1
+scara,73,73,train,zh_two,放入蓝色的槽位。,1
+scara,73,73,train,zh_contrast,不要红色，请选蓝色。,1
+scara,73,73,train,single,Place the part in the yellow socket.,2
+scara,73,73,train,first,"Use the yellow fixture, not the green one.",2
+scara,73,73,train,last,Ignore the green fixture. Use the yellow one.,2
+scara,73,73,train,zh_one,选择黄色夹具。,2
+scara,73,73,train,zh_two,放入黄色的槽位。,2
+scara,73,73,train,zh_contrast,不要绿色，请选黄色。,2
+scara,74,74,train,single,Place the part in the red socket.,0
+scara,74,74,train,first,"Use the red fixture, not the yellow one.",0
+scara,74,74,train,last,Ignore the yellow fixture. Use the red one.,0
+scara,74,74,train,zh_one,选择红色夹具。,0
+scara,74,74,train,zh_two,放入红色的槽位。,0
+scara,74,74,train,zh_contrast,不要黄色，请选红色。,0
+scara,74,74,train,single,Place the part in the green socket.,3
+scara,74,74,train,first,"Use the green fixture, not the red one.",3
+scara,74,74,train,last,Ignore the red fixture. Use the green one.,3
+scara,74,74,train,zh_one,选择绿色夹具。,3
+scara,74,74,train,zh_two,放入绿色的槽位。,3
+scara,74,74,train,zh_contrast,不要红色，请选绿色。,3
+scara,74,74,train,single,Place the part in the blue socket.,1
+scara,74,74,train,first,"Use the blue fixture, not the green one.",1
+scara,74,74,train,last,Ignore the green fixture. Use the blue one.,1
+scara,74,74,train,zh_one,选择蓝色夹具。,1
+scara,74,74,train,zh_two,放入蓝色的槽位。,1
+scara,74,74,train,zh_contrast,不要绿色，请选蓝色。,1
+scara,74,74,train,single,Place the part in the yellow socket.,2
+scara,74,74,train,first,"Use the yellow fixture, not the blue one.",2
+scara,74,74,train,last,Ignore the blue fixture. Use the yellow one.,2
+scara,74,74,train,zh_one,选择黄色夹具。,2
+scara,74,74,train,zh_two,放入黄色的槽位。,2
+scara,74,74,train,zh_contrast,不要蓝色，请选黄色。,2
+scara,75,75,train,single,Place the part in the red socket.,0
+scara,75,75,train,first,"Use the red fixture, not the green one.",0
+scara,75,75,train,last,Ignore the green fixture. Use the red one.,0
+scara,75,75,train,zh_one,选择红色夹具。,0
+scara,75,75,train,zh_two,放入红色的槽位。,0
+scara,75,75,train,zh_contrast,不要绿色，请选红色。,0
+scara,75,75,train,single,Place the part in the green socket.,3
+scara,75,75,train,first,"Use the green fixture, not the blue one.",3
+scara,75,75,train,last,Ignore the blue fixture. Use the green one.,3
+scara,75,75,train,zh_one,选择绿色夹具。,3
+scara,75,75,train,zh_two,放入绿色的槽位。,3
+scara,75,75,train,zh_contrast,不要蓝色，请选绿色。,3
+scara,75,75,train,single,Place the part in the blue socket.,1
+scara,75,75,train,first,"Use the blue fixture, not the yellow one.",1
+scara,75,75,train,last,Ignore the yellow fixture. Use the blue one.,1
+scara,75,75,train,zh_one,选择蓝色夹具。,1
+scara,75,75,train,zh_two,放入蓝色的槽位。,1
+scara,75,75,train,zh_contrast,不要黄色，请选蓝色。,1
+scara,75,75,train,single,Place the part in the yellow socket.,2
+scara,75,75,train,first,"Use the yellow fixture, not the red one.",2
+scara,75,75,train,last,Ignore the red fixture. Use the yellow one.,2
+scara,75,75,train,zh_one,选择黄色夹具。,2
+scara,75,75,train,zh_two,放入黄色的槽位。,2
+scara,75,75,train,zh_contrast,不要红色，请选黄色。,2
+scara,76,76,train,single,Place the part in the red socket.,0
+scara,76,76,train,first,"Use the red fixture, not the blue one.",0
+scara,76,76,train,last,Ignore the blue fixture. Use the red one.,0
+scara,76,76,train,zh_one,选择红色夹具。,0
+scara,76,76,train,zh_two,放入红色的槽位。,0
+scara,76,76,train,zh_contrast,不要蓝色，请选红色。,0
+scara,76,76,train,single,Place the part in the green socket.,3
+scara,76,76,train,first,"Use the green fixture, not the yellow one.",3
+scara,76,76,train,last,Ignore the yellow fixture. Use the green one.,3
+scara,76,76,train,zh_one,选择绿色夹具。,3
+scara,76,76,train,zh_two,放入绿色的槽位。,3
+scara,76,76,train,zh_contrast,不要黄色，请选绿色。,3
+scara,76,76,train,single,Place the part in the blue socket.,1
+scara,76,76,train,first,"Use the blue fixture, not the red one.",1
+scara,76,76,train,last,Ignore the red fixture. Use the blue one.,1
+scara,76,76,train,zh_one,选择蓝色夹具。,1
+scara,76,76,train,zh_two,放入蓝色的槽位。,1
+scara,76,76,train,zh_contrast,不要红色，请选蓝色。,1
+scara,76,76,train,single,Place the part in the yellow socket.,2
+scara,76,76,train,first,"Use the yellow fixture, not the green one.",2
+scara,76,76,train,last,Ignore the green fixture. Use the yellow one.,2
+scara,76,76,train,zh_one,选择黄色夹具。,2
+scara,76,76,train,zh_two,放入黄色的槽位。,2
+scara,76,76,train,zh_contrast,不要绿色，请选黄色。,2
+scara,77,77,train,single,Place the part in the red socket.,0
+scara,77,77,train,first,"Use the red fixture, not the yellow one.",0
+scara,77,77,train,last,Ignore the yellow fixture. Use the red one.,0
+scara,77,77,train,zh_one,选择红色夹具。,0
+scara,77,77,train,zh_two,放入红色的槽位。,0
+scara,77,77,train,zh_contrast,不要黄色，请选红色。,0
+scara,77,77,train,single,Place the part in the green socket.,3
+scara,77,77,train,first,"Use the green fixture, not the red one.",3
+scara,77,77,train,last,Ignore the red fixture. Use the green one.,3
+scara,77,77,train,zh_one,选择绿色夹具。,3
+scara,77,77,train,zh_two,放入绿色的槽位。,3
+scara,77,77,train,zh_contrast,不要红色，请选绿色。,3
+scara,77,77,train,single,Place the part in the blue socket.,1
+scara,77,77,train,first,"Use the blue fixture, not the green one.",1
+scara,77,77,train,last,Ignore the green fixture. Use the blue one.,1
+scara,77,77,train,zh_one,选择蓝色夹具。,1
+scara,77,77,train,zh_two,放入蓝色的槽位。,1
+scara,77,77,train,zh_contrast,不要绿色，请选蓝色。,1
+scara,77,77,train,single,Place the part in the yellow socket.,2
+scara,77,77,train,first,"Use the yellow fixture, not the blue one.",2
+scara,77,77,train,last,Ignore the blue fixture. Use the yellow one.,2
+scara,77,77,train,zh_one,选择黄色夹具。,2
+scara,77,77,train,zh_two,放入黄色的槽位。,2
+scara,77,77,train,zh_contrast,不要蓝色，请选黄色。,2
+scara,78,78,train,single,Place the part in the red socket.,2
+scara,78,78,train,first,"Use the red fixture, not the green one.",2
+scara,78,78,train,last,Ignore the green fixture. Use the red one.,2
+scara,78,78,train,zh_one,选择红色夹具。,2
+scara,78,78,train,zh_two,放入红色的槽位。,2
+scara,78,78,train,zh_contrast,不要绿色，请选红色。,2
+scara,78,78,train,single,Place the part in the green socket.,0
+scara,78,78,train,first,"Use the green fixture, not the blue one.",0
+scara,78,78,train,last,Ignore the blue fixture. Use the green one.,0
+scara,78,78,train,zh_one,选择绿色夹具。,0
+scara,78,78,train,zh_two,放入绿色的槽位。,0
+scara,78,78,train,zh_contrast,不要蓝色，请选绿色。,0
+scara,78,78,train,single,Place the part in the blue socket.,3
+scara,78,78,train,first,"Use the blue fixture, not the yellow one.",3
+scara,78,78,train,last,Ignore the yellow fixture. Use the blue one.,3
+scara,78,78,train,zh_one,选择蓝色夹具。,3
+scara,78,78,train,zh_two,放入蓝色的槽位。,3
+scara,78,78,train,zh_contrast,不要黄色，请选蓝色。,3
+scara,78,78,train,single,Place the part in the yellow socket.,1
+scara,78,78,train,first,"Use the yellow fixture, not the red one.",1
+scara,78,78,train,last,Ignore the red fixture. Use the yellow one.,1
+scara,78,78,train,zh_one,选择黄色夹具。,1
+scara,78,78,train,zh_two,放入黄色的槽位。,1
+scara,78,78,train,zh_contrast,不要红色，请选黄色。,1
+scara,79,79,train,single,Place the part in the red socket.,2
+scara,79,79,train,first,"Use the red fixture, not the blue one.",2
+scara,79,79,train,last,Ignore the blue fixture. Use the red one.,2
+scara,79,79,train,zh_one,选择红色夹具。,2
+scara,79,79,train,zh_two,放入红色的槽位。,2
+scara,79,79,train,zh_contrast,不要蓝色，请选红色。,2
+scara,79,79,train,single,Place the part in the green socket.,0
+scara,79,79,train,first,"Use the green fixture, not the yellow one.",0
+scara,79,79,train,last,Ignore the yellow fixture. Use the green one.,0
+scara,79,79,train,zh_one,选择绿色夹具。,0
+scara,79,79,train,zh_two,放入绿色的槽位。,0
+scara,79,79,train,zh_contrast,不要黄色，请选绿色。,0
+scara,79,79,train,single,Place the part in the blue socket.,3
+scara,79,79,train,first,"Use the blue fixture, not the red one.",3
+scara,79,79,train,last,Ignore the red fixture. Use the blue one.,3
+scara,79,79,train,zh_one,选择蓝色夹具。,3
+scara,79,79,train,zh_two,放入蓝色的槽位。,3
+scara,79,79,train,zh_contrast,不要红色，请选蓝色。,3
+scara,79,79,train,single,Place the part in the yellow socket.,1
+scara,79,79,train,first,"Use the yellow fixture, not the green one.",1
+scara,79,79,train,last,Ignore the green fixture. Use the yellow one.,1
+scara,79,79,train,zh_one,选择黄色夹具。,1
+scara,79,79,train,zh_two,放入黄色的槽位。,1
+scara,79,79,train,zh_contrast,不要绿色，请选黄色。,1
+scara,80,80,train,single,Place the part in the red socket.,2
+scara,80,80,train,first,"Use the red fixture, not the yellow one.",2
+scara,80,80,train,last,Ignore the yellow fixture. Use the red one.,2
+scara,80,80,train,zh_one,选择红色夹具。,2
+scara,80,80,train,zh_two,放入红色的槽位。,2
+scara,80,80,train,zh_contrast,不要黄色，请选红色。,2
+scara,80,80,train,single,Place the part in the green socket.,0
+scara,80,80,train,first,"Use the green fixture, not the red one.",0
+scara,80,80,train,last,Ignore the red fixture. Use the green one.,0
+scara,80,80,train,zh_one,选择绿色夹具。,0
+scara,80,80,train,zh_two,放入绿色的槽位。,0
+scara,80,80,train,zh_contrast,不要红色，请选绿色。,0
+scara,80,80,train,single,Place the part in the blue socket.,3
+scara,80,80,train,first,"Use the blue fixture, not the green one.",3
+scara,80,80,train,last,Ignore the green fixture. Use the blue one.,3
+scara,80,80,train,zh_one,选择蓝色夹具。,3
+scara,80,80,train,zh_two,放入蓝色的槽位。,3
+scara,80,80,train,zh_contrast,不要绿色，请选蓝色。,3
+scara,80,80,train,single,Place the part in the yellow socket.,1
+scara,80,80,train,first,"Use the yellow fixture, not the blue one.",1
+scara,80,80,train,last,Ignore the blue fixture. Use the yellow one.,1
+scara,80,80,train,zh_one,选择黄色夹具。,1
+scara,80,80,train,zh_two,放入黄色的槽位。,1
+scara,80,80,train,zh_contrast,不要蓝色，请选黄色。,1
+scara,81,81,train,single,Place the part in the red socket.,2
+scara,81,81,train,first,"Use the red fixture, not the green one.",2
+scara,81,81,train,last,Ignore the green fixture. Use the red one.,2
+scara,81,81,train,zh_one,选择红色夹具。,2
+scara,81,81,train,zh_two,放入红色的槽位。,2
+scara,81,81,train,zh_contrast,不要绿色，请选红色。,2
+scara,81,81,train,single,Place the part in the green socket.,0
+scara,81,81,train,first,"Use the green fixture, not the blue one.",0
+scara,81,81,train,last,Ignore the blue fixture. Use the green one.,0
+scara,81,81,train,zh_one,选择绿色夹具。,0
+scara,81,81,train,zh_two,放入绿色的槽位。,0
+scara,81,81,train,zh_contrast,不要蓝色，请选绿色。,0
+scara,81,81,train,single,Place the part in the blue socket.,3
+scara,81,81,train,first,"Use the blue fixture, not the yellow one.",3
+scara,81,81,train,last,Ignore the yellow fixture. Use the blue one.,3
+scara,81,81,train,zh_one,选择蓝色夹具。,3
+scara,81,81,train,zh_two,放入蓝色的槽位。,3
+scara,81,81,train,zh_contrast,不要黄色，请选蓝色。,3
+scara,81,81,train,single,Place the part in the yellow socket.,1
+scara,81,81,train,first,"Use the yellow fixture, not the red one.",1
+scara,81,81,train,last,Ignore the red fixture. Use the yellow one.,1
+scara,81,81,train,zh_one,选择黄色夹具。,1
+scara,81,81,train,zh_two,放入黄色的槽位。,1
+scara,81,81,train,zh_contrast,不要红色，请选黄色。,1
+scara,82,82,train,single,Place the part in the red socket.,2
+scara,82,82,train,first,"Use the red fixture, not the blue one.",2
+scara,82,82,train,last,Ignore the blue fixture. Use the red one.,2
+scara,82,82,train,zh_one,选择红色夹具。,2
+scara,82,82,train,zh_two,放入红色的槽位。,2
+scara,82,82,train,zh_contrast,不要蓝色，请选红色。,2
+scara,82,82,train,single,Place the part in the green socket.,0
+scara,82,82,train,first,"Use the green fixture, not the yellow one.",0
+scara,82,82,train,last,Ignore the yellow fixture. Use the green one.,0
+scara,82,82,train,zh_one,选择绿色夹具。,0
+scara,82,82,train,zh_two,放入绿色的槽位。,0
+scara,82,82,train,zh_contrast,不要黄色，请选绿色。,0
+scara,82,82,train,single,Place the part in the blue socket.,3
+scara,82,82,train,first,"Use the blue fixture, not the red one.",3
+scara,82,82,train,last,Ignore the red fixture. Use the blue one.,3
+scara,82,82,train,zh_one,选择蓝色夹具。,3
+scara,82,82,train,zh_two,放入蓝色的槽位。,3
+scara,82,82,train,zh_contrast,不要红色，请选蓝色。,3
+scara,82,82,train,single,Place the part in the yellow socket.,1
+scara,82,82,train,first,"Use the yellow fixture, not the green one.",1
+scara,82,82,train,last,Ignore the green fixture. Use the yellow one.,1
+scara,82,82,train,zh_one,选择黄色夹具。,1
+scara,82,82,train,zh_two,放入黄色的槽位。,1
+scara,82,82,train,zh_contrast,不要绿色，请选黄色。,1
+scara,83,83,train,single,Place the part in the red socket.,2
+scara,83,83,train,first,"Use the red fixture, not the yellow one.",2
+scara,83,83,train,last,Ignore the yellow fixture. Use the red one.,2
+scara,83,83,train,zh_one,选择红色夹具。,2
+scara,83,83,train,zh_two,放入红色的槽位。,2
+scara,83,83,train,zh_contrast,不要黄色，请选红色。,2
+scara,83,83,train,single,Place the part in the green socket.,0
+scara,83,83,train,first,"Use the green fixture, not the red one.",0
+scara,83,83,train,last,Ignore the red fixture. Use the green one.,0
+scara,83,83,train,zh_one,选择绿色夹具。,0
+scara,83,83,train,zh_two,放入绿色的槽位。,0
+scara,83,83,train,zh_contrast,不要红色，请选绿色。,0
+scara,83,83,train,single,Place the part in the blue socket.,3
+scara,83,83,train,first,"Use the blue fixture, not the green one.",3
+scara,83,83,train,last,Ignore the green fixture. Use the blue one.,3
+scara,83,83,train,zh_one,选择蓝色夹具。,3
+scara,83,83,train,zh_two,放入蓝色的槽位。,3
+scara,83,83,train,zh_contrast,不要绿色，请选蓝色。,3
+scara,83,83,train,single,Place the part in the yellow socket.,1
+scara,83,83,train,first,"Use the yellow fixture, not the blue one.",1
+scara,83,83,train,last,Ignore the blue fixture. Use the yellow one.,1
+scara,83,83,train,zh_one,选择黄色夹具。,1
+scara,83,83,train,zh_two,放入黄色的槽位。,1
+scara,83,83,train,zh_contrast,不要蓝色，请选黄色。,1
+scara,84,84,train,single,Place the part in the red socket.,1
+scara,84,84,train,first,"Use the red fixture, not the green one.",1
+scara,84,84,train,last,Ignore the green fixture. Use the red one.,1
+scara,84,84,train,zh_one,选择红色夹具。,1
+scara,84,84,train,zh_two,放入红色的槽位。,1
+scara,84,84,train,zh_contrast,不要绿色，请选红色。,1
+scara,84,84,train,single,Place the part in the green socket.,2
+scara,84,84,train,first,"Use the green fixture, not the blue one.",2
+scara,84,84,train,last,Ignore the blue fixture. Use the green one.,2
+scara,84,84,train,zh_one,选择绿色夹具。,2
+scara,84,84,train,zh_two,放入绿色的槽位。,2
+scara,84,84,train,zh_contrast,不要蓝色，请选绿色。,2
+scara,84,84,train,single,Place the part in the blue socket.,0
+scara,84,84,train,first,"Use the blue fixture, not the yellow one.",0
+scara,84,84,train,last,Ignore the yellow fixture. Use the blue one.,0
+scara,84,84,train,zh_one,选择蓝色夹具。,0
+scara,84,84,train,zh_two,放入蓝色的槽位。,0
+scara,84,84,train,zh_contrast,不要黄色，请选蓝色。,0
+scara,84,84,train,single,Place the part in the yellow socket.,3
+scara,84,84,train,first,"Use the yellow fixture, not the red one.",3
+scara,84,84,train,last,Ignore the red fixture. Use the yellow one.,3
+scara,84,84,train,zh_one,选择黄色夹具。,3
+scara,84,84,train,zh_two,放入黄色的槽位。,3
+scara,84,84,train,zh_contrast,不要红色，请选黄色。,3
+scara,85,85,train,single,Place the part in the red socket.,1
+scara,85,85,train,first,"Use the red fixture, not the blue one.",1
+scara,85,85,train,last,Ignore the blue fixture. Use the red one.,1
+scara,85,85,train,zh_one,选择红色夹具。,1
+scara,85,85,train,zh_two,放入红色的槽位。,1
+scara,85,85,train,zh_contrast,不要蓝色，请选红色。,1
+scara,85,85,train,single,Place the part in the green socket.,2
+scara,85,85,train,first,"Use the green fixture, not the yellow one.",2
+scara,85,85,train,last,Ignore the yellow fixture. Use the green one.,2
+scara,85,85,train,zh_one,选择绿色夹具。,2
+scara,85,85,train,zh_two,放入绿色的槽位。,2
+scara,85,85,train,zh_contrast,不要黄色，请选绿色。,2
+scara,85,85,train,single,Place the part in the blue socket.,0
+scara,85,85,train,first,"Use the blue fixture, not the red one.",0
+scara,85,85,train,last,Ignore the red fixture. Use the blue one.,0
+scara,85,85,train,zh_one,选择蓝色夹具。,0
+scara,85,85,train,zh_two,放入蓝色的槽位。,0
+scara,85,85,train,zh_contrast,不要红色，请选蓝色。,0
+scara,85,85,train,single,Place the part in the yellow socket.,3
+scara,85,85,train,first,"Use the yellow fixture, not the green one.",3
+scara,85,85,train,last,Ignore the green fixture. Use the yellow one.,3
+scara,85,85,train,zh_one,选择黄色夹具。,3
+scara,85,85,train,zh_two,放入黄色的槽位。,3
+scara,85,85,train,zh_contrast,不要绿色，请选黄色。,3
+scara,86,86,train,single,Place the part in the red socket.,1
+scara,86,86,train,first,"Use the red fixture, not the yellow one.",1
+scara,86,86,train,last,Ignore the yellow fixture. Use the red one.,1
+scara,86,86,train,zh_one,选择红色夹具。,1
+scara,86,86,train,zh_two,放入红色的槽位。,1
+scara,86,86,train,zh_contrast,不要黄色，请选红色。,1
+scara,86,86,train,single,Place the part in the green socket.,2
+scara,86,86,train,first,"Use the green fixture, not the red one.",2
+scara,86,86,train,last,Ignore the red fixture. Use the green one.,2
+scara,86,86,train,zh_one,选择绿色夹具。,2
+scara,86,86,train,zh_two,放入绿色的槽位。,2
+scara,86,86,train,zh_contrast,不要红色，请选绿色。,2
+scara,86,86,train,single,Place the part in the blue socket.,0
+scara,86,86,train,first,"Use the blue fixture, not the green one.",0
+scara,86,86,train,last,Ignore the green fixture. Use the blue one.,0
+scara,86,86,train,zh_one,选择蓝色夹具。,0
+scara,86,86,train,zh_two,放入蓝色的槽位。,0
+scara,86,86,train,zh_contrast,不要绿色，请选蓝色。,0
+scara,86,86,train,single,Place the part in the yellow socket.,3
+scara,86,86,train,first,"Use the yellow fixture, not the blue one.",3
+scara,86,86,train,last,Ignore the blue fixture. Use the yellow one.,3
+scara,86,86,train,zh_one,选择黄色夹具。,3
+scara,86,86,train,zh_two,放入黄色的槽位。,3
+scara,86,86,train,zh_contrast,不要蓝色，请选黄色。,3
+scara,87,87,train,single,Place the part in the red socket.,1
+scara,87,87,train,first,"Use the red fixture, not the green one.",1
+scara,87,87,train,last,Ignore the green fixture. Use the red one.,1
+scara,87,87,train,zh_one,选择红色夹具。,1
+scara,87,87,train,zh_two,放入红色的槽位。,1
+scara,87,87,train,zh_contrast,不要绿色，请选红色。,1
+scara,87,87,train,single,Place the part in the green socket.,2
+scara,87,87,train,first,"Use the green fixture, not the blue one.",2
+scara,87,87,train,last,Ignore the blue fixture. Use the green one.,2
+scara,87,87,train,zh_one,选择绿色夹具。,2
+scara,87,87,train,zh_two,放入绿色的槽位。,2
+scara,87,87,train,zh_contrast,不要蓝色，请选绿色。,2
+scara,87,87,train,single,Place the part in the blue socket.,0
+scara,87,87,train,first,"Use the blue fixture, not the yellow one.",0
+scara,87,87,train,last,Ignore the yellow fixture. Use the blue one.,0
+scara,87,87,train,zh_one,选择蓝色夹具。,0
+scara,87,87,train,zh_two,放入蓝色的槽位。,0
+scara,87,87,train,zh_contrast,不要黄色，请选蓝色。,0
+scara,87,87,train,single,Place the part in the yellow socket.,3
+scara,87,87,train,first,"Use the yellow fixture, not the red one.",3
+scara,87,87,train,last,Ignore the red fixture. Use the yellow one.,3
+scara,87,87,train,zh_one,选择黄色夹具。,3
+scara,87,87,train,zh_two,放入黄色的槽位。,3
+scara,87,87,train,zh_contrast,不要红色，请选黄色。,3
+scara,88,88,train,single,Place the part in the red socket.,1
+scara,88,88,train,first,"Use the red fixture, not the blue one.",1
+scara,88,88,train,last,Ignore the blue fixture. Use the red one.,1
+scara,88,88,train,zh_one,选择红色夹具。,1
+scara,88,88,train,zh_two,放入红色的槽位。,1
+scara,88,88,train,zh_contrast,不要蓝色，请选红色。,1
+scara,88,88,train,single,Place the part in the green socket.,2
+scara,88,88,train,first,"Use the green fixture, not the yellow one.",2
+scara,88,88,train,last,Ignore the yellow fixture. Use the green one.,2
+scara,88,88,train,zh_one,选择绿色夹具。,2
+scara,88,88,train,zh_two,放入绿色的槽位。,2
+scara,88,88,train,zh_contrast,不要黄色，请选绿色。,2
+scara,88,88,train,single,Place the part in the blue socket.,0
+scara,88,88,train,first,"Use the blue fixture, not the red one.",0
+scara,88,88,train,last,Ignore the red fixture. Use the blue one.,0
+scara,88,88,train,zh_one,选择蓝色夹具。,0
+scara,88,88,train,zh_two,放入蓝色的槽位。,0
+scara,88,88,train,zh_contrast,不要红色，请选蓝色。,0
+scara,88,88,train,single,Place the part in the yellow socket.,3
+scara,88,88,train,first,"Use the yellow fixture, not the green one.",3
+scara,88,88,train,last,Ignore the green fixture. Use the yellow one.,3
+scara,88,88,train,zh_one,选择黄色夹具。,3
+scara,88,88,train,zh_two,放入黄色的槽位。,3
+scara,88,88,train,zh_contrast,不要绿色，请选黄色。,3
+scara,89,89,train,single,Place the part in the red socket.,1
+scara,89,89,train,first,"Use the red fixture, not the yellow one.",1
+scara,89,89,train,last,Ignore the yellow fixture. Use the red one.,1
+scara,89,89,train,zh_one,选择红色夹具。,1
+scara,89,89,train,zh_two,放入红色的槽位。,1
+scara,89,89,train,zh_contrast,不要黄色，请选红色。,1
+scara,89,89,train,single,Place the part in the green socket.,2
+scara,89,89,train,first,"Use the green fixture, not the red one.",2
+scara,89,89,train,last,Ignore the red fixture. Use the green one.,2
+scara,89,89,train,zh_one,选择绿色夹具。,2
+scara,89,89,train,zh_two,放入绿色的槽位。,2
+scara,89,89,train,zh_contrast,不要红色，请选绿色。,2
+scara,89,89,train,single,Place the part in the blue socket.,0
+scara,89,89,train,first,"Use the blue fixture, not the green one.",0
+scara,89,89,train,last,Ignore the green fixture. Use the blue one.,0
+scara,89,89,train,zh_one,选择蓝色夹具。,0
+scara,89,89,train,zh_two,放入蓝色的槽位。,0
+scara,89,89,train,zh_contrast,不要绿色，请选蓝色。,0
+scara,89,89,train,single,Place the part in the yellow socket.,3
+scara,89,89,train,first,"Use the yellow fixture, not the blue one.",3
+scara,89,89,train,last,Ignore the blue fixture. Use the yellow one.,3
+scara,89,89,train,zh_one,选择黄色夹具。,3
+scara,89,89,train,zh_two,放入黄色的槽位。,3
+scara,89,89,train,zh_contrast,不要蓝色，请选黄色。,3
+scara,90,90,train,single,Place the part in the red socket.,3
+scara,90,90,train,first,"Use the red fixture, not the green one.",3
+scara,90,90,train,last,Ignore the green fixture. Use the red one.,3
+scara,90,90,train,zh_one,选择红色夹具。,3
+scara,90,90,train,zh_two,放入红色的槽位。,3
+scara,90,90,train,zh_contrast,不要绿色，请选红色。,3
+scara,90,90,train,single,Place the part in the green socket.,1
+scara,90,90,train,first,"Use the green fixture, not the blue one.",1
+scara,90,90,train,last,Ignore the blue fixture. Use the green one.,1
+scara,90,90,train,zh_one,选择绿色夹具。,1
+scara,90,90,train,zh_two,放入绿色的槽位。,1
+scara,90,90,train,zh_contrast,不要蓝色，请选绿色。,1
+scara,90,90,train,single,Place the part in the blue socket.,2
+scara,90,90,train,first,"Use the blue fixture, not the yellow one.",2
+scara,90,90,train,last,Ignore the yellow fixture. Use the blue one.,2
+scara,90,90,train,zh_one,选择蓝色夹具。,2
+scara,90,90,train,zh_two,放入蓝色的槽位。,2
+scara,90,90,train,zh_contrast,不要黄色，请选蓝色。,2
+scara,90,90,train,single,Place the part in the yellow socket.,0
+scara,90,90,train,first,"Use the yellow fixture, not the red one.",0
+scara,90,90,train,last,Ignore the red fixture. Use the yellow one.,0
+scara,90,90,train,zh_one,选择黄色夹具。,0
+scara,90,90,train,zh_two,放入黄色的槽位。,0
+scara,90,90,train,zh_contrast,不要红色，请选黄色。,0
+scara,91,91,train,single,Place the part in the red socket.,3
+scara,91,91,train,first,"Use the red fixture, not the blue one.",3
+scara,91,91,train,last,Ignore the blue fixture. Use the red one.,3
+scara,91,91,train,zh_one,选择红色夹具。,3
+scara,91,91,train,zh_two,放入红色的槽位。,3
+scara,91,91,train,zh_contrast,不要蓝色，请选红色。,3
+scara,91,91,train,single,Place the part in the green socket.,1
+scara,91,91,train,first,"Use the green fixture, not the yellow one.",1
+scara,91,91,train,last,Ignore the yellow fixture. Use the green one.,1
+scara,91,91,train,zh_one,选择绿色夹具。,1
+scara,91,91,train,zh_two,放入绿色的槽位。,1
+scara,91,91,train,zh_contrast,不要黄色，请选绿色。,1
+scara,91,91,train,single,Place the part in the blue socket.,2
+scara,91,91,train,first,"Use the blue fixture, not the red one.",2
+scara,91,91,train,last,Ignore the red fixture. Use the blue one.,2
+scara,91,91,train,zh_one,选择蓝色夹具。,2
+scara,91,91,train,zh_two,放入蓝色的槽位。,2
+scara,91,91,train,zh_contrast,不要红色，请选蓝色。,2
+scara,91,91,train,single,Place the part in the yellow socket.,0
+scara,91,91,train,first,"Use the yellow fixture, not the green one.",0
+scara,91,91,train,last,Ignore the green fixture. Use the yellow one.,0
+scara,91,91,train,zh_one,选择黄色夹具。,0
+scara,91,91,train,zh_two,放入黄色的槽位。,0
+scara,91,91,train,zh_contrast,不要绿色，请选黄色。,0
+scara,92,92,train,single,Place the part in the red socket.,3
+scara,92,92,train,first,"Use the red fixture, not the yellow one.",3
+scara,92,92,train,last,Ignore the yellow fixture. Use the red one.,3
+scara,92,92,train,zh_one,选择红色夹具。,3
+scara,92,92,train,zh_two,放入红色的槽位。,3
+scara,92,92,train,zh_contrast,不要黄色，请选红色。,3
+scara,92,92,train,single,Place the part in the green socket.,1
+scara,92,92,train,first,"Use the green fixture, not the red one.",1
+scara,92,92,train,last,Ignore the red fixture. Use the green one.,1
+scara,92,92,train,zh_one,选择绿色夹具。,1
+scara,92,92,train,zh_two,放入绿色的槽位。,1
+scara,92,92,train,zh_contrast,不要红色，请选绿色。,1
+scara,92,92,train,single,Place the part in the blue socket.,2
+scara,92,92,train,first,"Use the blue fixture, not the green one.",2
+scara,92,92,train,last,Ignore the green fixture. Use the blue one.,2
+scara,92,92,train,zh_one,选择蓝色夹具。,2
+scara,92,92,train,zh_two,放入蓝色的槽位。,2
+scara,92,92,train,zh_contrast,不要绿色，请选蓝色。,2
+scara,92,92,train,single,Place the part in the yellow socket.,0
+scara,92,92,train,first,"Use the yellow fixture, not the blue one.",0
+scara,92,92,train,last,Ignore the blue fixture. Use the yellow one.,0
+scara,92,92,train,zh_one,选择黄色夹具。,0
+scara,92,92,train,zh_two,放入黄色的槽位。,0
+scara,92,92,train,zh_contrast,不要蓝色，请选黄色。,0
+scara,93,93,train,single,Place the part in the red socket.,3
+scara,93,93,train,first,"Use the red fixture, not the green one.",3
+scara,93,93,train,last,Ignore the green fixture. Use the red one.,3
+scara,93,93,train,zh_one,选择红色夹具。,3
+scara,93,93,train,zh_two,放入红色的槽位。,3
+scara,93,93,train,zh_contrast,不要绿色，请选红色。,3
+scara,93,93,train,single,Place the part in the green socket.,1
+scara,93,93,train,first,"Use the green fixture, not the blue one.",1
+scara,93,93,train,last,Ignore the blue fixture. Use the green one.,1
+scara,93,93,train,zh_one,选择绿色夹具。,1
+scara,93,93,train,zh_two,放入绿色的槽位。,1
+scara,93,93,train,zh_contrast,不要蓝色，请选绿色。,1
+scara,93,93,train,single,Place the part in the blue socket.,2
+scara,93,93,train,first,"Use the blue fixture, not the yellow one.",2
+scara,93,93,train,last,Ignore the yellow fixture. Use the blue one.,2
+scara,93,93,train,zh_one,选择蓝色夹具。,2
+scara,93,93,train,zh_two,放入蓝色的槽位。,2
+scara,93,93,train,zh_contrast,不要黄色，请选蓝色。,2
+scara,93,93,train,single,Place the part in the yellow socket.,0
+scara,93,93,train,first,"Use the yellow fixture, not the red one.",0
+scara,93,93,train,last,Ignore the red fixture. Use the yellow one.,0
+scara,93,93,train,zh_one,选择黄色夹具。,0
+scara,93,93,train,zh_two,放入黄色的槽位。,0
+scara,93,93,train,zh_contrast,不要红色，请选黄色。,0
+scara,94,94,train,single,Place the part in the red socket.,3
+scara,94,94,train,first,"Use the red fixture, not the blue one.",3
+scara,94,94,train,last,Ignore the blue fixture. Use the red one.,3
+scara,94,94,train,zh_one,选择红色夹具。,3
+scara,94,94,train,zh_two,放入红色的槽位。,3
+scara,94,94,train,zh_contrast,不要蓝色，请选红色。,3
+scara,94,94,train,single,Place the part in the green socket.,1
+scara,94,94,train,first,"Use the green fixture, not the yellow one.",1
+scara,94,94,train,last,Ignore the yellow fixture. Use the green one.,1
+scara,94,94,train,zh_one,选择绿色夹具。,1
+scara,94,94,train,zh_two,放入绿色的槽位。,1
+scara,94,94,train,zh_contrast,不要黄色，请选绿色。,1
+scara,94,94,train,single,Place the part in the blue socket.,2
+scara,94,94,train,first,"Use the blue fixture, not the red one.",2
+scara,94,94,train,last,Ignore the red fixture. Use the blue one.,2
+scara,94,94,train,zh_one,选择蓝色夹具。,2
+scara,94,94,train,zh_two,放入蓝色的槽位。,2
+scara,94,94,train,zh_contrast,不要红色，请选蓝色。,2
+scara,94,94,train,single,Place the part in the yellow socket.,0
+scara,94,94,train,first,"Use the yellow fixture, not the green one.",0
+scara,94,94,train,last,Ignore the green fixture. Use the yellow one.,0
+scara,94,94,train,zh_one,选择黄色夹具。,0
+scara,94,94,train,zh_two,放入黄色的槽位。,0
+scara,94,94,train,zh_contrast,不要绿色，请选黄色。,0
+scara,95,95,train,single,Place the part in the red socket.,3
+scara,95,95,train,first,"Use the red fixture, not the yellow one.",3
+scara,95,95,train,last,Ignore the yellow fixture. Use the red one.,3
+scara,95,95,train,zh_one,选择红色夹具。,3
+scara,95,95,train,zh_two,放入红色的槽位。,3
+scara,95,95,train,zh_contrast,不要黄色，请选红色。,3
+scara,95,95,train,single,Place the part in the green socket.,1
+scara,95,95,train,first,"Use the green fixture, not the red one.",1
+scara,95,95,train,last,Ignore the red fixture. Use the green one.,1
+scara,95,95,train,zh_one,选择绿色夹具。,1
+scara,95,95,train,zh_two,放入绿色的槽位。,1
+scara,95,95,train,zh_contrast,不要红色，请选绿色。,1
+scara,95,95,train,single,Place the part in the blue socket.,2
+scara,95,95,train,first,"Use the blue fixture, not the green one.",2
+scara,95,95,train,last,Ignore the green fixture. Use the blue one.,2
+scara,95,95,train,zh_one,选择蓝色夹具。,2
+scara,95,95,train,zh_two,放入蓝色的槽位。,2
+scara,95,95,train,zh_contrast,不要绿色，请选蓝色。,2
+scara,95,95,train,single,Place the part in the yellow socket.,0
+scara,95,95,train,first,"Use the yellow fixture, not the blue one.",0
+scara,95,95,train,last,Ignore the blue fixture. Use the yellow one.,0
+scara,95,95,train,zh_one,选择黄色夹具。,0
+scara,95,95,train,zh_two,放入黄色的槽位。,0
+scara,95,95,train,zh_contrast,不要蓝色，请选黄色。,0
+scara,96,96,val,single,Place the part in the red socket.,0
+scara,96,96,val,first,"Use the red fixture, not the green one.",0
+scara,96,96,val,last,Ignore the green fixture. Use the red one.,0
+scara,96,96,val,zh_one,选择红色夹具。,0
+scara,96,96,val,zh_two,放入红色的槽位。,0
+scara,96,96,val,zh_contrast,不要绿色，请选红色。,0
+scara,96,96,val,single,Place the part in the green socket.,2
+scara,96,96,val,first,"Use the green fixture, not the blue one.",2
+scara,96,96,val,last,Ignore the blue fixture. Use the green one.,2
+scara,96,96,val,zh_one,选择绿色夹具。,2
+scara,96,96,val,zh_two,放入绿色的槽位。,2
+scara,96,96,val,zh_contrast,不要蓝色，请选绿色。,2
+scara,96,96,val,single,Place the part in the blue socket.,3
+scara,96,96,val,first,"Use the blue fixture, not the yellow one.",3
+scara,96,96,val,last,Ignore the yellow fixture. Use the blue one.,3
+scara,96,96,val,zh_one,选择蓝色夹具。,3
+scara,96,96,val,zh_two,放入蓝色的槽位。,3
+scara,96,96,val,zh_contrast,不要黄色，请选蓝色。,3
+scara,96,96,val,single,Place the part in the yellow socket.,1
+scara,96,96,val,first,"Use the yellow fixture, not the red one.",1
+scara,96,96,val,last,Ignore the red fixture. Use the yellow one.,1
+scara,96,96,val,zh_one,选择黄色夹具。,1
+scara,96,96,val,zh_two,放入黄色的槽位。,1
+scara,96,96,val,zh_contrast,不要红色，请选黄色。,1
+scara,97,97,val,single,Place the part in the red socket.,0
+scara,97,97,val,first,"Use the red fixture, not the blue one.",0
+scara,97,97,val,last,Ignore the blue fixture. Use the red one.,0
+scara,97,97,val,zh_one,选择红色夹具。,0
+scara,97,97,val,zh_two,放入红色的槽位。,0
+scara,97,97,val,zh_contrast,不要蓝色，请选红色。,0
+scara,97,97,val,single,Place the part in the green socket.,2
+scara,97,97,val,first,"Use the green fixture, not the yellow one.",2
+scara,97,97,val,last,Ignore the yellow fixture. Use the green one.,2
+scara,97,97,val,zh_one,选择绿色夹具。,2
+scara,97,97,val,zh_two,放入绿色的槽位。,2
+scara,97,97,val,zh_contrast,不要黄色，请选绿色。,2
+scara,97,97,val,single,Place the part in the blue socket.,3
+scara,97,97,val,first,"Use the blue fixture, not the red one.",3
+scara,97,97,val,last,Ignore the red fixture. Use the blue one.,3
+scara,97,97,val,zh_one,选择蓝色夹具。,3
+scara,97,97,val,zh_two,放入蓝色的槽位。,3
+scara,97,97,val,zh_contrast,不要红色，请选蓝色。,3
+scara,97,97,val,single,Place the part in the yellow socket.,1
+scara,97,97,val,first,"Use the yellow fixture, not the green one.",1
+scara,97,97,val,last,Ignore the green fixture. Use the yellow one.,1
+scara,97,97,val,zh_one,选择黄色夹具。,1
+scara,97,97,val,zh_two,放入黄色的槽位。,1
+scara,97,97,val,zh_contrast,不要绿色，请选黄色。,1
+scara,98,98,val,single,Place the part in the red socket.,1
+scara,98,98,val,first,"Use the red fixture, not the green one.",1
+scara,98,98,val,last,Ignore the green fixture. Use the red one.,1
+scara,98,98,val,zh_one,选择红色夹具。,1
+scara,98,98,val,zh_two,放入红色的槽位。,1
+scara,98,98,val,zh_contrast,不要绿色，请选红色。,1
+scara,98,98,val,single,Place the part in the green socket.,0
+scara,98,98,val,first,"Use the green fixture, not the blue one.",0
+scara,98,98,val,last,Ignore the blue fixture. Use the green one.,0
+scara,98,98,val,zh_one,选择绿色夹具。,0
+scara,98,98,val,zh_two,放入绿色的槽位。,0
+scara,98,98,val,zh_contrast,不要蓝色，请选绿色。,0
+scara,98,98,val,single,Place the part in the blue socket.,2
+scara,98,98,val,first,"Use the blue fixture, not the yellow one.",2
+scara,98,98,val,last,Ignore the yellow fixture. Use the blue one.,2
+scara,98,98,val,zh_one,选择蓝色夹具。,2
+scara,98,98,val,zh_two,放入蓝色的槽位。,2
+scara,98,98,val,zh_contrast,不要黄色，请选蓝色。,2
+scara,98,98,val,single,Place the part in the yellow socket.,3
+scara,98,98,val,first,"Use the yellow fixture, not the red one.",3
+scara,98,98,val,last,Ignore the red fixture. Use the yellow one.,3
+scara,98,98,val,zh_one,选择黄色夹具。,3
+scara,98,98,val,zh_two,放入黄色的槽位。,3
+scara,98,98,val,zh_contrast,不要红色，请选黄色。,3
+scara,99,99,val,single,Place the part in the red socket.,1
+scara,99,99,val,first,"Use the red fixture, not the blue one.",1
+scara,99,99,val,last,Ignore the blue fixture. Use the red one.,1
+scara,99,99,val,zh_one,选择红色夹具。,1
+scara,99,99,val,zh_two,放入红色的槽位。,1
+scara,99,99,val,zh_contrast,不要蓝色，请选红色。,1
+scara,99,99,val,single,Place the part in the green socket.,0
+scara,99,99,val,first,"Use the green fixture, not the yellow one.",0
+scara,99,99,val,last,Ignore the yellow fixture. Use the green one.,0
+scara,99,99,val,zh_one,选择绿色夹具。,0
+scara,99,99,val,zh_two,放入绿色的槽位。,0
+scara,99,99,val,zh_contrast,不要黄色，请选绿色。,0
+scara,99,99,val,single,Place the part in the blue socket.,2
+scara,99,99,val,first,"Use the blue fixture, not the red one.",2
+scara,99,99,val,last,Ignore the red fixture. Use the blue one.,2
+scara,99,99,val,zh_one,选择蓝色夹具。,2
+scara,99,99,val,zh_two,放入蓝色的槽位。,2
+scara,99,99,val,zh_contrast,不要红色，请选蓝色。,2
+scara,99,99,val,single,Place the part in the yellow socket.,3
+scara,99,99,val,first,"Use the yellow fixture, not the green one.",3
+scara,99,99,val,last,Ignore the green fixture. Use the yellow one.,3
+scara,99,99,val,zh_one,选择黄色夹具。,3
+scara,99,99,val,zh_two,放入黄色的槽位。,3
+scara,99,99,val,zh_contrast,不要绿色，请选黄色。,3
+scara,100,100,val,single,Place the part in the red socket.,3
+scara,100,100,val,first,"Use the red fixture, not the green one.",3
+scara,100,100,val,last,Ignore the green fixture. Use the red one.,3
+scara,100,100,val,zh_one,选择红色夹具。,3
+scara,100,100,val,zh_two,放入红色的槽位。,3
+scara,100,100,val,zh_contrast,不要绿色，请选红色。,3
+scara,100,100,val,single,Place the part in the green socket.,1
+scara,100,100,val,first,"Use the green fixture, not the blue one.",1
+scara,100,100,val,last,Ignore the blue fixture. Use the green one.,1
+scara,100,100,val,zh_one,选择绿色夹具。,1
+scara,100,100,val,zh_two,放入绿色的槽位。,1
+scara,100,100,val,zh_contrast,不要蓝色，请选绿色。,1
+scara,100,100,val,single,Place the part in the blue socket.,0
+scara,100,100,val,first,"Use the blue fixture, not the yellow one.",0
+scara,100,100,val,last,Ignore the yellow fixture. Use the blue one.,0
+scara,100,100,val,zh_one,选择蓝色夹具。,0
+scara,100,100,val,zh_two,放入蓝色的槽位。,0
+scara,100,100,val,zh_contrast,不要黄色，请选蓝色。,0
+scara,100,100,val,single,Place the part in the yellow socket.,2
+scara,100,100,val,first,"Use the yellow fixture, not the red one.",2
+scara,100,100,val,last,Ignore the red fixture. Use the yellow one.,2
+scara,100,100,val,zh_one,选择黄色夹具。,2
+scara,100,100,val,zh_two,放入黄色的槽位。,2
+scara,100,100,val,zh_contrast,不要红色，请选黄色。,2
+scara,101,101,val,single,Place the part in the red socket.,3
+scara,101,101,val,first,"Use the red fixture, not the blue one.",3
+scara,101,101,val,last,Ignore the blue fixture. Use the red one.,3
+scara,101,101,val,zh_one,选择红色夹具。,3
+scara,101,101,val,zh_two,放入红色的槽位。,3
+scara,101,101,val,zh_contrast,不要蓝色，请选红色。,3
+scara,101,101,val,single,Place the part in the green socket.,1
+scara,101,101,val,first,"Use the green fixture, not the yellow one.",1
+scara,101,101,val,last,Ignore the yellow fixture. Use the green one.,1
+scara,101,101,val,zh_one,选择绿色夹具。,1
+scara,101,101,val,zh_two,放入绿色的槽位。,1
+scara,101,101,val,zh_contrast,不要黄色，请选绿色。,1
+scara,101,101,val,single,Place the part in the blue socket.,0
+scara,101,101,val,first,"Use the blue fixture, not the red one.",0
+scara,101,101,val,last,Ignore the red fixture. Use the blue one.,0
+scara,101,101,val,zh_one,选择蓝色夹具。,0
+scara,101,101,val,zh_two,放入蓝色的槽位。,0
+scara,101,101,val,zh_contrast,不要红色，请选蓝色。,0
+scara,101,101,val,single,Place the part in the yellow socket.,2
+scara,101,101,val,first,"Use the yellow fixture, not the green one.",2
+scara,101,101,val,last,Ignore the green fixture. Use the yellow one.,2
+scara,101,101,val,zh_one,选择黄色夹具。,2
+scara,101,101,val,zh_two,放入黄色的槽位。,2
+scara,101,101,val,zh_contrast,不要绿色，请选黄色。,2
+scara,102,102,val,single,Place the part in the red socket.,2
+scara,102,102,val,first,"Use the red fixture, not the green one.",2
+scara,102,102,val,last,Ignore the green fixture. Use the red one.,2
+scara,102,102,val,zh_one,选择红色夹具。,2
+scara,102,102,val,zh_two,放入红色的槽位。,2
+scara,102,102,val,zh_contrast,不要绿色，请选红色。,2
+scara,102,102,val,single,Place the part in the green socket.,3
+scara,102,102,val,first,"Use the green fixture, not the blue one.",3
+scara,102,102,val,last,Ignore the blue fixture. Use the green one.,3
+scara,102,102,val,zh_one,选择绿色夹具。,3
+scara,102,102,val,zh_two,放入绿色的槽位。,3
+scara,102,102,val,zh_contrast,不要蓝色，请选绿色。,3
+scara,102,102,val,single,Place the part in the blue socket.,1
+scara,102,102,val,first,"Use the blue fixture, not the yellow one.",1
+scara,102,102,val,last,Ignore the yellow fixture. Use the blue one.,1
+scara,102,102,val,zh_one,选择蓝色夹具。,1
+scara,102,102,val,zh_two,放入蓝色的槽位。,1
+scara,102,102,val,zh_contrast,不要黄色，请选蓝色。,1
+scara,102,102,val,single,Place the part in the yellow socket.,0
+scara,102,102,val,first,"Use the yellow fixture, not the red one.",0
+scara,102,102,val,last,Ignore the red fixture. Use the yellow one.,0
+scara,102,102,val,zh_one,选择黄色夹具。,0
+scara,102,102,val,zh_two,放入黄色的槽位。,0
+scara,102,102,val,zh_contrast,不要红色，请选黄色。,0
+scara,103,103,val,single,Place the part in the red socket.,2
+scara,103,103,val,first,"Use the red fixture, not the blue one.",2
+scara,103,103,val,last,Ignore the blue fixture. Use the red one.,2
+scara,103,103,val,zh_one,选择红色夹具。,2
+scara,103,103,val,zh_two,放入红色的槽位。,2
+scara,103,103,val,zh_contrast,不要蓝色，请选红色。,2
+scara,103,103,val,single,Place the part in the green socket.,3
+scara,103,103,val,first,"Use the green fixture, not the yellow one.",3
+scara,103,103,val,last,Ignore the yellow fixture. Use the green one.,3
+scara,103,103,val,zh_one,选择绿色夹具。,3
+scara,103,103,val,zh_two,放入绿色的槽位。,3
+scara,103,103,val,zh_contrast,不要黄色，请选绿色。,3
+scara,103,103,val,single,Place the part in the blue socket.,1
+scara,103,103,val,first,"Use the blue fixture, not the red one.",1
+scara,103,103,val,last,Ignore the red fixture. Use the blue one.,1
+scara,103,103,val,zh_one,选择蓝色夹具。,1
+scara,103,103,val,zh_two,放入蓝色的槽位。,1
+scara,103,103,val,zh_contrast,不要红色，请选蓝色。,1
+scara,103,103,val,single,Place the part in the yellow socket.,0
+scara,103,103,val,first,"Use the yellow fixture, not the green one.",0
+scara,103,103,val,last,Ignore the green fixture. Use the yellow one.,0
+scara,103,103,val,zh_one,选择黄色夹具。,0
+scara,103,103,val,zh_two,放入黄色的槽位。,0
+scara,103,103,val,zh_contrast,不要绿色，请选黄色。,0

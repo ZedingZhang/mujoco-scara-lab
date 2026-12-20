@@ -1,0 +1,17 @@
+model,robot,kind,n,correct,success
+adapter,scara,single,192,187,183
+adapter,scara,first,192,164,160
+adapter,scara,last,192,184,180
+adapter,scara,chinese,192,53,52
+adapter,so101,single,192,183,183
+adapter,so101,first,192,148,148
+adapter,so101,last,192,160,160
+adapter,so101,chinese,192,52,52
+contrast,scara,single,192,188,184
+contrast,scara,first,192,180,176
+contrast,scara,last,192,189,185
+contrast,scara,chinese,192,56,54
+contrast,so101,single,192,184,184
+contrast,so101,first,192,162,162
+contrast,so101,last,192,172,172
+contrast,so101,chinese,192,50,50

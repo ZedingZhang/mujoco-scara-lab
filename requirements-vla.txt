@@ -1,0 +1,6 @@
+-r requirements-cnn.txt
+torchvision==0.23.0
+transformers==4.53.3
+peft==0.16.0
+accelerate==1.16.0
+safetensors==0.8.0
