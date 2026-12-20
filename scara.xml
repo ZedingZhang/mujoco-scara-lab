@@ -1,0 +1,105 @@
+<mujoco model="SCARA loading cell">
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep=".001" integrator="implicitfast" cone="elliptic" impratio="8" iterations="60"/>
+  <visual>
+    <global offwidth="1280" offheight="720"/>
+    <quality shadowsize="2048" offsamples="4"/>
+    <headlight ambient=".36 .36 .4" diffuse=".55 .55 .55" specular=".25 .25 .25"/>
+  </visual>
+  <default>
+    <geom friction=".5 .001 .0001" solref=".004 1" solimp=".95 .99 .001" material="ivory"/>
+    <default class="shell"><geom contype="0" conaffinity="0" mass="0"/></default>
+    <default class="pad">
+      <geom type="box" size=".003 .008 .005" friction="1.5 .001 .0001" priority="2" condim="4"
+            material="rubber" solref=".003 1" solimp=".98 .99 .001"/>
+    </default>
+  </default>
+  <asset>
+    <material name="ivory" rgba=".88 .93 .96 1" specular=".5" shininess=".5"/>
+    <material name="slate" rgba=".10 .18 .25 1"/>
+    <material name="blue" rgba=".02 .48 .59 1"/>
+    <material name="metal" rgba=".55 .65 .69 1" specular=".8" shininess=".7"/>
+    <material name="rubber" rgba=".08 .09 .12 1" specular=".04"/>
+    <material name="marker" rgba=".02 .94 .09 1" emission=".6"/>
+    <texture name="floor" type="2d" builtin="checker" rgb1=".18 .24 .29" rgb2=".21 .27 .32" width="256" height="256"/>
+    <material name="grid" texture="floor" texrepeat="6 6" texuniform="true"/>
+    <!-- RAIL_ASSETS -->
+  </asset>
+  <worldbody>
+    <light pos="-.3 -.3 .85" dir=".3 .2 -1" diffuse=".65 .65 .65"/>
+    <camera name="cell" pos=".255 -.79 .59" xyaxes=".956 .293 0 -.127 .415 .901" fovy="31"/>
+    <camera name="inspect" pos=".115 -.256 .165" xyaxes="1 0 0 0 .52 .854" fovy="35"/>
+    <camera name="top" pos=".115 -.04 .35" fovy="32"/>
+    <geom type="plane" pos="0 0 -.046" size="8 8 .01" material="grid" class="shell"/>
+    <geom name="table" type="box" pos="0 .05 -.021" size=".32 .245 .021" rgba=".43 .53 .60 1"/>
+    <geom type="box" pos="0 -.195 -.012" size=".316 .001 .002" material="blue" class="shell"/>
+    <geom type="box" pos="-.115 -.04 0" size=".040 .040 .00005" material="slate" class="shell"/>
+    <geom type="box" pos="-.115 -.04 .00006" size=".037 .037 .00005" material="metal" class="shell"/>
+    <body name="slot" mocap="true" pos=".115 -.04 0">
+      <!-- RAIL_GEOMS -->
+      <geom name="fiducial" class="shell" type="cylinder" pos="0 -.054 .0005" size=".005 .0005" material="marker"/>
+    </body>
+    <body name="base" pos="0 .22 0" childclass="shell">
+      <geom type="cylinder" size=".056 .009" pos="0 0 .009" material="slate"/>
+      <geom type="cylinder" size=".004 .002" pos=".033 .033 .019" material="metal"/>
+      <geom type="cylinder" size=".004 .002" pos="-.033 .033 .019" material="metal"/>
+      <geom type="cylinder" size=".004 .002" pos="-.033 -.033 .019" material="metal"/>
+      <geom type="cylinder" size=".004 .002" pos=".033 -.033 .019" material="metal"/>
+      <geom type="cylinder" size=".041 .008" pos="0 0 .026" material="blue"/>
+      <geom type="cylinder" size=".039 .077" pos="0 0 .091"/>
+      <geom type="cylinder" size=".04 .008" pos="0 0 .169" material="blue"/>
+      <body name="upper" pos="0 0 .20">
+        <joint name="shoulder" axis="0 0 1" range="-2.5 2.5" armature=".012"/>
+        <inertial pos="0 -.1 0" mass="1.2" diaginertia=".005 .001 .005"/>
+        <geom type="box" pos="0 -.10 0" size=".032 .10 .021"/>
+        <geom type="cylinder" size=".032 .021"/>
+        <geom type="cylinder" size=".032 .021" pos="0 -.2 0"/>
+        <geom type="box" size=".022 .08 .003" pos="0 -.10 .021" material="slate"/>
+        <body name="forearm" pos="0 -.20 .049">
+          <joint name="elbow" axis="0 0 1" range="0 2.95" armature=".008"/>
+          <inertial pos="0 -.085 0" mass=".65" diaginertia=".002 .0005 .002"/>
+          <geom type="cylinder" pos="0 0 -.025" size=".028 .005" material="blue"/>
+          <geom type="box" pos="0 -.085 0" size=".026 .085 .020"/>
+          <geom type="cylinder" size=".026 .020"/>
+          <geom type="cylinder" size=".018 .004" pos="0 0 .021" material="blue"/>
+          <geom type="cylinder" pos="0 -.17 0" size=".027 .033" material="slate"/>
+          <geom type="box" pos="0 -.085 .02" size=".012 .052 .001" material="blue"/>
+          <body name="wrist" pos="0 -.17 -.249" gravcomp="1">
+            <joint type="slide" name="z" axis="0 0 1" range="0 .115"/>
+            <joint name="yaw" axis="0 0 1" range="-3 3" armature=".002"/>
+            <inertial pos="0 0 .12" mass=".28" diaginertia=".001 .001 .0002"/>
+            <geom type="cylinder" pos="0 0 .166" size=".011 .129" material="metal"/>
+            <geom type="cylinder" pos="0 0 .295" size=".013 .005" material="slate"/>
+            <geom type="cylinder" pos="0 0 .052" size=".017 .010" material="blue"/>
+            <geom type="box" pos="0 0 .034" size=".035 .014 .010" material="slate"/>
+            <geom type="box" pos="0 -.014 .034" size=".013 .001 .003" material="blue"/>
+            <body name="left" gravcomp="1">
+              <joint name="left" type="slide" axis="-1 0 0" range=".012 .03"/>
+              <inertial pos="0 0 .011" mass=".025" diaginertia=".000003 .000003 .000002"/>
+              <geom type="box" pos="0 0 .015" size=".003 .008 .010"/>
+              <geom class="pad" name="pad_l"/>
+            </body>
+            <body name="right" gravcomp="1">
+              <joint name="right" type="slide" axis="1 0 0" range=".012 .03"/>
+              <inertial pos="0 0 .011" mass=".025" diaginertia=".000003 .000003 .000002"/>
+              <geom type="box" pos="0 0 .015" size=".003 .008 .010"/>
+              <geom class="pad" name="pad_r"/>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="part" pos="-.115 -.04 .006">
+      <freejoint/>
+      <geom name="workpiece" type="box" size=".015 .010 .006" mass=".020" rgba="1 .35 .03 1"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <position joint="shoulder" kp="1200" kv="23"/>
+    <position joint="elbow" kp="650" kv="8"/>
+    <position joint="z" kp="6500" kv="89"/>
+    <position joint="yaw" kp="120" kv="1.1"/>
+    <position joint="left" kp="900" kv="9"/>
+    <position joint="right" kp="900" kv="9"/>
+  </actuator>
+</mujoco>

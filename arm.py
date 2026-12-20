@@ -1,0 +1,182 @@
+"""Local SCARA loading experiment. Distances in SI except CLI and CSV fields marked mm."""
+import argparse
+import csv
+import math
+from pathlib import Path
+from time import perf_counter
+
+import mujoco as mj
+import numpy as np
+
+ROOT = Path(__file__).resolve().parent
+PICK, DROP, Y = -.115, .115, -.04
+OPEN, CLOSED = .026, .015
+WALLS = (0, 4, 8)
+
+
+def build(flare, dt_ms=1.0):
+    section = [(16, 0), (32, 0), (32, 18), (16 + flare, 18)]
+    if flare:
+        section.append((16, 8))
+    assets, geoms = [], []
+    for side, name in ((1, "east"), (-1, "west")):
+        vertices = " ".join(f"{side*x} {y} {z}" for x, z in section for y in (-40, 40))
+        assets.append(f'<mesh name="{name}" scale=".001 .001 .001" vertex="{vertices}"/>')
+        geoms.append(f'<geom type="mesh" mesh="{name}" material="blue"/>')
+    xml = (ROOT / "scara.xml").read_text()
+    xml = xml.replace("<!-- RAIL_ASSETS -->", "".join(assets))
+    xml = xml.replace("<!-- RAIL_GEOMS -->", "".join(geoms))
+    model = mj.MjModel.from_xml_string(xml)
+    model.opt.timestep = dt_ms / 1000
+    return model
+
+
+def ik(x, z, gap):
+    # Fixed tool yaw. Both links point down the -Y axis at zero joint angle.
+    a, b, y = .20, .17, Y - .22
+    elbow = math.acos((x*x + y*y - a*a - b*b) / (2*a*b))
+    shoulder = math.atan2(x, -y) - math.atan2(b*math.sin(elbow), a + b*math.cos(elbow))
+    return [shoulder, elbow, z, -shoulder-elbow, gap, gap]
+
+
+def trajectory(target):
+    # Time in controller ticks (5 ms). Smooth Cartesian segments, then joint servos.
+    waypoints = [
+        (0, PICK, .083, OPEN), (50, PICK, .083, OPEN),
+        (180, PICK, .0065, OPEN), (215, PICK, .0065, OPEN),
+        (275, PICK, .0065, CLOSED), (315, PICK, .0065, CLOSED),
+        (445, PICK, .083, CLOSED), (480, PICK, .083, CLOSED),
+        (760, target, .083, CLOSED), (800, target, .083, CLOSED),
+        (910, target, .028, CLOSED), (950, target, .028, CLOSED),
+        (980, target, .028, OPEN), (1010, target, .028, OPEN),
+        (1120, target, .093, OPEN), (1220, target, .093, OPEN),
+    ]
+    for (t0, *a), (t1, *b) in zip(waypoints, waypoints[1:]):
+        for t in range(t0+1, t1+1):
+            u = (t-t0) / (t1-t0)
+            k = u**3 * (10 - 15*u + 6*u*u)
+            yield t, ik(*(p+(q-p)*k for p, q in zip(a, b)))
+
+
+def camera_x(renderer, d):
+    # One overhead RGB image, known intrinsics and marker height. No target pose input.
+    renderer.update_scene(d, camera="top")
+    rgb = renderer.render().astype(np.int16)
+    r, g, b = rgb.transpose(2, 0, 1)
+    rows, cols = np.where((g > 100) & (g > 2*r) & (g > 2*b))
+    if len(cols) < 15:
+        raise ValueError("Green reference marker not visible")
+    h, w = rgb.shape[:2]
+    focal = .5*h / math.tan(math.radians(16))
+    return DROP + (cols.mean() - (w-1)*.5) * (.350-.001) / focal
+
+
+def settled(d, slot_x):
+    rot = np.empty(9)
+    mj.mju_quat2Mat(rot, d.qpos[9:13])
+    R = rot.reshape(3, 3)
+    rx, ry, _ = np.abs(R) @ np.array([.015, .010, .006])
+    x, y, z = d.qpos[6:9]
+    return (abs(x-slot_x)+rx <= .0161 and abs(y-Y)+ry <= .0401
+            and abs(z-.006) < .0003 and R[2, 2] >= .99939
+            and np.linalg.norm(d.qvel[6:9]) < .005 and np.linalg.norm(d.qvel[9:]) < .1)
+
+
+def trial(m, offset, mode, sensor=None, frame=None, *, bias_mm=3.):
+    """Shift the fixture by offset mm. Only the evaluator reads its actual pose."""
+    d = mj.MjData(m)
+    slot_x = DROP + offset/1000
+    d.mocap_pos[0, 0] = slot_x
+    d.qpos[:6] = d.ctrl[:] = ik(PICK, .083, OPEN)
+    mj.mj_forward(m, d)
+    target = DROP if mode == "fixed" else camera_x(sensor, d)
+    if mode == "bias":
+        target += bias_mm / 1000  # Simulated X calibration error
+    if abs(target-DROP) > .02:
+        raise ValueError("Marker estimate outside work area")
+    checks = []
+    substeps = round(.005 / m.opt.timestep)
+    for t, command in trajectory(target):
+        d.ctrl[:] = command
+        mj.mj_step(m, d, nstep=substeps)
+        if t == 480:
+            lifted = d.qpos[8] > .060 and abs(d.qpos[6]-PICK) < .004
+        if t == 950:
+            carried = d.qpos[8] > .022 and abs(d.qpos[6]-target) < .004
+            release_error = (d.qpos[6] - slot_x) * 1000
+        if t > 1020:
+            checks.append(settled(d, slot_x))
+        if frame and t % 8 == 0:
+            frame(m, d, t)
+    if any(w.number for w in d.warning) or not np.isfinite(d.qpos).all():
+        raise RuntimeError("Unstable simulation")
+    outcome = ("miss" if not lifted else "slip" if not carried else
+               "unseated" if not all(checks) else "ok")
+    return dict(mode=mode, offset_mm=offset, aim_error_mm=round(float(target-slot_x)*1000, 3),
+                release_error_mm=round(float(release_error), 3),
+                final_z_mm=round(float(d.qpos[8])*1000, 3), outcome=outcome)
+
+
+def sweep(filename, dt_ms):
+    start = perf_counter()
+    rows = []
+    for flare in WALLS:
+        m = build(flare, dt_ms)
+        with mj.Renderer(m, 480, 640) as sensor:
+            for mode in ("fixed", "rgb", "bias"):
+                group = [dict(dt_ms=dt_ms, flare_mm=flare, **trial(m, x, mode, sensor)) for x in range(-10, 11)]
+                rows.extend(group)
+                count = sum(r["outcome"] == "ok" for r in group)
+                print(f"{flare} mm  {mode:5}  {count}/21", flush=True)
+    with filename.open("w", encoding="utf-8", newline="") as out:
+        writer = csv.DictWriter(out, fieldnames=list(rows[0]), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    print(f"{len(rows)} episodes in {perf_counter()-start:.2f}s. Saved {filename}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--offset", type=int, choices=range(-10, 11), default=6, help="fixture shift (mm)")
+    parser.add_argument("--flare", type=int, choices=WALLS, default=4, help="lead-in per side (mm)")
+    parser.add_argument("--mode", choices=["fixed", "rgb", "bias"], default="rgb")
+    parser.add_argument("--dt-ms", type=float, choices=(.25,.5,1.), default=1., help="physics step in ms")
+    parser.add_argument("--bias-mm", type=float, help="X calibration error for a single bias trial (default +3 mm)")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--sweep", type=Path, metavar="CSV", help="run all 189 cases")
+    group.add_argument("--view", action="store_true", help="loop the experiment in a 3D viewer")
+    group.add_argument("--video", type=Path, metavar="MP4", help="export side-by-side comparison")
+    parser.add_argument("--once", action="store_true", help="close the viewer after one episode")
+    args = parser.parse_args()
+    if args.once and not args.view:
+        parser.error("--once requires --view")
+    if args.bias_mm is not None and (args.sweep or args.video or args.mode != "bias"
+                                     or not math.isfinite(args.bias_mm) or abs(args.bias_mm) > 9):
+        parser.error("--bias-mm requires a single --mode bias trial and a finite value from -9 to 9")
+    if args.sweep:
+        sweep(args.sweep, args.dt_ms)
+        return
+    m = build(args.flare, args.dt_ms)
+    if args.video:
+        from comparison import record
+        record(m, args.flare, args.offset, args.video, trial)
+        return
+    frames = []
+
+    def capture(model, data, tick):
+        frames.append((data.time, data.qpos.copy()))
+
+    callback = capture if args.view else None
+    if args.mode == "fixed":
+        print(trial(m, args.offset, args.mode, frame=callback))
+    else:
+        with mj.Renderer(m, 480, 640) as sensor:
+            print(trial(m, args.offset, args.mode, sensor, callback,
+                        bias_mm=3. if args.bias_mm is None else args.bias_mm))
+    if args.view:
+        from replay import play
+        play(m, args.offset, frames, args.once)
+
+
+if __name__ == "__main__":
+    main()
