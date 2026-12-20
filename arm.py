@@ -39,7 +39,7 @@ def ik(x, z, gap):
     return [shoulder, elbow, z, -shoulder-elbow, gap, gap]
 
 
-def trajectory(target):
+def trajectory(target, release_z=.028):
     # Time in controller ticks (5 ms). Smooth Cartesian segments, then joint servos.
     waypoints = [
         (0, PICK, .083, OPEN), (50, PICK, .083, OPEN),
@@ -47,8 +47,8 @@ def trajectory(target):
         (275, PICK, .0065, CLOSED), (315, PICK, .0065, CLOSED),
         (445, PICK, .083, CLOSED), (480, PICK, .083, CLOSED),
         (760, target, .083, CLOSED), (800, target, .083, CLOSED),
-        (910, target, .028, CLOSED), (950, target, .028, CLOSED),
-        (980, target, .028, OPEN), (1010, target, .028, OPEN),
+        (910, target, release_z, CLOSED), (950, target, release_z, CLOSED),
+        (980, target, release_z, OPEN), (1010, target, release_z, OPEN),
         (1120, target, .093, OPEN), (1220, target, .093, OPEN),
     ]
     for (t0, *a), (t1, *b) in zip(waypoints, waypoints[1:]):
@@ -82,7 +82,8 @@ def settled(d, slot_x):
             and np.linalg.norm(d.qvel[6:9]) < .005 and np.linalg.norm(d.qvel[9:]) < .1)
 
 
-def trial(m, offset, mode, sensor=None, frame=None, *, bias_mm=3.):
+def trial(m, offset, mode, sensor=None, frame=None, *, bias_mm=3.,
+          release_z=.028, on_tick=None):
     """Shift the fixture by offset mm. Only the evaluator reads its actual pose."""
     d = mj.MjData(m)
     slot_x = DROP + offset/1000
@@ -96,9 +97,11 @@ def trial(m, offset, mode, sensor=None, frame=None, *, bias_mm=3.):
         raise ValueError("Marker estimate outside work area")
     checks = []
     substeps = round(.005 / m.opt.timestep)
-    for t, command in trajectory(target):
+    for t, command in trajectory(target, release_z):
         d.ctrl[:] = command
         mj.mj_step(m, d, nstep=substeps)
+        if on_tick is not None:
+            on_tick(m, d, t, target)
         if t == 480:
             lifted = d.qpos[8] > .060 and abs(d.qpos[6]-PICK) < .004
         if t == 950:
