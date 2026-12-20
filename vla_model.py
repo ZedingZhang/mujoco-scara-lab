@@ -103,7 +103,7 @@ def forward(net, features, ids, mask):
 
 
 def model_card(name):
-    """Replace the default PEFT placeholder card after a training run."""
+    """Restore the pinned base metadata and keep the hand-written adapter card."""
     import json
 
     root = cell.OUT / name
@@ -112,13 +112,19 @@ def model_card(name):
     params["base_model_name_or_path"] = REPO
     params["revision"] = REVISION
     cfg.write_text(json.dumps(params, indent=2) + "\n")
-    stage = (
-        "Single-color instructions"
-        if name == "adapter"
-        else "Single-color and distractor instructions"
-    )
-    if name == "bilingual":
-        stage = "Chinese and English instructions"
+    # PEFT may rewrite the YAML metadata and append framework notes during save.
+    # Keep the authored report intact and normalize only the generated envelope.
+    path = root / "README.md"
+    start, end = "<!-- scara-card -->", "<!-- /scara-card -->"
+    text = path.read_text() if path.exists() else ""
+    _, marker, tail = text.partition(start)
+    body, closing, _ = tail.partition(end)
+    if not (marker and closing):
+        body = (
+            f"\n# Four-socket placement · {name}\n\n"
+            "Simulation-only PEFT weights for the SmolVLM text decoder. "
+            "See the [training and evaluation report](../README.md).\n"
+        )
     card = f"""---
 base_model: {REPO}
 library_name: peft
@@ -127,10 +133,6 @@ tags:
 - robotics
 ---
 
-# Four-socket placement · {stage}
-
-This adapter targets the **text decoder** of [SmolVLM-256M-Instruct](https://huggingface.co/{REPO}/tree/{REVISION}). Load it on `model.model.text_model` with [vla_model.py](../../vla_model.py). A single RGB observation and a task instruction select one of four Cartesian placement primitives. Outputs are restricted to four next tokens in a fixed order.
-
-The demonstrations are generated in MuJoCo from one simulated SCARA station. Training prompts, held-out layouts, cross-platform tests, language failures and limitations are described in the [experiment report](../../README.md#week13). This system assumes all four colors are present and has no abstain action. It is for simulation only.
+{start}{body}{end}
 """
-    (root / "README.md").write_text(card)
+    path.write_text(card)
