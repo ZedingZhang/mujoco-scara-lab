@@ -5,7 +5,7 @@ import glfw
 import mujoco as mj
 
 
-def play(model, offset, frames, once):
+def play(model, offset, frames, once, decorate=None):
     if not glfw.init():
         raise RuntimeError("A desktop display is required. Use --video for headless rendering.")
     context = None
@@ -71,9 +71,14 @@ def play(model, offset, frames, once):
                 if once:
                     break
                 elapsed = 0.
-            data.time, data.qpos[:] = frames[min(int(elapsed/.04),len(frames)-1)]
+            frame = frames[min(int(elapsed/.04), len(frames)-1)]
+            data.time, data.qpos[:] = frame[:2]
+            if len(frame) == 3:
+                data.mocap_pos[:] = frame[2]
             mj.mj_forward(model, data)
             mj.mjv_updateScene(model, data, options, None, cam, mj.mjtCatBit.mjCAT_ALL, scene)
+            if decorate:
+                decorate(scene, data.time)
             width, height = glfw.get_framebuffer_size(window)
             mj.mjr_render(mj.MjrRect(0,0,width,height), scene, context)
             glfw.swap_buffers(window)
