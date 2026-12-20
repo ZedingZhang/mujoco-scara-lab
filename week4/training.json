@@ -1,0 +1,35 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "params": 2405,
+  "epochs": 40,
+  "batch": 128,
+  "seeds": [
+    41,
+    42,
+    43
+  ],
+  "plain": {
+    "variant": "plain",
+    "seed": 43,
+    "epoch": 40,
+    "train_loss": 0.001015218673273921,
+    "dev_loss": 0.0010431114351376891,
+    "dev_mae_mm": 0.025922974571585655,
+    "dev_p95_mm": 0.06089075654745102,
+    "dev_wrong_visibility": 0
+  },
+  "aug": {
+    "variant": "aug",
+    "seed": 41,
+    "epoch": 39,
+    "train_loss": 0.0016035152366384864,
+    "dev_loss": 0.0006167388055473566,
+    "dev_mae_mm": 0.020121045410633087,
+    "dev_p95_mm": 0.04551386833190918,
+    "dev_wrong_visibility": 0
+  },
+  "seconds": 43.34,
+  "peak_allocated_mib": 364.59
+}

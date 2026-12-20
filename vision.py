@@ -69,11 +69,11 @@ def capture(sensor, d, cover="clear"):
     return sensor.render()
 
 
-def detect(image, bias, scale=1.):
+def detect(image, bias, scale=1., *, red_green_ratio=1.6):
     """From RGB alone, estimate X relative to nominal DROP in the base frame."""
     r, g, b = image.astype(np.int16).transpose(2, 0, 1)
     marker = (g > 90) & (g > 2*r) & (g > 2*b)
-    part = (r > 120) & (r > 1.6*g) & (g > 1.8*b)
+    part = (r > 120) & (r > red_green_ratio*g) & (g > 1.8*b)
     h, w = image.shape[:2]
     focal = .5*h / math.tan(math.radians(17.5))
     # Project along the inspect camera's optical axis. Nominal marker and
@@ -91,19 +91,29 @@ def detect(image, bias, scale=1.):
 
 def decide(policy, stage, target, marker, part):
     """Return the next X command and an action, given *only* sensor estimates."""
-    if marker is None or (policy != "refresh" and part is None):
+    residual = None
+    if marker is not None and (policy == "refresh" or part is not None):
+        residual = marker-target if policy == "refresh" else marker-part
+    return decide_residual(policy, stage, target, residual)
+
+
+def decide_residual(policy, stage, target, residual):
+    """Shared action clipping, verification and loss-of-visibility handling."""
+    if residual is None:
         if policy in ("servo", "guarded") and stage == 0:
             return target, "retry"
         return target, "reject"
-    residual = marker-target if policy == "refresh" else marker-part
     if stage == 2:
         return target, "permit" if abs(residual) <= GATE else "reject"
     delta = max(-LIMIT, min(LIMIT, residual))
     return max(-22., min(22., target+delta)), "adjust"
 
 
-def rollout(m, sensor, scene, policy, *, record=None, observe=None):
+def rollout(m, sensor, scene, policy, *, record=None, observe=None, hover=None, transform=None,
+            red_green_ratio=1.6):
     """Same hover schedule and scoring window. Only a post-descent retry adds time."""
+    if hover is not None and policy != "servo":
+        raise ValueError("A learned hover residual requires the servo schedule")
     if policy not in POLICIES:
         raise ValueError(policy)
     d = mj.MjData(m)
@@ -123,9 +133,16 @@ def rollout(m, sensor, scene, policy, *, record=None, observe=None):
         view.mocap_pos[:] = d.mocap_pos
         mj.mj_forward(m, view)
         img = capture(sensor, view, cover)
-        marker, part, green, orange = detect(img, scene.bias, scene.scale)
+        if tick and transform is not None:
+            img = transform(img)
         if observe:
             observe(tick, img)
+        return img
+
+    def geometric(tick):
+        img = look(tick)
+        marker, part, green, orange = detect(img, scene.bias, scene.scale,
+                                             red_green_ratio=red_green_ratio)
         log.append(dict(time_s=tick*.005, green_px=green, orange_px=orange,
                         marker_mm=marker, part_mm=part))
         return marker, part
@@ -139,7 +156,7 @@ def rollout(m, sensor, scene, policy, *, record=None, observe=None):
 
     target = 0.
     if policy != "fixed":
-        target, _ = look(0)
+        target, _ = geometric(0)
         if target is None:
             raise RuntimeError("Expected a visible marker in the clean initial frame")
         log[-1].update(action="plan", target_mm=target)
@@ -162,11 +179,20 @@ def rollout(m, sensor, scene, policy, *, record=None, observe=None):
         prev = target
         feedback = policy in ("servo", "guarded") or (i == 0 and policy in ("refresh", "relative"))
         if not rejected and feedback:
-            marker, part = look(tick)
-            target, action = decide(policy, i, target, marker, part)
+            if hover is None:
+                marker, part = geometric(tick)
+                target, action = decide(policy, i, target, marker, part)
+            else:
+                # Neither teacher estimates nor scenario parameters enter the CNN.
+                residual, confidence = hover(look(tick))
+                if not math.isfinite(residual) or not 0 <= confidence <= 1:
+                    raise ValueError("Invalid hover prediction")
+                log.append(dict(time_s=tick*.005, residual_mm=residual, confidence=confidence))
+                target, action = decide_residual(policy, i, target,
+                                                 residual if confidence >= .5 else None)
             rejected = action == "reject"
             log[-1].update(action=action, target_mm=target)
-            if i == 2:
+            if i == 2 and policy == "guarded":
                 reference = marker
         if i < 2:
             adjust(tick, prev, target)
@@ -186,7 +212,7 @@ def rollout(m, sensor, scene, policy, *, record=None, observe=None):
     def still_aligned(tick):
         # Down at release height only compare the marker to the last accepted frame.
         # The part's hover-plane calibration is no longer applicable here.
-        marker, _ = look(tick)
+        marker, _ = geometric(tick)
         accept = marker is not None and abs(marker-reference) <= GATE
         log[-1].update(action="release" if accept else "lift", target_mm=target,
                        part_mm=None)
@@ -204,7 +230,7 @@ def rollout(m, sensor, scene, policy, *, record=None, observe=None):
             # One bounded retry. Never translate sideways at release height.
             recovered = True
             t = raised(release_tick)
-            marker, part = look(t)
+            marker, part = geometric(t)
             prev = target
             target, action = decide(policy, 1, target, marker, part)
             log[-1].update(action=action, target_mm=target)
@@ -212,7 +238,7 @@ def rollout(m, sensor, scene, policy, *, record=None, observe=None):
             if not rejected:
                 adjust(t, prev, target)
                 t += 110
-                marker, part = look(t)
+                marker, part = geometric(t)
                 target, action = decide(policy, 2, target, marker, part)
                 log[-1].update(action=action, target_mm=target)
                 rejected = action == "reject"

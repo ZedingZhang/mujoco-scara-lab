@@ -1,0 +1,6 @@
+domain,method,attempts,ok,unseated,reject,miss,slip,success_pct,release_mae_mm
+combined,geometry,60,0,0,60,0,0,0.0,
+combined,gain,60,0,0,60,0,0,0.0,
+combined,plain,60,13,0,47,0,0,21.666667,1.582707
+combined,aug,60,49,0,11,0,0,81.666667,0.274337
+combined,warm,60,51,0,9,0,0,85.0,0.187403
