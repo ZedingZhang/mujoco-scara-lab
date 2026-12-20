@@ -36,20 +36,29 @@ def replay():
                 abs(float(row[k]) - r[k]) > 1e-5 for k in ("xy_mm", "yaw_deg")
             ):
                 raise RuntimeError("Replay differs from measured run")
+    comparison(
+        m,
+        d,
+        frames,
+        results,
+        NAMES,
+        OUT,
+        "SO-101    /    同一抓取状态下，三种策略如何松爪？",
+        "组合扰动 · 工况 6    /    夹具在下降中又移动了 (−5.98, −2.97) mm，偏航角再变 −3.18°",
+        "SO-101    /    组合扰动 · 工况 6    /    下降时夹具继续平移和旋转",
+    )
+
+
+def comparison(m, d, frames, results, names, out, title_text, subtitle, headline):
+    """Side-by-side physical replay of three approaches, from hover to settlement."""
     camera = mj.MjvCamera()
     camera.lookat[:] = [0.112, -0.040, 0.040]
     camera.azimuth, camera.elevation, camera.distance = 90, -54, 0.147
     sheet = Figure(790)
-    sheet.label(28, 34, "SO-101    /    同一抓取状态下，三种策略如何松爪？", 25, bold=True)
-    sheet.label(
-        28,
-        74,
-        "组合扰动 · 工况 6    /    夹具在下降中又移动了 (−5.98, −2.97) mm，偏航角再变 −3.18°",
-        17,
-        MUTED,
-    )
+    sheet.label(28, 34, title_text, 25, bold=True)
+    sheet.label(28, 74, subtitle, 17, MUTED)
     writer = ffmpeg.write_frames(
-        str(OUT / "pose.mp4"),
+        str(out / "pose.mp4"),
         (1504, 608),
         fps=25,
         codec="libx264",
@@ -68,7 +77,7 @@ def replay():
             return Image.fromarray(view.render())
 
         try:
-            for j, (name, title) in enumerate(NAMES.items()):
+            for j, (name, title) in enumerate(names.items()):
                 x = 28 + 386 * j
                 r = results[name]
                 color = GREEN if r["outcome"] == "ok" else RED
@@ -84,7 +93,7 @@ def replay():
                 sheet.label(
                     x, 766, "稳定落座" if r["outcome"] == "ok" else "未落座", 18, color, bold=True
                 )
-            sheet.image.save(OUT / "placement.png", optimize=True)
+            sheet.image.save(out / "placement.png", optimize=True)
             for t in range(3, duration, 4):
                 canvas = Image.new("RGB", (1504, 608), "#10263A")
                 draw = ImageDraw.Draw(canvas)
@@ -92,10 +101,10 @@ def replay():
                 def label(x, y, text, size=12, color="white", anchor="lm", draw=draw):
                     draw.text((x, y), text, font=font(size, True), fill=color, anchor=anchor)
 
-                label(20, 35, "SO-101    /    组合扰动 · 工况 6    /    下降时夹具继续平移和旋转", 14)
+                label(20, 35, headline, 14)
                 label(1484, 35, f"悬停后 {(t + 1) * 0.005:.2f} s     ·     0.5×", 12, "#A4CDDD", "rm")
                 draw.line((20, 68, 20 + 1464 * (t + 1) / duration, 68), fill="#59DEBD", width=4)
-                for j, (name, title) in enumerate(NAMES.items()):
+                for j, (name, title) in enumerate(names.items()):
                     x = 16 + 496 * j
                     r = results[name]
                     label(x, 98, title)

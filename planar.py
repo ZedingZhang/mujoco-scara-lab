@@ -295,14 +295,34 @@ def fields(label, v):
     }
 
 
-def run(m, robot, snapshot, renderer, index, spec, record=None, inspect=None, methods=METHODS):
+def run(
+    m,
+    robot,
+    snapshot,
+    renderer,
+    index,
+    spec,
+    record=None,
+    inspect=None,
+    methods=METHODS,
+    observe=None,
+):
     domain, initial, drift, optics = spec
     goal = initial + drift
+
+    def measure(d, stage):
+        z = HEIGHT if stage == 0 else RELEASE
+        if observe:
+            rgb, delta = observe(d, stage, z)
+        else:
+            rgb = sensor(capture(m, d, renderer), optics, index, stage)
+            delta = estimate(rgb, z)
+        if inspect:
+            inspect(rgb, delta)
+        return delta
+
     first = Branch(m, robot, snapshot, initial)
-    rgb = sensor(capture(m, first.d, renderer), optics, index, 0)
-    high = estimate(rgb, HEIGHT)
-    if inspect:
-        inspect(rgb, high)
+    high = measure(first.d, 0)
     for method in methods:
 
         def save_frame(d, method=method):
@@ -318,14 +338,11 @@ def run(m, robot, snapshot, renderer, index, spec, record=None, inspect=None, me
             a.move(168, z=RELEASE, slot=goal, wait=32)
             before = errors(a.d, goal)
             for stage in range(1, {"servo": 2, "retry": 3}.get(method, 1)):
-                rgb = sensor(capture(m, a.d, renderer), optics, index, stage)
-                delta = estimate(rgb, RELEASE)
+                delta = measure(a.d, stage)
                 if stage == 1:
                     low = delta
                 else:
                     extra = delta
-                if inspect:
-                    inspect(rgb, delta)
                 new = command(method, a.pose, delta)
                 permit = new is not None
                 if not permit or (np.linalg.norm(delta[:2]) <= 0.35 and abs(delta[2]) <= 0.5):
