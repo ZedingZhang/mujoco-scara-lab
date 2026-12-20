@@ -1,0 +1,9 @@
+robot,domain,flag,n,misses,miss_pct
+scara,main,0,55,12,21.818182
+scara,main,1,41,17,41.463415
+scara,hard,0,7,2,28.571429
+scara,hard,1,41,19,46.341463
+so101,main,0,85,6,7.058824
+so101,main,1,11,4,36.363636
+so101,hard,0,35,4,11.428571
+so101,hard,1,13,4,30.769231

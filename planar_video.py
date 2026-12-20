@@ -88,6 +88,8 @@ def comparison(m, d, frames, results, names, out, title_text, subtitle, headline
                 x = 28 + pitch * j
                 r = results[name]
                 color = GREEN if r["outcome"] == "ok" else RED
+                if "checks" in r:
+                    title += f"  ·  {r['checks']} 次"
                 sheet.label(x, 119, title, 20, bold=True)
                 for k, t in enumerate((-497, -1)):
                     img = render(name, t)
@@ -97,9 +99,13 @@ def comparison(m, d, frames, results, names, out, title_text, subtitle, headline
                 sheet.label(
                     x, 120 + row_h, f"松爪偏差   {r['xy_mm']:.2f} mm    /    {r['yaw_deg']:.2f}°", 17, MUTED
                 )
-                sheet.label(
-                    x, 120 + 2 * row_h, "稳定落座" if r["outcome"] == "ok" else "未落座", 18, color, bold=True
-                )
+                status = "稳定落座" if r["outcome"] == "ok" else "未落座"
+                if "checks" in r:
+                    passed = r["xy_mm"] <= 1 and r["yaw_deg"] <= 1
+                    status += "   /   双达标" if passed else "   /   松爪超差"
+                    if not passed:
+                        color = RED
+                sheet.label(x, 120 + 2 * row_h, status, 18, color, bold=True)
             sheet.image.save(out / "placement.png", optimize=True)
             for t in range(3, duration, 4):
                 canvas = Image.new("RGB", (width, 608), "#10263A")
@@ -114,6 +120,8 @@ def comparison(m, d, frames, results, names, out, title_text, subtitle, headline
                 for j, (name, title) in enumerate(names.items()):
                     x = 16 + 496 * j
                     r = results[name]
+                    if "checks" in r:
+                        title += f"   /   {r['checks']} 次复查，{r['frames']} 帧"
                     label(x, 98, title)
                     size = len(frames[name])
                     canvas.paste(render(name, min(t, size - 1)), (x, 124))
@@ -124,7 +132,7 @@ def comparison(m, d, frames, results, names, out, title_text, subtitle, headline
                     elif t < 360:
                         phase = "下降"
                     elif t < size - 496:
-                        phase = "复查后抬升、纠偏、再下降"
+                        phase = "低位复查与调整" if "checks" in r else "复查后抬升、纠偏、再下降"
                     else:
                         phase = "松爪与撤离"
                     label(x, 525, phase, 11, "#FFAF87" if phase == "未落座" else "#59DEBD")
