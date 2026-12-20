@@ -57,9 +57,9 @@ class Camera:
         return a.clip(0, 255).astype(np.uint8)
 
 
-def tasks(calibration=False, *, extra=False):
+def tasks(calibration=False, *, extra=False, test_seed=502):
     """All methods share a scene, material, camera and per-stage noise stream."""
-    seed, n = (501, N_CAL) if calibration else (504 if extra else 502, N_TEST)
+    seed, n = (501, N_CAL) if calibration else (504 if extra else test_seed, N_TEST)
     for i, scene in enumerate(scenes(seed, n)):
         rng = np.random.default_rng([seed, i, 5])
         u = rng.uniform
@@ -156,7 +156,7 @@ def choose(row, method, cal):
     return source, value, stats["confidence"]
 
 
-def run_one(m, renderer, task, net, method, cal=None, *, capture=None, record=None):
+def run_one(m, renderer, task, net, method, cal=None, *, capture=None, record=None, before_open=None):
     i, domain, scene, camera = task
     m.geom("workpiece").rgba[:] = (1., camera.green, .03, 1.)
     observations = []
@@ -174,7 +174,8 @@ def run_one(m, renderer, task, net, method, cal=None, *, capture=None, record=No
         observations.append(dict(**row, route=route))
         return delta, score
 
-    result, log = rollout(m, renderer, scene, "servo", hover=hover, audit=True, record=record)
+    result, log = rollout(m, renderer, scene, "servo", hover=hover, audit=True, record=record,
+                          before_open=before_open)
     result.pop("policy")
     key = dict(case=i, domain=domain, method=method)
     frames = [dict(**key, **obs, **action) for obs, action in zip(observations, log[1:], strict=True)]

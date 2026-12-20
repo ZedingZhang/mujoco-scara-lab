@@ -1,0 +1,15 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "actor_params": 1577,
+  "seed": 601,
+  "updates": 80,
+  "batch": 64,
+  "epochs": 6,
+  "gamma": 0.98,
+  "best_update": 10,
+  "seconds": 71.16,
+  "peak_allocated_mib": 17.465,
+  "transitions": 11327
+}

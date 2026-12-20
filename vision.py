@@ -110,7 +110,7 @@ def decide_residual(policy, stage, target, residual):
 
 
 def rollout(m, sensor, scene, policy, *, record=None, observe=None, hover=None, transform=None,
-            red_green_ratio=1.6, audit=False):
+            red_green_ratio=1.6, audit=False, before_open=None):
     """Same hover schedule and scoring window. Only a post-descent retry adds time."""
     if hover is not None and policy != "servo":
         raise ValueError("A learned hover residual requires the servo schedule")
@@ -255,6 +255,8 @@ def rollout(m, sensor, scene, policy, *, record=None, observe=None, hover=None, 
 
     carried = d.qpos[8] > .022 and abs(d.qpos[6]-(DROP+target/1000)) < .004
     release_error = None if rejected else (d.qpos[6]-d.mocap_pos[0, 0])*1000
+    if before_open is not None and not rejected:
+        before_open(d, target)
     checks = []
     hold = ik(DROP+target/1000, .083, CLOSED)
     for t, cmd in trajectory(DROP+target/1000):
