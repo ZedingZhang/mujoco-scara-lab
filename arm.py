@@ -50,12 +50,12 @@ def fixture(flare, knee, rail_mu, table_mu, dt):
     return m
 
 
-def ik(x, z, gap):
-    # Fixed tool yaw. Both links point down the -Y axis at zero joint angle.
-    a, b, y = .20, .17, Y - .22
+def ik(x, z, gap, *, y=Y, yaw=0.):
+    # Both links point down the -Y axis at zero joint angle.
+    a, b, y = .20, .17, y - .22
     elbow = math.acos((x*x + y*y - a*a - b*b) / (2*a*b))
     shoulder = math.atan2(x, -y) - math.atan2(b*math.sin(elbow), a + b*math.cos(elbow))
-    return [shoulder, elbow, z, -shoulder-elbow, gap, gap]
+    return [shoulder, elbow, z, yaw-shoulder-elbow, gap, gap]
 
 
 def trajectory(target, release_z=.028):

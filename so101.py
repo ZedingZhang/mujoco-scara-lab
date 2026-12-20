@@ -44,7 +44,7 @@ def assets(download=False):
         file.write_bytes(data)
 
 
-def model(width_mm=30.0):
+def model(width_mm=30.0, *, configure_cell=None):
     assets()
     xml = ET.fromstring(cell_xml(6, 4))
     arm = ET.parse(ASSETS / "so101.xml")
@@ -96,6 +96,8 @@ def model(width_mm=30.0):
             body, "geom", type="capsule", size=".002", fromto=segment, material="metal", mass="0"
         )
     ET.SubElement(fixed, "site", name="tcp", pos=f"{OFFSET} 0 {-TIP}", group="3")
+    if configure_cell is not None:
+        configure_cell(xml)
     m = mj.MjModel.from_xml_string(ET.tostring(xml, encoding="unicode"))
     m.geom("workpiece").friction[0] = 0.2
     if tuple(m.joint(i).name for i in range(6)) != JOINTS or m.nq != 13:
@@ -103,9 +105,10 @@ def model(width_mm=30.0):
     return m
 
 
-def ik(x, z, jaw):
-    """Vertical tool, world-aligned jaws. Link offsets from pinned MJCF."""
-    dx, dy = x - OFFSET - BASE_X, BASE_Y - 0.0388353 - Y
+def ik(x, z, jaw, *, y=Y, yaw=0.):
+    """Vertical tool with planar yaw. Link offsets from pinned MJCF."""
+    dx = x - OFFSET * cos(yaw) - BASE_X
+    dy = BASE_Y - 0.0388353 - y + OFFSET * sin(yaw)
     radius = hypot(dx, dy)
     pan = -atan2(dx, dy) - asin(0.0001778 / radius)
     reach = sqrt(radius**2 - 0.0001778**2) - 0.0303992
@@ -116,7 +119,7 @@ def ik(x, z, jaw):
     lift = phi - atan2(height, reach) - atan2(b * sin(angle), a + b * cos(angle))
     elbow = angle - phi + atan2(0.0052, 0.1349)
     return np.array(
-        [pan, lift, elbow, pi / 2 - lift - elbow, pi / 2 + pan + 2 * atan2(0.0172091, 0.706897), jaw]
+        [pan, lift, elbow, pi / 2 - lift - elbow, pi / 2 + pan + 2 * atan2(0.0172091, 0.706897) + yaw, jaw]
     )
 
 
