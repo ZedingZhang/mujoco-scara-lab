@@ -1,0 +1,24 @@
+{
+  "case": 30,
+  "method": "stepped",
+  "outcome": "ok",
+  "initial_error_mm": -7.538853,
+  "release_error_mm": 0.494316,
+  "sim_s": 12.42,
+  "probes": 3,
+  "moves": 3,
+  "camera_shift_mm": 0.0,
+  "peak_N": 15.747405,
+  "topics": [
+    "/so101_sim/joint_targets",
+    "/so101_sim/joint_states"
+  ],
+  "verified_pairs": 621,
+  "nodes": [
+    "scara_mujoco",
+    "scara_policy",
+    "so101_audit"
+  ],
+  "stale": 0,
+  "max_speed_rad_s": 1.2271846303085199
+}

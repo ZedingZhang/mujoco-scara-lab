@@ -14,7 +14,7 @@ OPEN, CLOSED = .026, .015
 WALLS = (0, 4, 8)
 
 
-def build(flare, dt_ms=1.0, *, knee_mm=8):
+def cell_xml(flare, knee_mm):
     """Keep the 32 mm throat and 18 mm rail height fixed across designs."""
     if not (0 <= flare < 16 and 0 < knee_mm < 18):
         raise ValueError("Expected 0 <= flare < 16 and 0 < knee_mm < 18")
@@ -29,7 +29,11 @@ def build(flare, dt_ms=1.0, *, knee_mm=8):
     xml = (ROOT / "scara.xml").read_text()
     xml = xml.replace("<!-- RAIL_ASSETS -->", "".join(assets))
     xml = xml.replace("<!-- RAIL_GEOMS -->", "".join(geoms))
-    model = mj.MjModel.from_xml_string(xml)
+    return xml
+
+
+def build(flare, dt_ms=1.0, *, knee_mm=8):
+    model = mj.MjModel.from_xml_string(cell_xml(flare, knee_mm))
     model.opt.timestep = dt_ms / 1000
     return model
 

@@ -16,9 +16,12 @@ case "${1:-}" in
     test) export SCARA_ROS_TEST=1 ROS_DOMAIN_ID="${SCARA_TEST_DOMAIN:-88}"; exec "$python" -m unittest -v ;;
     policy) exec "$python" ros_policy.py ;;
     client) shift; exec "$python" deployment.py "$@" ;;
-    *) "$python" ros_policy.py &
+    *) client=deployment.py
+       if [[ "${1:-}" == transfer ]]; then client=transfer.py; shift; fi
+       if [[ "${1:-}" == dryrun ]]; then client=dryrun.py; shift; fi
+       "$python" ros_policy.py &
        server=$!
        cleanup() { kill -TERM "$server" 2>/dev/null || true; wait "$server" || true; }
        trap cleanup EXIT
-       "$python" deployment.py "$@" ;;
+       "$python" "$client" "$@" ;;
 esac
