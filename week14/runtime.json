@@ -1,0 +1,14 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "cuda": "12.8",
+  "torch": "2.8.0+cu128",
+  "seed": 1413,
+  "train_frames": 320,
+  "val_frames": 32,
+  "steps": 1500,
+  "selected": 1500,
+  "batch": 16,
+  "seconds": 6.604,
+  "peak_mib": 155.7,
+  "parameters": 314923
+}

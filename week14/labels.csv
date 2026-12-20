@@ -1,0 +1,1921 @@
+frame,robot,scene,split,slot,instruction,goal_x,goal_y,goal_yaw
+0,scara,0,train,0,Place the part in the red socket.,-32.967901,67.252001,1.021924
+0,scara,0,train,1,Place the part in the green socket.,40.372239,69.5455,1.116286
+0,scara,0,train,2,Place the part in the blue socket.,-29.887691,-17.474061,1.171997
+0,scara,0,train,3,Place the part in the yellow socket.,44.377534,-14.65337,3.362697
+1,scara,1,train,0,选择红色夹具。,-29.895664,61.605358,5.272647
+1,scara,1,train,1,选择绿色夹具。,42.721922,67.042629,3.736567
+1,scara,1,train,2,选择蓝色夹具。,-23.588588,-22.34172,2.603726
+1,scara,1,train,3,选择黄色夹具。,48.393807,-16.954735,5.202531
+2,scara,2,train,0,Place the part in the red socket.,-30.115335,67.068205,-0.82352
+2,scara,2,train,1,Place the part in the green socket.,43.858031,66.44331,-0.987044
+2,scara,2,train,2,Place the part in the blue socket.,-30.740791,-16.317892,-2.093155
+2,scara,2,train,3,Place the part in the yellow socket.,41.260092,-17.506509,0.208541
+3,scara,3,train,0,选择红色夹具。,-31.232444,63.321954,-0.852342
+3,scara,3,train,1,选择绿色夹具。,40.93926,63.6592,0.137996
+3,scara,3,train,2,选择蓝色夹具。,-31.180558,-20.706854,-0.224915
+3,scara,3,train,3,选择黄色夹具。,41.31126,-20.738608,-0.679009
+4,scara,4,train,0,Place the part in the red socket.,-33.603317,66.211762,1.593176
+4,scara,4,train,1,Place the part in the green socket.,40.053444,68.711661,2.458943
+4,scara,4,train,2,Place the part in the blue socket.,-28.338421,-18.194261,3.202247
+4,scara,4,train,3,Place the part in the yellow socket.,44.251741,-14.439635,2.735789
+5,scara,5,train,0,选择红色夹具。,-31.107895,66.250843,3.323044
+5,scara,5,train,1,选择绿色夹具。,42.574949,71.650102,3.552056
+5,scara,5,train,2,选择蓝色夹具。,-25.039703,-17.838889,2.82922
+5,scara,5,train,3,选择黄色夹具。,47.239044,-11.578187,4.261514
+6,scara,6,train,0,Place the part in the red socket.,-25.784935,64.522939,-0.036455
+6,scara,6,train,1,Place the part in the green socket.,46.989894,64.889786,-0.242223
+6,scara,6,train,2,Place the part in the blue socket.,-26.014576,-18.951473,-0.709586
+6,scara,6,train,3,Place the part in the yellow socket.,46.195831,-19.591852,0.395544
+7,scara,7,train,0,选择红色夹具。,-29.005013,66.765002,3.34745
+7,scara,7,train,1,选择绿色夹具。,44.268211,70.891034,5.429716
+7,scara,7,train,2,选择蓝色夹具。,-23.030703,-17.208196,3.258476
+7,scara,7,train,3,选择黄色夹具。,49.309017,-12.277998,4.305738
+8,scara,8,train,0,Place the part in the red socket.,-26.674447,65.350374,0.525857
+8,scara,8,train,1,Place the part in the green socket.,45.512687,65.335989,-0.401917
+8,scara,8,train,2,Place the part in the blue socket.,-26.081097,-19.198935,-0.761972
+8,scara,8,train,3,Place the part in the yellow socket.,46.452566,-18.12042,0.369989
+9,scara,9,train,0,选择红色夹具。,-29.580972,68.756231,1.049029
+9,scara,9,train,1,选择绿色夹具。,43.516283,69.957172,1.668877
+9,scara,9,train,2,选择蓝色夹具。,-27.823986,-15.072446,1.487113
+9,scara,9,train,3,选择黄色夹具。,45.348502,-14.432616,1.556901
+10,scara,10,train,0,Place the part in the red socket.,-29.533281,64.436893,0.418737
+10,scara,10,train,1,Place the part in the green socket.,42.585339,64.70119,0.885051
+10,scara,10,train,2,Place the part in the blue socket.,-29.319805,-20.290109,-0.146979
+10,scara,10,train,3,Place the part in the yellow socket.,43.668915,-18.711413,-0.167968
+11,scara,11,train,0,选择红色夹具。,-29.517341,63.560048,1.83793
+11,scara,11,train,1,选择绿色夹具。,43.375691,66.38788,1.1334
+11,scara,11,train,2,选择蓝色夹具。,-25.715069,-20.521633,1.67914
+11,scara,11,train,3,选择黄色夹具。,46.569462,-18.254808,2.029885
+12,scara,12,train,0,Place the part in the red socket.,-21.753328,68.747301,-5.846562
+12,scara,12,train,1,Place the part in the green socket.,50.973902,63.710143,-6.151642
+12,scara,12,train,2,Place the part in the blue socket.,-28.833036,-13.870869,-5.218882
+12,scara,12,train,3,Place the part in the yellow socket.,42.83568,-20.519965,-5.681703
+13,scara,13,train,0,选择红色夹具。,-28.060463,66.26042,1.745797
+13,scara,13,train,1,选择绿色夹具。,45.138517,70.853168,1.975124
+13,scara,13,train,2,选择蓝色夹具。,-22.978465,-17.106459,2.294104
+13,scara,13,train,3,选择黄色夹具。,49.493142,-13.104767,2.113414
+14,scara,14,train,0,Place the part in the red socket.,-27.415829,64.390054,1.101354
+14,scara,14,train,1,Place the part in the green socket.,45.374778,65.548969,1.216534
+14,scara,14,train,2,Place the part in the blue socket.,-25.404554,-20.261572,2.410431
+14,scara,14,train,3,Place the part in the yellow socket.,46.854679,-17.069835,0.778373
+15,scara,15,train,0,选择红色夹具。,-33.780964,62.084418,1.993233
+15,scara,15,train,1,选择绿色夹具。,39.950016,66.201763,2.696663
+15,scara,15,train,2,选择蓝色夹具。,-29.532733,-21.992967,2.492939
+15,scara,15,train,3,选择黄色夹具。,44.341236,-17.637898,2.1188
+16,scara,16,train,0,Place the part in the red socket.,-24.132151,66.195671,-2.984306
+16,scara,16,train,1,Place the part in the green socket.,49.159036,61.975749,-3.406243
+16,scara,16,train,2,Place the part in the blue socket.,-29.304854,-17.128314,-4.873843
+16,scara,16,train,3,Place the part in the yellow socket.,43.200441,-22.113644,-3.017205
+17,scara,17,train,0,选择红色夹具。,-30.482651,65.20061,1.442292
+17,scara,17,train,1,选择绿色夹具。,41.528395,67.635797,1.306131
+17,scara,17,train,2,选择蓝色夹具。,-27.545947,-19.503334,2.649705
+17,scara,17,train,3,选择黄色夹具。,44.625037,-16.533897,2.18879
+18,scara,18,train,0,Place the part in the red socket.,-26.2547,66.1725,-3.279539
+18,scara,18,train,1,Place the part in the green socket.,47.547497,62.845535,-1.723755
+18,scara,18,train,2,Place the part in the blue socket.,-29.411846,-18.594431,-4.069625
+18,scara,18,train,3,Place the part in the yellow socket.,43.368976,-21.33423,-3.858949
+19,scara,19,train,0,选择红色夹具。,-24.569685,69.329568,-2.925242
+19,scara,19,train,1,选择绿色夹具。,48.109229,65.045584,-5.120286
+19,scara,19,train,2,选择蓝色夹具。,-29.451403,-14.258347,-4.603655
+19,scara,19,train,3,选择黄色夹具。,43.336644,-19.514478,-5.126916
+20,scara,20,train,3,选择红色夹具。,46.576355,-20.134748,1.307814
+20,scara,20,train,0,选择绿色夹具。,-27.877574,63.335597,0.212077
+20,scara,20,train,1,选择蓝色夹具。,44.555904,64.686472,0.113227
+20,scara,20,train,2,选择黄色夹具。,-27.275634,-20.470762,0.563941
+21,scara,21,train,3,Place the part in the red socket.,49.02076,-16.19779,4.289872
+21,scara,21,train,0,Place the part in the green socket.,-29.734695,61.619594,4.03862
+21,scara,21,train,1,Place the part in the blue socket.,43.000492,67.560934,4.222193
+21,scara,21,train,2,Place the part in the yellow socket.,-24.549972,-21.222478,4.164203
+22,scara,22,train,3,选择红色夹具。,45.399285,-20.444431,-1.42783
+22,scara,22,train,0,选择绿色夹具。,-26.954628,64.945398,-1.110453
+22,scara,22,train,1,选择蓝色夹具。,45.867938,64.359829,-0.950894
+22,scara,22,train,2,选择黄色夹具。,-28.040831,-19.975043,-1.287543
+23,scara,23,train,3,Place the part in the red socket.,43.092967,-16.922875,-2.575993
+23,scara,23,train,0,Place the part in the green socket.,-27.930186,68.737013,-1.246608
+23,scara,23,train,1,Place the part in the blue socket.,44.965236,66.328053,-2.19218
+23,scara,23,train,2,Place the part in the yellow socket.,-28.886761,-15.25058,-0.210117
+24,scara,24,train,3,选择红色夹具。,45.059189,-10.879283,3.067524
+24,scara,24,train,0,选择绿色夹具。,-31.444901,68.875848,2.211758
+24,scara,24,train,1,选择蓝色夹具。,41.660133,71.927606,1.657321
+24,scara,24,train,2,选择黄色夹具。,-28.550725,-15.201715,2.787734
+25,scara,25,train,3,Place the part in the red socket.,43.301463,-13.714828,3.099599
+25,scara,25,train,0,Place the part in the green socket.,-33.356223,66.061835,3.1988
+25,scara,25,train,1,Place the part in the blue socket.,38.531325,70.530161,3.365671
+25,scara,25,train,2,Place the part in the yellow socket.,-29.095269,-17.643166,1.864649
+26,scara,26,train,3,选择红色夹具。,48.368519,-16.382088,3.446225
+26,scara,26,train,0,选择绿色夹具。,-28.216379,65.818054,3.070793
+26,scara,26,train,1,选择蓝色夹具。,44.681051,68.81134,0.964605
+26,scara,26,train,2,选择黄色夹具。,-25.004177,-18.182508,1.909442
+27,scara,27,train,3,Place the part in the red socket.,43.819656,-18.937818,-3.928572
+27,scara,27,train,0,Place the part in the green socket.,-24.208915,68.427038,-3.956881
+27,scara,27,train,1,Place the part in the blue socket.,48.735821,64.062829,-2.657624
+27,scara,27,train,2,Place the part in the yellow socket.,-28.55922,-15.702962,-3.156484
+28,scara,28,train,3,选择红色夹具。,48.464981,-12.942964,0.804016
+28,scara,28,train,0,选择绿色夹具。,-26.219674,69.949423,2.016511
+28,scara,28,train,1,选择蓝色夹具。,47.874522,70.587087,-0.683604
+28,scara,28,train,2,选择黄色夹具。,-24.673839,-13.926769,2.069003
+29,scara,29,train,3,Place the part in the red socket.,45.408936,-21.606612,-4.429371
+29,scara,29,train,0,Place the part in the green socket.,-24.269476,66.1411,-4.228645
+29,scara,29,train,1,Place the part in the blue socket.,48.515522,61.551134,-2.159259
+29,scara,29,train,2,Place the part in the yellow socket.,-28.127843,-17.782127,-3.995736
+30,scara,30,train,3,选择红色夹具。,48.029406,-14.044187,3.017593
+30,scara,30,train,0,选择绿色夹具。,-30.519221,64.585667,5.403981
+30,scara,30,train,1,选择蓝色夹具。,42.123613,69.054024,5.052545
+30,scara,30,train,2,选择黄色夹具。,-24.087647,-20.060764,4.654186
+31,scara,31,train,3,Place the part in the red socket.,45.817703,-16.806783,2.845278
+31,scara,31,train,0,Place the part in the green socket.,-31.642987,62.144621,2.134105
+31,scara,31,train,1,Place the part in the blue socket.,40.780016,66.877065,4.58789
+31,scara,31,train,2,Place the part in the yellow socket.,-26.608443,-22.365807,3.782953
+32,scara,32,train,3,选择红色夹具。,47.295323,-20.052066,1.000708
+32,scara,32,train,0,选择绿色夹具。,-26.047044,62.310014,0.603263
+32,scara,32,train,1,选择蓝色夹具。,46.058253,63.519257,1.862001
+32,scara,32,train,2,选择黄色夹具。,-25.314222,-20.438478,0.541224
+33,scara,33,train,3,Place the part in the red socket.,44.105728,-21.566808,-0.220414
+33,scara,33,train,0,Place the part in the green socket.,-27.596414,63.957284,-1.221293
+33,scara,33,train,1,Place the part in the blue socket.,45.424301,63.315353,-1.096935
+33,scara,33,train,2,Place the part in the yellow socket.,-29.572759,-19.4764,-0.402528
+34,scara,34,train,3,选择红色夹具。,44.076017,-13.965292,3.759815
+34,scara,34,train,0,选择绿色夹具。,-31.910044,66.923604,3.172433
+34,scara,34,train,1,选择蓝色夹具。,40.207036,69.758545,2.036865
+34,scara,34,train,2,选择黄色夹具。,-28.454538,-16.643381,1.067116
+35,scara,35,train,3,Place the part in the red socket.,43.404097,-18.83972,-3.119133
+35,scara,35,train,0,Place the part in the green socket.,-26.62827,66.900781,-2.561443
+35,scara,35,train,1,Place the part in the blue socket.,46.301384,65.058772,-3.458032
+35,scara,35,train,2,Place the part in the yellow socket.,-29.915388,-16.829348,-2.119564
+36,scara,36,train,3,选择红色夹具。,42.237767,-21.086859,-3.029268
+36,scara,36,train,0,选择绿色夹具。,-26.760272,66.02958,-3.310859
+36,scara,36,train,1,选择蓝色夹具。,45.868924,63.707591,-2.604449
+36,scara,36,train,2,选择黄色夹具。,-29.953899,-17.867781,-1.923344
+37,scara,37,train,3,Place the part in the red socket.,46.027827,-18.865622,4.354332
+37,scara,37,train,0,Place the part in the green socket.,-31.093961,61.784614,4.075583
+37,scara,37,train,1,Place the part in the blue socket.,42.173295,64.508397,3.30745
+37,scara,37,train,2,Place the part in the yellow socket.,-26.657293,-22.471206,4.309752
+38,scara,38,train,3,选择红色夹具。,45.762083,-16.572191,1.561256
+38,scara,38,train,0,选择绿色夹具。,-31.238893,64.502712,3.897158
+38,scara,38,train,1,选择蓝色夹具。,40.449458,67.565804,3.19091
+38,scara,38,train,2,选择黄色夹具。,-26.88121,-19.503178,3.860924
+39,scara,39,train,3,Place the part in the red socket.,44.299264,-16.329112,3.030696
+39,scara,39,train,0,Place the part in the green socket.,-31.808482,64.567863,4.180032
+39,scara,39,train,1,Place the part in the blue socket.,41.041062,67.940164,2.251077
+39,scara,39,train,2,Place the part in the yellow socket.,-28.209592,-20.701781,3.864609
+40,scara,40,train,2,Place the part in the red socket.,-31.126925,-14.916317,-2.331989
+40,scara,40,train,3,Place the part in the green socket.,42.342025,-16.164306,-2.078368
+40,scara,40,train,0,Place the part in the blue socket.,-29.493963,69.303936,-1.133494
+40,scara,40,train,1,Place the part in the yellow socket.,43.968935,67.611315,0.345444
+41,scara,41,train,2,选择红色夹具。,-26.010033,-17.373791,0.091678
+41,scara,41,train,3,选择绿色夹具。,46.666696,-18.900428,0.488156
+41,scara,41,train,0,选择蓝色夹具。,-25.281948,67.024917,-2.052995
+41,scara,41,train,1,选择黄色夹具。,47.086725,66.137305,-0.219916
+42,scara,42,train,2,Place the part in the red socket.,-23.721554,-19.049755,1.50175
+42,scara,42,train,3,Place the part in the green socket.,48.642847,-15.299922,1.853589
+42,scara,42,train,0,Place the part in the blue socket.,-26.530582,64.981091,1.846349
+42,scara,42,train,1,Place the part in the yellow socket.,46.438828,67.444943,2.492067
+43,scara,43,train,2,选择红色夹具。,-28.043763,-16.006838,-0.498503
+43,scara,43,train,3,选择绿色夹具。,45.252474,-17.084809,-0.840676
+43,scara,43,train,0,选择蓝色夹具。,-26.139734,67.733101,-1.69588
+43,scara,43,train,1,选择黄色夹具。,47.10181,66.733302,-2.29511
+44,scara,44,train,2,Place the part in the red socket.,-27.235285,-14.01093,1.409829
+44,scara,44,train,3,Place the part in the green socket.,45.325894,-12.731405,1.714232
+44,scara,44,train,0,Place the part in the blue socket.,-28.043284,69.929484,0.321871
+44,scara,44,train,1,Place the part in the yellow socket.,44.177539,71.491495,0.212793
+45,scara,45,train,2,选择红色夹具。,-27.032357,-19.667194,4.234853
+45,scara,45,train,3,选择绿色夹具。,47.106911,-16.234083,4.282558
+45,scara,45,train,0,选择蓝色夹具。,-32.308686,64.007986,2.411947
+45,scara,45,train,1,选择黄色夹具。,41.798247,67.462947,2.115483
+46,scara,46,train,2,Place the part in the red socket.,-25.122063,-21.695762,4.543507
+46,scara,46,train,3,Place the part in the green socket.,47.971333,-17.195649,3.281109
+46,scara,46,train,0,Place the part in the blue socket.,-30.88245,61.636663,5.030303
+46,scara,46,train,1,Place the part in the yellow socket.,42.111496,67.601661,2.830435
+47,scara,47,train,2,选择红色夹具。,-22.510221,-21.236831,4.22968
+47,scara,47,train,3,选择绿色夹具。,49.763002,-15.792917,4.447714
+47,scara,47,train,0,选择蓝色夹具。,-28.713632,62.67414,4.975511
+47,scara,47,train,1,选择黄色夹具。,43.315716,67.746629,4.345649
+48,scara,48,train,2,Place the part in the red socket.,-23.594809,-21.556203,4.185023
+48,scara,48,train,3,Place the part in the green socket.,48.698072,-17.607799,2.314709
+48,scara,48,train,0,Place the part in the blue socket.,-28.812999,61.861924,4.085805
+48,scara,48,train,1,Place the part in the yellow socket.,44.718467,65.95582,4.20214
+49,scara,49,train,2,选择红色夹具。,-23.885189,-18.329183,2.583648
+49,scara,49,train,3,选择绿色夹具。,48.420183,-14.703299,2.698362
+49,scara,49,train,0,选择蓝色夹具。,-26.585889,66.322054,0.658955
+49,scara,49,train,1,选择黄色夹具。,46.406816,68.589965,2.500794
+50,scara,50,train,2,Place the part in the red socket.,-26.046195,-22.087964,5.393072
+50,scara,50,train,3,Place the part in the green socket.,47.676991,-16.575488,4.470579
+50,scara,50,train,0,Place the part in the blue socket.,-31.244822,61.673345,3.089717
+50,scara,50,train,1,Place the part in the yellow socket.,40.61379,67.220513,4.323706
+51,scara,51,train,2,选择红色夹具。,-29.236737,-18.685508,-1.94794
+51,scara,51,train,3,选择绿色夹具。,42.394604,-21.542741,-2.50931
+51,scara,51,train,0,选择蓝色夹具。,-25.311049,65.497745,-3.822545
+51,scara,51,train,1,选择黄色夹具。,47.855971,61.786616,-3.223072
+52,scara,52,train,2,Place the part in the red socket.,-25.233046,-18.784829,3.469516
+52,scara,52,train,3,Place the part in the green socket.,47.605797,-15.531915,2.870857
+52,scara,52,train,0,Place the part in the blue socket.,-29.329508,66.106799,3.954288
+52,scara,52,train,1,Place the part in the yellow socket.,42.476963,69.601301,3.793332
+53,scara,53,train,2,选择红色夹具。,-25.331505,-14.782036,-1.880585
+53,scara,53,train,3,选择绿色夹具。,46.634545,-16.974191,-0.50958
+53,scara,53,train,0,选择蓝色夹具。,-25.282083,68.59527,-2.137056
+53,scara,53,train,1,选择黄色夹具。,48.672499,66.777504,-0.957583
+54,scara,54,train,2,Place the part in the red socket.,-30.636629,-14.998068,-2.738061
+54,scara,54,train,3,Place the part in the green socket.,42.725568,-19.40021,-3.749801
+54,scara,54,train,0,Place the part in the blue socket.,-26.239357,69.708163,-3.829962
+54,scara,54,train,1,Place the part in the yellow socket.,46.38635,64.784473,-2.712427
+55,scara,55,train,2,选择红色夹具。,-25.783093,-18.290594,3.291879
+55,scara,55,train,3,选择绿色夹具。,47.752718,-14.792107,4.038005
+55,scara,55,train,0,选择蓝色夹具。,-28.596044,66.042334,4.092289
+55,scara,55,train,1,选择黄色夹具。,43.866574,69.683748,2.979162
+56,scara,56,train,2,Place the part in the red socket.,-29.04943,-18.304794,-3.743034
+56,scara,56,train,3,Place the part in the green socket.,44.70239,-22.202425,-2.1101
+56,scara,56,train,0,Place the part in the blue socket.,-24.22625,66.310756,-3.02886
+56,scara,56,train,1,Place the part in the yellow socket.,48.571395,62.511816,-2.713629
+57,scara,57,train,2,选择红色夹具。,-30.596878,-14.938645,-1.774487
+57,scara,57,train,3,选择绿色夹具。,42.371136,-15.487692,0.170821
+57,scara,57,train,0,选择蓝色夹具。,-29.508632,69.242354,-2.112725
+57,scara,57,train,1,选择黄色夹具。,44.198993,68.412931,-1.512435
+58,scara,58,train,2,Place the part in the red socket.,-30.044055,-19.544111,1.132655
+58,scara,58,train,3,Place the part in the green socket.,43.545897,-19.541049,1.5352
+58,scara,58,train,0,Place the part in the blue socket.,-30.348412,64.195396,2.163676
+58,scara,58,train,1,Place the part in the yellow socket.,41.986957,65.543739,2.375922
+59,scara,59,train,2,选择红色夹具。,-28.374624,-16.166508,-1.319338
+59,scara,59,train,3,选择绿色夹具。,44.965714,-17.574132,-0.311297
+59,scara,59,train,0,选择蓝色夹具。,-27.394117,66.648402,-0.100772
+59,scara,59,train,1,选择黄色夹具。,45.809997,67.235088,-0.260951
+60,scara,60,train,1,选择红色夹具。,42.700598,65.418213,-0.572895
+60,scara,60,train,2,选择绿色夹具。,-31.263542,-18.068844,0.20972
+60,scara,60,train,3,选择蓝色夹具。,40.683813,-18.495157,0.015467
+60,scara,60,train,0,选择黄色夹具。,-30.395128,66.171574,-1.610994
+61,scara,61,train,1,Place the part in the red socket.,50.22187,62.119189,-4.185844
+61,scara,61,train,2,Place the part in the green socket.,-28.713454,-16.43805,-3.296028
+61,scara,61,train,3,Place the part in the blue socket.,44.726802,-21.059605,-3.777712
+61,scara,61,train,0,Place the part in the yellow socket.,-21.631349,67.186395,-2.915062
+62,scara,62,train,1,选择红色夹具。,44.973307,68.164939,2.219982
+62,scara,62,train,2,选择绿色夹具。,-25.160023,-18.536052,2.690358
+62,scara,62,train,3,选择蓝色夹具。,48.136225,-16.094915,0.922648
+62,scara,62,train,0,选择黄色夹具。,-28.488848,66.165814,2.098904
+63,scara,63,train,1,Place the part in the red socket.,41.343833,65.368241,4.036887
+63,scara,63,train,2,Place the part in the green socket.,-24.293809,-22.855545,5.327098
+63,scara,63,train,3,Place the part in the blue socket.,49.027107,-17.320719,5.939556
+63,scara,63,train,0,Place the part in the yellow socket.,-31.3907,60.768655,5.39067
+64,scara,64,train,1,选择红色夹具。,46.629869,62.983533,-1.802134
+64,scara,64,train,2,选择绿色夹具。,-29.464346,-17.572089,-2.878832
+64,scara,64,train,3,选择蓝色夹具。,43.393569,-20.912278,-3.331199
+64,scara,64,train,0,选择黄色夹具。,-25.098713,66.884361,-3.853174
+65,scara,65,train,1,Place the part in the red socket.,42.271222,64.460277,4.525693
+65,scara,65,train,2,Place the part in the green socket.,-27.418143,-22.733544,3.404632
+65,scara,65,train,3,Place the part in the blue socket.,45.600878,-19.200346,2.619198
+65,scara,65,train,0,Place the part in the yellow socket.,-30.560943,61.867872,2.080339
+66,scara,66,train,1,选择红色夹具。,43.156246,64.97192,0.243167
+66,scara,66,train,2,选择绿色夹具。,-29.228662,-18.999438,2.142758
+66,scara,66,train,3,选择蓝色夹具。,43.691854,-18.166253,-0.631759
+66,scara,66,train,0,选择黄色夹具。,-29.962514,65.107242,-0.040335
+67,scara,67,train,1,Place the part in the red socket.,42.481336,65.84916,1.068929
+67,scara,67,train,2,Place the part in the green socket.,-28.958435,-17.856708,-0.886063
+67,scara,67,train,3,Place the part in the blue socket.,42.700952,-18.429515,0.84207
+67,scara,67,train,0,Place the part in the yellow socket.,-29.868813,66.264325,0.97169
+68,scara,68,train,1,选择红色夹具。,42.628203,70.132444,1.269163
+68,scara,68,train,2,选择绿色夹具。,-30.546473,-15.023751,-0.437081
+68,scara,68,train,3,选择蓝色夹具。,42.908552,-14.462303,0.594074
+68,scara,68,train,0,选择黄色夹具。,-30.899221,69.685682,0.576563
+69,scara,69,train,1,Place the part in the red socket.,39.836708,64.465533,1.793042
+69,scara,69,train,2,Place the part in the green socket.,-31.344066,-21.851865,1.444891
+69,scara,69,train,3,Place the part in the blue socket.,42.153503,-19.633678,0.190869
+69,scara,69,train,0,Place the part in the yellow socket.,-32.850084,62.928727,1.350134
+70,scara,70,train,1,选择红色夹具。,44.380816,70.070327,5.336623
+70,scara,70,train,2,选择绿色夹具。,-21.456597,-18.709154,3.432469
+70,scara,70,train,3,选择蓝色夹具。,51.328025,-13.931712,3.991784
+70,scara,70,train,0,选择黄色夹具。,-27.671804,64.944982,3.798589
+71,scara,71,train,1,Place the part in the red socket.,43.575611,68.024249,-0.933812
+71,scara,71,train,2,Place the part in the green socket.,-29.624172,-14.530192,-1.230642
+71,scara,71,train,3,Place the part in the blue socket.,43.278938,-16.59629,-0.118379
+71,scara,71,train,0,Place the part in the yellow socket.,-29.193638,68.262599,-0.773947
+72,scara,72,train,1,选择红色夹具。,44.620294,67.970365,1.82333
+72,scara,72,train,2,选择绿色夹具。,-25.156688,-19.580585,2.09976
+72,scara,72,train,3,选择蓝色夹具。,48.219382,-15.435371,1.039235
+72,scara,72,train,0,选择黄色夹具。,-28.399841,65.518362,2.328234
+73,scara,73,train,1,Place the part in the red socket.,42.564356,68.983521,3.377042
+73,scara,73,train,2,Place the part in the green socket.,-26.937131,-17.510279,3.89638
+73,scara,73,train,3,Place the part in the blue socket.,46.05369,-15.133273,3.159794
+73,scara,73,train,0,Place the part in the yellow socket.,-30.355038,65.984807,2.765581
+74,scara,74,train,1,选择红色夹具。,46.28866,71.691139,2.010818
+74,scara,74,train,2,选择绿色夹具。,-25.845926,-14.042569,1.418917
+74,scara,74,train,3,选择蓝色夹具。,47.152089,-12.814051,2.046153
+74,scara,74,train,0,选择黄色夹具。,-26.179508,69.348626,2.109373
+75,scara,75,train,1,Place the part in the red socket.,39.198242,69.081629,3.233358
+75,scara,75,train,2,Place the part in the green socket.,-26.95017,-20.679775,4.979206
+75,scara,75,train,3,Place the part in the blue socket.,45.69706,-15.069321,3.090481
+75,scara,75,train,0,Place the part in the yellow socket.,-32.373074,64.229479,5.057848
+76,scara,76,train,1,选择红色夹具。,41.429891,71.361921,3.404624
+76,scara,76,train,2,选择绿色夹具。,-25.430545,-16.831291,3.04266
+76,scara,76,train,3,选择蓝色夹具。,47.341958,-11.388131,3.099409
+76,scara,76,train,0,选择黄色夹具。,-31.359963,66.739901,4.497118
+77,scara,77,train,1,Place the part in the red socket.,48.98808,65.026744,-4.854496
+77,scara,77,train,2,Place the part in the green socket.,-29.2755,-13.706294,-4.649181
+77,scara,77,train,3,Place the part in the blue socket.,42.469097,-18.678823,-3.42318
+77,scara,77,train,0,Place the part in the yellow socket.,-24.112515,69.365696,-3.819605
+78,scara,78,train,1,选择红色夹具。,42.66715,67.426414,4.401576
+78,scara,78,train,2,选择绿色夹具。,-25.134314,-21.025089,4.122218
+78,scara,78,train,3,选择蓝色夹具。,46.87961,-17.147295,3.67016
+78,scara,78,train,0,选择黄色夹具。,-30.997857,63.604411,2.822755
+79,scara,79,train,1,Place the part in the red socket.,42.990939,66.797147,4.708489
+79,scara,79,train,2,Place the part in the green socket.,-25.351879,-22.917881,3.456268
+79,scara,79,train,3,Place the part in the blue socket.,47.802085,-18.379767,2.901075
+79,scara,79,train,0,Place the part in the yellow socket.,-30.390216,60.951611,3.241357
+80,scara,80,train,0,选择红色夹具。,-30.913109,64.658884,3.40432
+80,scara,80,train,1,选择绿色夹具。,42.636841,66.89108,1.412855
+80,scara,80,train,3,选择蓝色夹具。,45.077727,-15.761065,3.253322
+80,scara,80,train,2,选择黄色夹具。,-27.199292,-18.922244,1.191682
+81,scara,81,train,0,Place the part in the red socket.,-33.447982,68.470269,3.011848
+81,scara,81,train,1,Place the part in the green socket.,39.246798,71.90338,3.515703
+81,scara,81,train,3,Place the part in the blue socket.,44.091786,-11.318434,4.848508
+81,scara,81,train,2,Place the part in the yellow socket.,-29.308939,-15.387692,4.336975
+82,scara,82,train,0,选择红色夹具。,-30.003364,63.614347,2.06532
+82,scara,82,train,1,选择绿色夹具。,43.400135,66.53612,3.209425
+82,scara,82,train,3,选择蓝色夹具。,44.855213,-17.569938,0.529496
+82,scara,82,train,2,选择黄色夹具。,-27.001525,-20.413975,0.687628
+83,scara,83,train,0,Place the part in the red socket.,-25.157399,64.509208,-4.444526
+83,scara,83,train,1,Place the part in the green socket.,48.611888,60.68813,-3.286172
+83,scara,83,train,3,Place the part in the blue socket.,43.024378,-22.123733,-4.131464
+83,scara,83,train,2,Place the part in the yellow socket.,-29.689912,-19.033916,-2.948344
+84,scara,84,train,0,选择红色夹具。,-31.613559,65.914078,2.647259
+84,scara,84,train,1,选择绿色夹具。,41.645521,71.599279,5.412301
+84,scara,84,train,3,选择蓝色夹具。,47.484992,-12.717955,3.89944
+84,scara,84,train,2,选择黄色夹具。,-25.717393,-17.658844,2.968321
+85,scara,85,train,0,Place the part in the red socket.,-22.765701,68.490313,-4.98575
+85,scara,85,train,1,Place the part in the green socket.,49.903503,64.702082,-3.853135
+85,scara,85,train,3,Place the part in the blue socket.,44.628948,-20.311125,-3.836592
+85,scara,85,train,2,Place the part in the yellow socket.,-27.153486,-15.011351,-2.711848
+86,scara,86,train,0,选择红色夹具。,-31.478459,62.405065,1.983808
+86,scara,86,train,1,选择绿色夹具。,40.553149,65.194682,2.785804
+86,scara,86,train,3,选择蓝色夹具。,43.947105,-20.085713,0.586868
+86,scara,86,train,2,选择黄色夹具。,-29.347493,-21.807031,1.683931
+87,scara,87,train,0,Place the part in the red socket.,-24.137896,64.657102,-1.999524
+87,scara,87,train,1,Place the part in the green socket.,48.620877,61.971305,-1.650409
+87,scara,87,train,3,Place the part in the blue socket.,46.714449,-21.097292,-0.998642
+87,scara,87,train,2,Place the part in the yellow socket.,-25.389086,-20.513451,-2.538446
+88,scara,88,train,0,选择红色夹具。,-28.192627,64.136246,1.375073
+88,scara,88,train,1,选择绿色夹具。,46.0654,65.198113,1.781106
+88,scara,88,train,3,选择蓝色夹具。,45.838731,-19.746379,0.655774
+88,scara,88,train,2,选择黄色夹具。,-27.161659,-20.674161,-0.13006
+89,scara,89,train,0,Place the part in the red socket.,-26.349091,62.638984,1.230153
+89,scara,89,train,1,Place the part in the green socket.,46.470219,63.545424,-0.256587
+89,scara,89,train,3,Place the part in the blue socket.,45.691443,-21.452168,0.421848
+89,scara,89,train,2,Place the part in the yellow socket.,-27.034455,-20.299341,0.187496
+90,scara,90,train,0,选择红色夹具。,-30.294157,63.717684,1.29125
+90,scara,90,train,1,选择绿色夹具。,43.117101,65.128272,0.831896
+90,scara,90,train,3,选择蓝色夹具。,45.533288,-18.018721,0.654737
+90,scara,90,train,2,选择黄色夹具。,-27.155143,-20.353101,0.255441
+91,scara,91,train,0,Place the part in the red socket.,-26.68175,68.906757,-3.472799
+91,scara,91,train,1,Place the part in the green socket.,45.724068,65.075808,-1.691108
+91,scara,91,train,3,Place the part in the blue socket.,41.610605,-19.434513,-2.799203
+91,scara,91,train,2,Place the part in the yellow socket.,-30.610534,-16.065557,-1.613893
+92,scara,92,train,0,选择红色夹具。,-31.604535,65.040986,5.22823
+92,scara,92,train,1,选择绿色夹具。,42.185103,71.888684,4.331103
+92,scara,92,train,3,选择蓝色夹具。,47.991682,-11.845445,6.065099
+92,scara,92,train,2,选择黄色夹具。,-24.750112,-17.679933,5.963461
+93,scara,93,train,0,Place the part in the red socket.,-24.320087,65.712942,-2.336189
+93,scara,93,train,1,Place the part in the green socket.,48.329629,60.735774,-1.858256
+93,scara,93,train,3,Place the part in the blue socket.,43.947237,-22.111221,-2.666616
+93,scara,93,train,2,Place the part in the yellow socket.,-28.724747,-18.274186,-4.192131
+94,scara,94,train,0,选择红色夹具。,-28.786177,63.810315,-1.510098
+94,scara,94,train,1,选择绿色夹具。,44.789509,62.730401,-1.533659
+94,scara,94,train,3,选择蓝色夹具。,43.318955,-21.511643,-1.97878
+94,scara,94,train,2,选择黄色夹具。,-29.316369,-20.142652,-0.019965
+95,scara,95,train,0,Place the part in the red socket.,-33.710333,62.888989,3.218125
+95,scara,95,train,1,Place the part in the green socket.,38.993399,67.089498,2.723847
+95,scara,95,train,3,Place the part in the blue socket.,44.038562,-17.014145,2.076151
+95,scara,95,train,2,Place the part in the yellow socket.,-29.623058,-20.8416,2.174582
+96,scara,96,train,0,选择红色夹具。,-32.997236,65.289006,1.61929
+96,scara,96,train,1,选择绿色夹具。,40.146349,67.726759,2.921706
+96,scara,96,train,3,选择蓝色夹具。,42.549115,-15.475741,1.532773
+96,scara,96,train,2,选择黄色夹具。,-29.720129,-18.181987,1.796256
+97,scara,97,train,0,Place the part in the red socket.,-28.472675,63.488941,0.855565
+97,scara,97,train,1,Place the part in the green socket.,43.676017,63.675102,-0.274128
+97,scara,97,train,3,Place the part in the blue socket.,45.272869,-19.487502,1.327141
+97,scara,97,train,2,Place the part in the yellow socket.,-27.395492,-20.961466,1.704957
+98,scara,98,train,0,选择红色夹具。,-25.931155,63.895219,-1.676861
+98,scara,98,train,1,选择绿色夹具。,48.19751,63.621106,0.270541
+98,scara,98,train,3,选择蓝色夹具。,47.679967,-20.753703,0.596024
+98,scara,98,train,2,选择黄色夹具。,-26.169416,-20.498464,0.009207
+99,scara,99,train,0,Place the part in the red socket.,-31.310317,65.605812,4.793082
+99,scara,99,train,1,Place the part in the green socket.,41.719523,71.41558,4.380522
+99,scara,99,train,3,Place the part in the blue socket.,49.136955,-12.204803,4.098358
+99,scara,99,train,2,Place the part in the yellow socket.,-24.694975,-18.331136,5.023499
+100,scara,100,train,2,Place the part in the red socket.,-24.854888,-17.114335,4.477352
+100,scara,100,train,0,Place the part in the green socket.,-29.903353,66.461503,3.582541
+100,scara,100,train,1,Place the part in the blue socket.,42.966991,70.811667,4.347219
+100,scara,100,train,3,Place the part in the yellow socket.,48.262708,-13.366539,4.335956
+101,scara,101,train,2,选择红色夹具。,-27.314315,-16.603989,0.773834
+101,scara,101,train,0,选择绿色夹具。,-28.668713,66.721397,0.188893
+101,scara,101,train,1,选择蓝色夹具。,43.766263,67.088307,0.535135
+101,scara,101,train,3,选择黄色夹具。,44.772611,-16.403503,1.009612
+102,scara,102,train,2,Place the part in the red socket.,-31.416989,-19.682443,2.798898
+102,scara,102,train,0,Place the part in the green socket.,-34.575404,63.771764,2.208194
+102,scara,102,train,1,Place the part in the blue socket.,38.087769,66.696478,1.441844
+102,scara,102,train,3,Place the part in the yellow socket.,41.388345,-16.762032,2.515679
+103,scara,103,train,2,选择红色夹具。,-25.709692,-18.110967,3.880738
+103,scara,103,train,0,选择绿色夹具。,-30.412082,66.64743,3.838309
+103,scara,103,train,1,选择蓝色夹具。,42.56555,71.483952,2.114047
+103,scara,103,train,3,选择黄色夹具。,47.807415,-13.515148,2.465356
+104,scara,104,train,2,Place the part in the red socket.,-24.441696,-19.810559,5.460632
+104,scara,104,train,0,Place the part in the green socket.,-31.834572,64.48144,3.443028
+104,scara,104,train,1,Place the part in the blue socket.,41.87662,70.475764,5.059801
+104,scara,104,train,3,Place the part in the yellow socket.,48.176571,-13.321032,3.872935
+105,scara,105,train,2,选择红色夹具。,-24.422136,-19.108713,3.655673
+105,scara,105,train,0,选择绿色夹具。,-29.563563,64.249195,1.782946
+105,scara,105,train,1,选择蓝色夹具。,43.783511,68.287146,2.166298
+105,scara,105,train,3,选择黄色夹具。,47.581688,-16.388267,4.283898
+106,scara,106,train,2,Place the part in the red socket.,-24.657723,-18.266496,-0.438206
+106,scara,106,train,0,Place the part in the green socket.,-26.478227,65.573753,1.119545
+106,scara,106,train,1,Place the part in the blue socket.,46.43742,66.289822,1.091223
+106,scara,106,train,3,Place the part in the yellow socket.,48.678036,-17.287379,0.744661
+107,scara,107,train,2,选择红色夹具。,-25.109854,-16.853626,1.599893
+107,scara,107,train,0,选择绿色夹具。,-30.387337,66.604952,1.740335
+107,scara,107,train,1,选择蓝色夹具。,43.12737,70.845325,2.629253
+107,scara,107,train,3,选择黄色夹具。,47.62891,-13.261383,4.279688
+108,scara,108,train,2,Place the part in the red socket.,-25.696904,-17.226172,-0.968182
+108,scara,108,train,0,Place the part in the green socket.,-25.36266,67.383138,0.900591
+108,scara,108,train,1,Place the part in the blue socket.,47.764693,67.341073,-0.578565
+108,scara,108,train,3,Place the part in the yellow socket.,46.958381,-17.800443,1.014753
+109,scara,109,train,2,选择红色夹具。,-29.92632,-20.315551,1.646955
+109,scara,109,train,0,选择绿色夹具。,-31.040069,63.695684,1.207787
+109,scara,109,train,1,选择蓝色夹具。,42.041588,63.490194,0.526371
+109,scara,109,train,3,选择黄色夹具。,42.618998,-19.997039,-0.611726
+110,scara,110,train,2,Place the part in the red socket.,-26.231874,-16.23633,2.205141
+110,scara,110,train,0,Place the part in the green socket.,-30.761267,68.971262,3.275087
+110,scara,110,train,1,Place the part in the blue socket.,42.289044,71.49503,4.02021
+110,scara,110,train,3,Place the part in the yellow socket.,46.975074,-12.045719,3.320263
+111,scara,111,train,2,选择红色夹具。,-29.388721,-18.746457,-1.824214
+111,scara,111,train,0,选择绿色夹具。,-27.215323,66.01501,-1.094662
+111,scara,111,train,1,选择蓝色夹具。,46.485001,63.483513,-2.244092
+111,scara,111,train,3,选择黄色夹具。,43.011177,-21.084193,-1.87349
+112,scara,112,train,2,Place the part in the red socket.,-25.72907,-19.309461,-0.885421
+112,scara,112,train,0,Place the part in the green socket.,-27.080873,63.662374,0.418031
+112,scara,112,train,1,Place the part in the blue socket.,46.507861,64.569812,-0.548911
+112,scara,112,train,3,Place the part in the yellow socket.,46.880025,-18.729961,0.140664
+113,scara,113,train,2,选择红色夹具。,-30.385421,-15.691046,0.537084
+113,scara,113,train,0,选择绿色夹具。,-32.627913,68.186722,3.269375
+113,scara,113,train,1,选择蓝色夹具。,39.783629,70.400231,1.611264
+113,scara,113,train,3,选择黄色夹具。,43.644917,-13.584759,0.676628
+114,scara,114,train,2,Place the part in the red socket.,-29.649289,-14.436879,-2.879509
+114,scara,114,train,0,Place the part in the green socket.,-24.057373,68.346772,-2.849743
+114,scara,114,train,1,Place the part in the blue socket.,48.399277,63.231178,-4.728482
+114,scara,114,train,3,Place the part in the yellow socket.,43.76126,-20.202188,-3.705237
+115,scara,115,train,2,选择红色夹具。,-26.507709,-22.01968,2.972411
+115,scara,115,train,0,选择绿色夹具。,-32.74326,61.681479,2.900947
+115,scara,115,train,1,选择蓝色夹具。,40.67883,66.744599,3.785816
+115,scara,115,train,3,选择黄色夹具。,45.910794,-16.929735,4.081364
+116,scara,116,train,2,Place the part in the red socket.,-26.907917,-14.739611,0.482724
+116,scara,116,train,0,Place the part in the green socket.,-29.583418,68.51002,0.959742
+116,scara,116,train,1,Place the part in the blue socket.,43.137168,71.154854,1.380066
+116,scara,116,train,3,Place the part in the yellow socket.,45.354731,-13.380854,1.513186
+117,scara,117,train,2,选择红色夹具。,-23.812038,-15.493808,2.491851
+117,scara,117,train,0,选择绿色夹具。,-28.00221,68.053692,1.95309
+117,scara,117,train,1,选择蓝色夹具。,44.883686,71.471116,4.312191
+117,scara,117,train,3,选择黄色夹具。,48.55615,-13.222662,3.015764
+118,scara,118,train,2,Place the part in the red socket.,-30.154984,-18.159842,0.193119
+118,scara,118,train,0,Place the part in the green socket.,-32.498713,65.700093,0.495285
+118,scara,118,train,1,Place the part in the blue socket.,40.75824,67.737506,2.337369
+118,scara,118,train,3,Place the part in the yellow socket.,42.80434,-17.061901,0.312144
+119,scara,119,train,2,选择红色夹具。,-30.666925,-14.387532,-2.668029
+119,scara,119,train,0,选择绿色夹具。,-24.149485,69.871699,-4.231955
+119,scara,119,train,1,选择蓝色夹具。,48.310061,64.799579,-2.902606
+119,scara,119,train,3,选择黄色夹具。,41.465185,-20.011515,-5.500981
+120,scara,120,train,3,选择红色夹具。,48.350892,-13.556324,2.117556
+120,scara,120,train,2,选择绿色夹具。,-24.874892,-15.303945,1.691679
+120,scara,120,train,0,选择蓝色夹具。,-28.100185,68.834537,1.789959
+120,scara,120,train,1,选择黄色夹具。,45.534777,71.049886,1.49271
+121,scara,121,train,3,Place the part in the red socket.,45.773822,-17.566494,-1.072744
+121,scara,121,train,2,Place the part in the green socket.,-26.971185,-14.784587,-2.527026
+121,scara,121,train,0,Place the part in the blue socket.,-23.571502,69.336764,-1.603105
+121,scara,121,train,1,Place the part in the yellow socket.,49.147685,66.835169,-1.723412
+122,scara,122,train,3,选择红色夹具。,46.992929,-11.525889,3.555076
+122,scara,122,train,2,选择绿色夹具。,-25.246003,-14.967654,1.438818
+122,scara,122,train,0,选择蓝色夹具。,-29.016789,68.333148,3.1712
+122,scara,122,train,1,选择黄色夹具。,43.019003,71.518317,1.335325
+123,scara,123,train,3,Place the part in the red socket.,44.959779,-17.264624,5.146027
+123,scara,123,train,2,Place the part in the green socket.,-27.201215,-22.56042,4.675838
+123,scara,123,train,0,Place the part in the blue socket.,-34.429059,61.707315,5.096943
+123,scara,123,train,1,Place the part in the yellow socket.,38.399185,67.265595,5.269846
+124,scara,124,train,3,选择红色夹具。,45.159954,-15.277004,4.892166
+124,scara,124,train,2,选择绿色夹具。,-27.410525,-19.888126,4.725163
+124,scara,124,train,0,选择蓝色夹具。,-33.987443,62.568288,3.975794
+124,scara,124,train,1,选择黄色夹具。,39.72223,68.768018,4.699779
+125,scara,125,train,3,Place the part in the red socket.,44.311596,-14.452187,4.639487
+125,scara,125,train,2,Place the part in the green socket.,-29.165161,-19.753736,4.663596
+125,scara,125,train,0,Place the part in the blue socket.,-34.938445,64.891795,5.111595
+125,scara,125,train,1,Place the part in the yellow socket.,37.286749,70.17321,4.37075
+126,scara,126,train,3,选择红色夹具。,45.338271,-14.964234,0.159287
+126,scara,126,train,2,选择绿色夹具。,-27.987059,-15.058698,1.081809
+126,scara,126,train,0,选择蓝色夹具。,-28.18662,69.935625,0.190117
+126,scara,126,train,1,选择黄色夹具。,44.69026,69.697553,1.284124
+127,scara,127,train,3,Place the part in the red socket.,47.331838,-18.336555,1.50324
+127,scara,127,train,2,Place the part in the green socket.,-26.16968,-18.73315,1.499811
+127,scara,127,train,0,Place the part in the blue socket.,-25.588757,65.491192,0.707316
+127,scara,127,train,1,Place the part in the yellow socket.,46.903995,64.793145,-0.776411
+128,scara,128,train,3,选择红色夹具。,44.899475,-19.331855,0.307984
+128,scara,128,train,2,选择绿色夹具。,-27.938156,-20.69954,-0.585133
+128,scara,128,train,0,选择蓝色夹具。,-28.617474,64.450237,-0.807466
+128,scara,128,train,1,选择黄色夹具。,44.150564,64.639056,1.181596
+129,scara,129,train,3,Place the part in the red socket.,44.393842,-17.970905,2.832377
+129,scara,129,train,2,Place the part in the green socket.,-28.052815,-20.530901,2.514963
+129,scara,129,train,0,Place the part in the blue socket.,-31.449112,63.946987,1.803075
+129,scara,129,train,1,Place the part in the yellow socket.,40.787194,66.875104,2.570128
+130,scara,130,train,3,选择红色夹具。,50.1932,-15.593882,5.658391
+130,scara,130,train,2,选择绿色夹具。,-22.576658,-21.913084,6.219183
+130,scara,130,train,0,选择蓝色夹具。,-29.811985,62.162578,4.418638
+130,scara,130,train,1,选择黄色夹具。,41.934472,67.391958,3.393942
+131,scara,131,train,3,Place the part in the red socket.,43.417878,-16.997221,-0.64961
+131,scara,131,train,2,Place the part in the green socket.,-28.974861,-17.164913,-0.224352
+131,scara,131,train,0,Place the part in the blue socket.,-28.491234,67.931636,0.534475
+131,scara,131,train,1,Place the part in the yellow socket.,44.042483,67.081032,0.591391
+132,scara,132,train,3,选择红色夹具。,43.643538,-19.551344,1.744029
+132,scara,132,train,2,选择绿色夹具。,-30.368197,-21.136974,0.109047
+132,scara,132,train,0,选择蓝色夹具。,-31.658701,63.061931,-0.095953
+132,scara,132,train,1,选择黄色夹具。,40.729215,65.063722,0.570421
+133,scara,133,train,3,Place the part in the red socket.,45.736072,-18.710566,-1.354481
+133,scara,133,train,2,Place the part in the green socket.,-26.802563,-15.688536,-2.041501
+133,scara,133,train,0,Place the part in the blue socket.,-25.32413,68.203449,-1.275324
+133,scara,133,train,1,Place the part in the yellow socket.,48.027368,65.273765,-2.292028
+134,scara,134,train,3,选择红色夹具。,42.681206,-14.683996,0.887652
+134,scara,134,train,2,选择绿色夹具。,-31.380023,-18.110561,0.557948
+134,scara,134,train,0,选择蓝色夹具。,-32.986292,67.088798,0.782379
+134,scara,134,train,1,选择黄色夹具。,39.622832,69.158025,1.292398
+135,scara,135,train,3,Place the part in the red socket.,43.868188,-17.482475,-1.953278
+135,scara,135,train,2,Place the part in the green socket.,-28.952829,-14.909996,-1.97828
+135,scara,135,train,0,Place the part in the blue socket.,-27.416895,68.41749,-2.044395
+135,scara,135,train,1,Place the part in the yellow socket.,45.404017,67.575422,-1.522935
+136,scara,136,train,3,选择红色夹具。,44.647793,-22.192656,0.174807
+136,scara,136,train,2,选择绿色夹具。,-28.808899,-19.424998,-1.976134
+136,scara,136,train,0,选择蓝色夹具。,-26.49665,64.322351,-1.033763
+136,scara,136,train,1,选择黄色夹具。,46.199299,61.988291,0.189333
+137,scara,137,train,3,Place the part in the red socket.,44.014656,-16.386817,2.994923
+137,scara,137,train,2,Place the part in the green socket.,-28.010943,-19.027071,1.081831
+137,scara,137,train,0,Place the part in the blue socket.,-31.357638,64.633845,1.310636
+137,scara,137,train,1,Place the part in the yellow socket.,42.336821,67.57883,2.861533
+138,scara,138,train,3,选择红色夹具。,47.500595,-17.795034,1.27716
+138,scara,138,train,2,选择绿色夹具。,-26.111698,-19.143266,-0.450595
+138,scara,138,train,0,选择蓝色夹具。,-26.764357,65.479201,1.268823
+138,scara,138,train,1,选择黄色夹具。,46.476957,65.728361,1.963493
+139,scara,139,train,3,Place the part in the red socket.,44.823219,-13.727004,0.021617
+139,scara,139,train,2,Place the part in the green socket.,-28.474879,-14.785832,0.460503
+139,scara,139,train,0,Place the part in the blue socket.,-30.110305,69.056438,-0.635266
+139,scara,139,train,1,Place the part in the yellow socket.,43.916636,69.517948,0.683051
+140,scara,140,train,1,Place the part in the red socket.,44.619622,63.227945,-1.737226
+140,scara,140,train,3,Place the part in the green socket.,43.232292,-21.326094,0.758373
+140,scara,140,train,2,Place the part in the blue socket.,-29.11486,-20.312953,0.96342
+140,scara,140,train,0,Place the part in the yellow socket.,-28.41266,62.787097,-1.003975
+141,scara,141,train,1,选择红色夹具。,40.789307,68.280185,1.710829
+141,scara,141,train,3,选择绿色夹具。,41.956208,-15.57072,-0.610658
+141,scara,141,train,2,选择蓝色夹具。,-30.936692,-17.066498,-0.022392
+141,scara,141,train,0,选择黄色夹具。,-31.496957,66.923175,2.142801
+142,scara,142,train,1,Place the part in the red socket.,44.010835,67.500941,-0.338623
+142,scara,142,train,3,Place the part in the green socket.,43.367963,-16.978932,0.228086
+142,scara,142,train,2,Place the part in the blue socket.,-29.994705,-16.018579,-1.199264
+142,scara,142,train,0,Place the part in the yellow socket.,-29.275104,68.064326,-0.186381
+143,scara,143,train,1,选择红色夹具。,45.261688,66.964007,2.555875
+143,scara,143,train,3,选择绿色夹具。,50.371629,-15.801916,1.993112
+143,scara,143,train,2,选择蓝色夹具。,-22.869373,-20.926652,3.504177
+143,scara,143,train,0,选择黄色夹具。,-27.552058,64.204559,2.626496
+144,scara,144,train,1,Place the part in the red socket.,43.340753,71.862732,3.737398
+144,scara,144,train,3,Place the part in the green socket.,48.466849,-11.055607,3.294936
+144,scara,144,train,2,Place the part in the blue socket.,-24.280229,-15.956686,3.880495
+144,scara,144,train,0,Place the part in the yellow socket.,-30.334897,67.108805,3.547265
+145,scara,145,train,1,选择红色夹具。,48.620367,66.667718,-1.328312
+145,scara,145,train,3,选择绿色夹具。,46.349704,-17.429282,-1.045586
+145,scara,145,train,2,选择蓝色夹具。,-26.905057,-15.40723,-0.786089
+145,scara,145,train,0,选择黄色夹具。,-24.04356,68.892532,-0.493078
+146,scara,146,train,1,Place the part in the red socket.,45.696351,66.069846,0.604214
+146,scara,146,train,3,Place the part in the green socket.,46.85918,-17.977233,0.754779
+146,scara,146,train,2,Place the part in the blue socket.,-25.203083,-20.012852,2.012785
+146,scara,146,train,0,Place the part in the yellow socket.,-28.029699,63.886274,0.22237
+147,scara,147,train,1,选择红色夹具。,44.881794,64.435033,-1.367358
+147,scara,147,train,3,选择绿色夹具。,42.002422,-19.550375,-1.239259
+147,scara,147,train,2,选择蓝色夹具。,-30.335215,-17.044944,-0.823583
+147,scara,147,train,0,选择黄色夹具。,-27.839099,67.205306,-1.226389
+148,scara,148,train,1,Place the part in the red socket.,39.153695,70.479921,5.15874
+148,scara,148,train,3,Place the part in the green socket.,47.056498,-13.644761,5.128723
+148,scara,148,train,2,Place the part in the blue socket.,-25.575715,-18.856869,5.9092
+148,scara,148,train,0,Place the part in the yellow socket.,-33.290186,64.842249,5.080658
+149,scara,149,train,1,选择红色夹具。,38.778782,69.379609,3.500839
+149,scara,149,train,3,选择绿色夹具。,43.667767,-14.241814,3.503269
+149,scara,149,train,2,选择蓝色夹具。,-29.281542,-17.585219,1.707089
+149,scara,149,train,0,选择黄色夹具。,-33.270319,65.982687,3.714789
+150,scara,150,train,1,Place the part in the red socket.,45.780531,61.234836,-3.218104
+150,scara,150,train,3,Place the part in the green socket.,42.185548,-22.01818,-2.564822
+150,scara,150,train,2,Place the part in the blue socket.,-30.445941,-20.318024,-1.0883
+150,scara,150,train,0,Place the part in the yellow socket.,-28.327185,64.754038,-1.228976
+151,scara,151,train,1,选择红色夹具。,40.70993,66.108841,2.926621
+151,scara,151,train,3,选择绿色夹具。,44.005481,-18.360752,2.696794
+151,scara,151,train,2,选择蓝色夹具。,-28.091222,-20.417228,1.728305
+151,scara,151,train,0,选择黄色夹具。,-30.831257,63.192304,2.768787
+152,scara,152,train,1,Place the part in the red socket.,42.631749,64.937169,2.011251
+152,scara,152,train,3,Place the part in the green socket.,44.292288,-19.28778,1.620993
+152,scara,152,train,2,Place the part in the blue socket.,-28.722967,-20.727117,1.041704
+152,scara,152,train,0,Place the part in the yellow socket.,-30.262998,64.508534,0.693774
+153,scara,153,train,1,选择红色夹具。,40.930951,68.839708,2.519346
+153,scara,153,train,3,选择绿色夹具。,43.508526,-14.952475,1.023107
+153,scara,153,train,2,选择蓝色夹具。,-29.268892,-18.24916,1.437267
+153,scara,153,train,0,选择黄色夹具。,-33.071353,66.488315,0.885467
+154,scara,154,train,1,Place the part in the red socket.,38.828438,65.02101,2.116749
+154,scara,154,train,3,Place the part in the green socket.,41.746654,-18.309136,2.069961
+154,scara,154,train,2,Place the part in the blue socket.,-31.043118,-19.876403,2.734788
+154,scara,154,train,0,Place the part in the yellow socket.,-33.031493,63.431919,0.419247
+155,scara,155,train,1,选择红色夹具。,47.118624,65.394475,-4.250286
+155,scara,155,train,3,选择绿色夹具。,42.353587,-18.397074,-4.499615
+155,scara,155,train,2,选择蓝色夹具。,-30.350109,-14.662095,-3.385082
+155,scara,155,train,0,选择黄色夹具。,-26.806683,68.397958,-3.870861
+156,scara,156,train,1,Place the part in the red socket.,50.097907,63.120717,-3.47431
+156,scara,156,train,3,Place the part in the green socket.,44.677273,-19.545645,-4.159933
+156,scara,156,train,2,Place the part in the blue socket.,-27.76248,-15.241323,-4.881607
+156,scara,156,train,0,Place the part in the yellow socket.,-21.886252,68.341808,-2.928998
+157,scara,157,train,1,选择红色夹具。,48.932762,62.124034,-4.346428
+157,scara,157,train,3,选择绿色夹具。,43.965471,-20.747016,-2.405732
+157,scara,157,train,2,选择蓝色夹具。,-28.680688,-16.118195,-3.818606
+157,scara,157,train,0,选择黄色夹具。,-23.316608,66.716432,-4.790178
+158,scara,158,train,1,Place the part in the red socket.,44.116211,67.839618,-0.625422
+158,scara,158,train,3,Place the part in the green socket.,42.741365,-15.537202,-1.393644
+158,scara,158,train,2,Place the part in the blue socket.,-29.884306,-14.669234,-1.802847
+158,scara,158,train,0,Place the part in the yellow socket.,-28.427424,68.465164,-1.782916
+159,scara,159,train,1,选择红色夹具。,48.675824,63.976923,-4.03196
+159,scara,159,train,3,选择绿色夹具。,41.593246,-20.254745,-5.155672
+159,scara,159,train,2,选择蓝色夹具。,-30.130566,-14.339392,-5.983127
+159,scara,159,train,0,选择黄色夹具。,-23.987734,69.404603,-6.166514
+160,scara,160,train,0,Place the part in the red socket.,-28.030463,63.627701,3.619392
+160,scara,160,train,2,Place the part in the green socket.,-22.207016,-20.029968,4.831712
+160,scara,160,train,1,Place the part in the blue socket.,45.167198,68.471974,2.916477
+160,scara,160,train,3,Place the part in the yellow socket.,49.996205,-16.334885,5.041745
+161,scara,161,train,0,选择红色夹具。,-30.94348,64.973321,1.18193
+161,scara,161,train,2,选择绿色夹具。,-28.188987,-17.887562,2.809721
+161,scara,161,train,1,选择蓝色夹具。,41.517992,67.652261,1.443065
+161,scara,161,train,3,选择黄色夹具。,44.725475,-16.930758,2.720795
+162,scara,162,train,0,Place the part in the red socket.,-31.230315,67.193597,0.412434
+162,scara,162,train,2,Place the part in the green socket.,-29.732974,-16.991868,-0.042202
+162,scara,162,train,1,Place the part in the blue socket.,42.90831,67.242968,-0.352358
+162,scara,162,train,3,Place the part in the yellow socket.,43.785467,-15.406079,2.068311
+163,scara,163,train,0,选择红色夹具。,-25.462921,65.659429,-3.070887
+163,scara,163,train,2,选择绿色夹具。,-30.483031,-17.536709,-2.461898
+163,scara,163,train,1,选择蓝色夹具。,46.910825,62.520153,-1.644777
+163,scara,163,train,3,选择黄色夹具。,42.728567,-22.531891,-3.555552
+164,scara,164,train,0,Place the part in the red socket.,-33.701003,63.384182,6.368732
+164,scara,164,train,2,Place the part in the green socket.,-26.940626,-20.261135,3.500528
+164,scara,164,train,1,Place the part in the blue socket.,38.750629,69.771278,5.05295
+164,scara,164,train,3,Place the part in the yellow socket.,46.272832,-12.848106,3.720448
+165,scara,165,train,0,选择红色夹具。,-28.641952,67.42759,-3.209173
+165,scara,165,train,2,选择绿色夹具。,-30.604777,-16.003117,-2.180165
+165,scara,165,train,1,选择蓝色夹具。,44.096308,64.96374,-1.76202
+165,scara,165,train,3,选择黄色夹具。,41.883369,-18.807354,-2.101307
+166,scara,166,train,0,Place the part in the red socket.,-30.202969,67.416029,2.409542
+166,scara,166,train,2,Place the part in the green socket.,-27.296763,-16.963531,1.727521
+166,scara,166,train,1,Place the part in the blue socket.,42.223532,69.724955,1.018854
+166,scara,166,train,3,Place the part in the yellow socket.,45.482337,-13.16553,2.694003
+167,scara,167,train,0,选择红色夹具。,-33.592903,64.343357,5.790825
+167,scara,167,train,2,选择绿色夹具。,-27.164027,-18.906209,3.114757
+167,scara,167,train,1,选择蓝色夹具。,38.263124,70.747145,3.241931
+167,scara,167,train,3,选择黄色夹具。,44.797713,-12.999175,3.948439
+168,scara,168,train,0,Place the part in the red socket.,-28.838964,68.199544,-1.579721
+168,scara,168,train,2,Place the part in the green socket.,-29.972372,-16.380315,-0.518511
+168,scara,168,train,1,Place the part in the blue socket.,44.043755,67.341498,0.555061
+168,scara,168,train,3,Place the part in the yellow socket.,42.993334,-16.779115,-1.825019
+169,scara,169,train,0,选择红色夹具。,-30.846013,66.210554,0.196957
+169,scara,169,train,2,选择绿色夹具。,-29.784207,-17.718347,-0.324164
+169,scara,169,train,1,选择蓝色夹具。,42.278364,67.111739,1.927406
+169,scara,169,train,3,选择黄色夹具。,43.41209,-16.891371,0.439525
+170,scara,170,train,0,Place the part in the red socket.,-31.055797,62.809574,3.228675
+170,scara,170,train,2,Place the part in the green socket.,-26.087852,-20.455716,3.35911
+170,scara,170,train,1,Place the part in the blue socket.,42.17807,67.084069,2.724136
+170,scara,170,train,3,Place the part in the yellow socket.,46.897432,-16.295888,1.841059
+171,scara,171,train,0,选择红色夹具。,-27.850037,69.835875,0.929403
+171,scara,171,train,2,选择绿色夹具。,-25.549521,-14.469887,2.20332
+171,scara,171,train,1,选择蓝色夹具。,45.79838,71.840504,0.333917
+171,scara,171,train,3,选择黄色夹具。,47.439631,-12.444373,1.303316
+172,scara,172,train,0,Place the part in the red socket.,-25.408383,69.946791,-1.464552
+172,scara,172,train,2,Place the part in the green socket.,-26.094858,-13.569707,0.119445
+172,scara,172,train,1,Place the part in the blue socket.,47.373865,69.870034,0.04453
+172,scara,172,train,3,Place the part in the yellow socket.,47.464456,-14.514487,0.509482
+173,scara,173,train,0,选择红色夹具。,-27.656829,65.236561,-1.7167
+173,scara,173,train,2,选择绿色夹具。,-28.825563,-18.806908,-1.664038
+173,scara,173,train,1,选择蓝色夹具。,46.38477,63.534821,-2.461007
+173,scara,173,train,3,选择黄色夹具。,44.525118,-20.204502,-2.70243
+174,scara,174,train,0,Place the part in the red socket.,-29.666422,66.837303,1.128112
+174,scara,174,train,2,Place the part in the green socket.,-26.872838,-15.998772,1.033585
+174,scara,174,train,1,Place the part in the blue socket.,42.521377,69.476007,1.592083
+174,scara,174,train,3,Place the part in the yellow socket.,45.40755,-14.585423,3.334686
+175,scara,175,train,0,选择红色夹具。,-23.361123,69.26178,-3.844941
+175,scara,175,train,2,选择绿色夹具。,-28.749523,-14.252265,-2.226708
+175,scara,175,train,1,选择蓝色夹具。,48.455282,64.139118,-2.542862
+175,scara,175,train,3,选择黄色夹具。,43.084394,-19.849358,-2.950513
+176,scara,176,train,0,Place the part in the red socket.,-33.800629,65.746487,4.422598
+176,scara,176,train,2,Place the part in the green socket.,-26.459421,-16.952072,3.418605
+176,scara,176,train,1,Place the part in the blue socket.,40.435398,71.659963,2.744178
+176,scara,176,train,3,Place the part in the yellow socket.,45.401814,-13.001877,3.755139
+177,scara,177,train,0,选择红色夹具。,-34.759406,63.311851,3.349919
+177,scara,177,train,2,选择绿色夹具。,-29.509055,-20.690098,4.170585
+177,scara,177,train,1,选择蓝色夹具。,37.927971,67.833548,3.041969
+177,scara,177,train,3,选择黄色夹具。,43.686027,-16.162216,2.197547
+178,scara,178,train,0,Place the part in the red socket.,-27.414275,69.725819,1.262594
+178,scara,178,train,2,Place the part in the green socket.,-26.025497,-14.491731,-0.986985
+178,scara,178,train,1,Place the part in the blue socket.,45.556235,70.365813,1.839654
+178,scara,178,train,3,Place the part in the yellow socket.,47.249414,-14.680075,1.420178
+179,scara,179,train,0,选择红色夹具。,-25.497875,68.63654,-0.528698
+179,scara,179,train,2,选择绿色夹具。,-27.120589,-15.688975,-1.710822
+179,scara,179,train,1,选择蓝色夹具。,47.647556,67.000774,-0.168842
+179,scara,179,train,3,选择黄色夹具。,46.500974,-16.82877,-0.172989
+180,scara,180,train,3,选择红色夹具。,45.901834,-17.508,-1.752064
+180,scara,180,train,0,选择绿色夹具。,-26.556197,67.359896,-1.638943
+180,scara,180,train,2,选择蓝色夹具。,-28.458643,-15.998568,-0.527256
+180,scara,180,train,1,选择黄色夹具。,46.537448,66.935995,1.010094
+181,scara,181,train,3,Place the part in the red socket.,44.949206,-16.088075,-0.087053
+181,scara,181,train,0,Place the part in the green socket.,-28.342229,69.177024,-0.144162
+181,scara,181,train,2,Place the part in the blue socket.,-29.089188,-14.04031,-0.860407
+181,scara,181,train,1,Place the part in the yellow socket.,44.85289,69.178604,-0.841817
+182,scara,182,train,3,选择红色夹具。,43.004813,-22.479748,-5.320872
+182,scara,182,train,0,选择绿色夹具。,-22.598938,66.725028,-5.228573
+182,scara,182,train,2,选择蓝色夹具。,-28.826271,-17.085722,-5.384886
+182,scara,182,train,1,选择黄色夹具。,49.510872,61.335152,-3.408172
+183,scara,183,train,3,Place the part in the red socket.,49.092629,-14.841741,5.978456
+183,scara,183,train,0,Place the part in the green socket.,-30.689235,62.076549,4.209927
+183,scara,183,train,2,Place the part in the blue socket.,-22.753218,-21.400836,4.811039
+183,scara,183,train,1,Place the part in the yellow socket.,43.052194,68.148948,3.212972
+184,scara,184,train,3,选择红色夹具。,48.918258,-15.443356,2.338919
+184,scara,184,train,0,选择绿色夹具。,-27.31897,65.696929,3.418721
+184,scara,184,train,2,选择蓝色夹具。,-24.145005,-17.689329,0.868824
+184,scara,184,train,1,选择黄色夹具。,46.196198,68.65315,2.516874
+185,scara,185,train,3,Place the part in the red socket.,43.779766,-15.881328,1.549255
+185,scara,185,train,0,Place the part in the green socket.,-31.762034,67.14054,0.872284
+185,scara,185,train,2,Place the part in the blue socket.,-29.645722,-16.49923,0.543635
+185,scara,185,train,1,Place the part in the yellow socket.,41.276321,67.72983,2.051674
+186,scara,186,train,3,选择红色夹具。,44.899868,-18.571379,1.985187
+186,scara,186,train,0,选择绿色夹具。,-31.971792,62.190579,3.452524
+186,scara,186,train,2,选择蓝色夹具。,-28.158862,-20.88039,1.980535
+186,scara,186,train,1,选择黄色夹具。,40.671662,65.820522,1.768361
+187,scara,187,train,3,Place the part in the red socket.,41.899165,-19.306115,0.926145
+187,scara,187,train,0,Place the part in the green socket.,-33.431107,61.972292,1.807657
+187,scara,187,train,2,Place the part in the blue socket.,-30.365948,-21.59147,2.3513
+187,scara,187,train,1,Place the part in the yellow socket.,38.94868,63.996768,2.233084
+188,scara,188,train,3,选择红色夹具。,44.670409,-13.737622,4.294495
+188,scara,188,train,0,选择绿色夹具。,-34.3236,66.402429,4.330862
+188,scara,188,train,2,选择蓝色夹具。,-28.965405,-17.571178,2.732315
+188,scara,188,train,1,选择黄色夹具。,38.696438,69.82544,4.585275
+189,scara,189,train,3,Place the part in the red socket.,49.291976,-16.831906,1.186142
+189,scara,189,train,0,Place the part in the green socket.,-26.339046,65.308808,0.835003
+189,scara,189,train,2,Place the part in the blue socket.,-24.070991,-17.401331,1.809419
+189,scara,189,train,1,Place the part in the yellow socket.,46.729838,67.549474,2.57627
+190,scara,190,train,3,选择红色夹具。,43.650081,-22.12983,-4.74193
+190,scara,190,train,0,选择绿色夹具。,-23.819078,66.783506,-5.015564
+190,scara,190,train,2,选择蓝色夹具。,-29.941461,-16.942276,-5.287053
+190,scara,190,train,1,选择黄色夹具。,49.141232,61.494176,-3.304248
+191,scara,191,train,3,Place the part in the red socket.,45.502399,-14.909986,3.704306
+191,scara,191,train,0,Place the part in the green socket.,-32.299369,63.894667,4.961457
+191,scara,191,train,2,Place the part in the blue socket.,-27.933026,-19.665442,2.900917
+191,scara,191,train,1,Place the part in the yellow socket.,40.450944,68.947147,3.016663
+192,scara,192,train,3,选择红色夹具。,48.673424,-14.401631,3.310666
+192,scara,192,train,0,选择绿色夹具。,-29.873388,64.742975,3.371843
+192,scara,192,train,2,选择蓝色夹具。,-24.900812,-19.12383,4.550373
+192,scara,192,train,1,选择黄色夹具。,43.900075,68.345162,3.18432
+193,scara,193,train,3,Place the part in the red socket.,42.524481,-16.794987,0.852357
+193,scara,193,train,0,Place the part in the green socket.,-31.947827,66.271505,0.927062
+193,scara,193,train,2,Place the part in the blue socket.,-30.488777,-17.685746,2.640207
+193,scara,193,train,1,Place the part in the yellow socket.,40.242582,68.386901,0.36246
+194,scara,194,train,3,选择红色夹具。,44.582537,-22.06654,-4.240077
+194,scara,194,train,0,选择绿色夹具。,-22.694901,65.602491,-2.502704
+194,scara,194,train,2,选择蓝色夹具。,-28.014165,-18.97536,-2.485937
+194,scara,194,train,1,选择黄色夹具。,49.53686,61.134932,-3.538309
+195,scara,195,train,3,Place the part in the red socket.,46.04567,-14.734632,4.199526
+195,scara,195,train,0,Place the part in the green socket.,-33.26109,63.638041,5.626529
+195,scara,195,train,2,Place the part in the blue socket.,-26.221722,-20.895073,3.34672
+195,scara,195,train,1,Place the part in the yellow socket.,39.886663,68.369941,3.22279
+196,scara,196,train,3,选择红色夹具。,47.131129,-16.758021,-0.177856
+196,scara,196,train,0,选择绿色夹具。,-26.609689,65.812357,-0.117927
+196,scara,196,train,2,选择蓝色夹具。,-25.932852,-18.820187,1.699501
+196,scara,196,train,1,选择黄色夹具。,46.504323,67.457366,0.444371
+197,scara,197,train,3,Place the part in the red socket.,49.293877,-18.259232,4.405313
+197,scara,197,train,0,Place the part in the green socket.,-28.918926,60.641242,2.408329
+197,scara,197,train,2,Place the part in the blue socket.,-22.919325,-21.926399,4.816174
+197,scara,197,train,1,Place the part in the yellow socket.,44.391372,65.579643,4.613073
+198,scara,198,train,3,选择红色夹具。,47.706352,-18.946546,3.341859
+198,scara,198,train,0,选择绿色夹具。,-28.416887,61.932342,1.124732
+198,scara,198,train,2,选择蓝色夹具。,-24.870385,-22.162458,2.411479
+198,scara,198,train,1,选择黄色夹具。,44.524397,65.63131,2.580296
+199,scara,199,train,3,Place the part in the red socket.,45.970502,-14.720293,2.614374
+199,scara,199,train,0,Place the part in the green socket.,-28.76685,67.220715,2.435848
+199,scara,199,train,2,Place the part in the blue socket.,-27.092636,-17.016224,1.453861
+199,scara,199,train,1,Place the part in the yellow socket.,42.995943,69.174154,1.48243
+200,scara,200,train,1,Place the part in the red socket.,49.071271,64.119033,-3.574462
+200,scara,200,train,3,Place the part in the green socket.,42.917889,-21.116407,-3.04331
+200,scara,200,train,0,Place the part in the blue socket.,-23.273923,69.057557,-2.769377
+200,scara,200,train,2,Place the part in the yellow socket.,-30.144652,-14.581343,-5.676416
+201,scara,201,train,1,选择红色夹具。,45.110162,70.236995,-0.041101
+201,scara,201,train,3,选择绿色夹具。,44.465933,-14.945203,-0.051374
+201,scara,201,train,0,选择蓝色夹具。,-27.397564,69.580494,1.627888
+201,scara,201,train,2,选择黄色夹具。,-28.312094,-13.975837,0.097006
+202,scara,202,train,1,Place the part in the red socket.,44.426325,66.0969,0.838316
+202,scara,202,train,3,Place the part in the green socket.,46.526374,-18.014307,0.728684
+202,scara,202,train,0,Place the part in the blue socket.,-29.08965,64.190218,0.177875
+202,scara,202,train,2,Place the part in the yellow socket.,-26.396245,-18.801039,2.311999
+203,scara,203,train,1,选择红色夹具。,41.88792,65.851879,2.37145
+203,scara,203,train,3,选择绿色夹具。,42.869034,-17.404969,1.481164
+203,scara,203,train,0,选择蓝色夹具。,-31.123685,65.254045,2.011685
+203,scara,203,train,2,选择黄色夹具。,-30.40824,-19.918182,0.440975
+204,scara,204,train,1,Place the part in the red socket.,42.460845,66.061396,-0.630646
+204,scara,204,train,3,Place the part in the green socket.,43.660966,-17.167301,2.117133
+204,scara,204,train,0,Place the part in the blue socket.,-30.727548,66.12268,-0.523658
+204,scara,204,train,2,Place the part in the yellow socket.,-28.5687,-18.205069,1.363141
+205,scara,205,train,1,选择红色夹具。,48.298459,67.965553,-1.073467
+205,scara,205,train,3,选择绿色夹具。,47.428169,-16.960942,-0.271186
+205,scara,205,train,0,选择蓝色夹具。,-24.637543,67.897195,-0.714549
+205,scara,205,train,2,选择黄色夹具。,-25.820298,-15.894988,-1.84707
+206,scara,206,train,1,Place the part in the red socket.,43.900766,63.747401,-2.922584
+206,scara,206,train,3,Place the part in the green socket.,41.360243,-20.03319,-2.559216
+206,scara,206,train,0,Place the part in the blue socket.,-28.512032,65.855557,-1.446183
+206,scara,206,train,2,Place the part in the yellow socket.,-31.37441,-17.977071,-0.242858
+207,scara,207,train,1,选择红色夹具。,48.926426,65.262117,-1.672857
+207,scara,207,train,3,选择绿色夹具。,44.631756,-17.501155,-2.711541
+207,scara,207,train,0,选择蓝色夹具。,-23.883902,69.596447,-1.433467
+207,scara,207,train,2,选择黄色夹具。,-27.882199,-14.007611,-1.085654
+208,scara,208,train,1,Place the part in the red socket.,40.474531,68.071193,4.300688
+208,scara,208,train,3,Place the part in the green socket.,46.3804,-15.977756,2.719666
+208,scara,208,train,0,Place the part in the blue socket.,-31.714374,64.049222,2.405934
+208,scara,208,train,2,Place the part in the yellow socket.,-27.110795,-20.654429,4.800262
+209,scara,209,train,1,选择红色夹具。,40.957557,64.94796,0.801854
+209,scara,209,train,3,选择绿色夹具。,43.223504,-18.768051,2.373813
+209,scara,209,train,0,选择蓝色夹具。,-31.627406,63.300653,3.225046
+209,scara,209,train,2,选择黄色夹具。,-29.369132,-21.376062,1.602346
+210,scara,210,train,1,Place the part in the red socket.,41.387251,68.254522,2.986377
+210,scara,210,train,3,Place the part in the green socket.,44.34279,-15.881147,1.492887
+210,scara,210,train,0,Place the part in the blue socket.,-32.277331,63.95766,3.154676
+210,scara,210,train,2,Place the part in the yellow socket.,-27.30524,-20.350386,1.597476
+211,scara,211,train,1,选择红色夹具。,48.68766,61.732741,-2.326444
+211,scara,211,train,3,选择绿色夹具。,44.018471,-21.468602,-3.479338
+211,scara,211,train,0,选择蓝色夹具。,-24.373319,66.593816,-2.654156
+211,scara,211,train,2,选择黄色夹具。,-28.414259,-18.159407,-3.126112
+212,scara,212,train,1,Place the part in the red socket.,44.110727,69.852693,4.472078
+212,scara,212,train,3,Place the part in the green socket.,50.927395,-14.04919,3.239168
+212,scara,212,train,0,Place the part in the blue socket.,-28.404267,63.447717,3.69711
+212,scara,212,train,2,Place the part in the yellow socket.,-21.518875,-20.517263,3.386052
+213,scara,213,train,1,选择红色夹具。,43.578422,63.679794,0.305249
+213,scara,213,train,3,选择绿色夹具。,44.333377,-19.892656,-0.50032
+213,scara,213,train,0,选择蓝色夹具。,-29.419959,62.940426,0.612245
+213,scara,213,train,2,选择黄色夹具。,-28.230468,-21.096167,1.938288
+214,scara,214,train,1,Place the part in the red socket.,40.317648,70.051449,2.873912
+214,scara,214,train,3,Place the part in the green socket.,47.078217,-12.980346,2.908495
+214,scara,214,train,0,Place the part in the blue socket.,-32.040236,65.252591,5.456968
+214,scara,214,train,2,Place the part in the yellow socket.,-26.288757,-19.419792,3.61814
+215,scara,215,train,1,选择红色夹具。,47.609129,66.467098,0.468825
+215,scara,215,train,3,选择绿色夹具。,46.981336,-17.913954,0.194584
+215,scara,215,train,0,选择蓝色夹具。,-24.968239,67.045847,0.543773
+215,scara,215,train,2,选择黄色夹具。,-25.849737,-16.52829,-1.187877
+216,scara,216,train,1,Place the part in the red socket.,47.017833,62.412989,-1.622894
+216,scara,216,train,3,Place the part in the green socket.,46.514913,-20.455521,-1.815667
+216,scara,216,train,0,Place the part in the blue socket.,-25.378691,64.305683,-2.132506
+216,scara,216,train,2,Place the part in the yellow socket.,-26.139955,-19.338947,-0.339526
+217,scara,217,train,1,选择红色夹具。,45.381914,67.564875,2.625792
+217,scara,217,train,3,选择绿色夹具。,48.694021,-16.602949,3.444002
+217,scara,217,train,0,选择蓝色夹具。,-28.464324,64.118497,3.555861
+217,scara,217,train,2,选择黄色夹具。,-25.528322,-19.053951,0.622522
+218,scara,218,train,1,Place the part in the red socket.,41.052605,71.432953,4.998245
+218,scara,218,train,3,Place the part in the green socket.,47.696502,-12.479768,3.183933
+218,scara,218,train,0,Place the part in the blue socket.,-32.962402,65.829091,5.387764
+218,scara,218,train,2,Place the part in the yellow socket.,-25.533507,-17.148184,3.927381
+219,scara,219,train,1,选择红色夹具。,45.997348,65.41697,-1.918594
+219,scara,219,train,3,选择绿色夹具。,41.981259,-18.946147,-3.198136
+219,scara,219,train,0,选择蓝色夹具。,-26.414122,69.523993,-1.725683
+219,scara,219,train,2,选择黄色夹具。,-31.105725,-15.126568,-3.430506
+220,scara,220,train,2,选择红色夹具。,-29.183174,-15.577286,-4.344471
+220,scara,220,train,1,选择绿色夹具。,50.681767,61.367643,-3.326767
+220,scara,220,train,3,选择蓝色夹具。,42.888741,-22.629367,-5.662502
+220,scara,220,train,0,选择黄色夹具。,-22.045508,67.372712,-4.624804
+221,scara,221,train,2,Place the part in the red socket.,-27.571117,-16.230948,1.458767
+221,scara,221,train,1,Place the part in the green socket.,45.253153,68.726776,-1.005512
+221,scara,221,train,3,Place the part in the blue socket.,44.614355,-14.992526,-0.327301
+221,scara,221,train,0,Place the part in the yellow socket.,-27.546999,68.334512,-1.315839
+222,scara,222,train,2,选择红色夹具。,-29.75086,-19.193213,-0.766828
+222,scara,222,train,1,选择绿色夹具。,43.851433,64.98514,-1.445157
+222,scara,222,train,3,选择蓝色夹具。,42.469648,-19.632193,-0.10635
+222,scara,222,train,0,选择黄色夹具。,-30.261641,65.30015,-0.998293
+223,scara,223,train,2,Place the part in the red socket.,-26.13986,-21.882979,5.810963
+223,scara,223,train,1,Place the part in the green socket.,39.416103,67.82707,4.683536
+223,scara,223,train,3,Place the part in the blue socket.,46.603935,-16.543962,5.381842
+223,scara,223,train,0,Place the part in the yellow socket.,-34.010539,61.471236,4.7086
+224,scara,224,train,2,选择红色夹具。,-27.559368,-18.876443,-0.048841
+224,scara,224,train,1,选择绿色夹具。,44.145293,66.404799,2.509608
+224,scara,224,train,3,选择蓝色夹具。,46.078293,-17.553516,0.426221
+224,scara,224,train,0,选择黄色夹具。,-29.041027,63.77293,0.580077
+225,scara,225,train,2,Place the part in the red socket.,-24.692719,-17.234179,4.661278
+225,scara,225,train,1,Place the part in the green socket.,40.829079,71.268188,4.467627
+225,scara,225,train,3,Place the part in the blue socket.,47.599889,-11.501907,4.972212
+225,scara,225,train,0,Place the part in the yellow socket.,-31.497233,65.207217,4.805405
+226,scara,226,train,2,选择红色夹具。,-23.681872,-22.285989,6.192524
+226,scara,226,train,1,选择绿色夹具。,42.131291,66.995986,5.785961
+226,scara,226,train,3,选择蓝色夹具。,48.576069,-15.358191,5.881458
+226,scara,226,train,0,选择黄色夹具。,-30.766018,61.956408,4.422024
+227,scara,227,train,2,Place the part in the red socket.,-27.935635,-18.576352,-3.540985
+227,scara,227,train,1,Place the part in the green socket.,49.570522,61.296817,-4.367488
+227,scara,227,train,3,Place the part in the blue socket.,45.289562,-22.60219,-4.520846
+227,scara,227,train,0,Place the part in the yellow socket.,-23.638329,65.053391,-2.172706
+228,scara,228,train,2,选择红色夹具。,-29.34737,-19.419822,1.561937
+228,scara,228,train,1,选择绿色夹具。,39.117435,67.418165,1.673182
+228,scara,228,train,3,选择蓝色夹具。,43.86612,-15.872657,1.695055
+228,scara,228,train,0,选择黄色夹具。,-33.50548,64.509981,3.688992
+229,scara,229,train,2,Place the part in the red socket.,-23.559243,-17.419711,4.381545
+229,scara,229,train,1,Place the part in the green socket.,44.918925,70.671171,2.429914
+229,scara,229,train,3,Place the part in the blue socket.,49.25721,-13.504397,4.342903
+229,scara,229,train,0,Place the part in the yellow socket.,-28.066166,66.531996,2.651704
+230,scara,230,train,2,选择红色夹具。,-31.419352,-18.065832,-2.413161
+230,scara,230,train,1,选择绿色夹具。,44.171412,63.39151,-0.430869
+230,scara,230,train,3,选择蓝色夹具。,41.9725,-21.154227,-2.280672
+230,scara,230,train,0,选择黄色夹具。,-28.869772,65.410428,-2.805723
+231,scara,231,train,2,Place the part in the red socket.,-26.193442,-21.567628,4.737374
+231,scara,231,train,1,Place the part in the green socket.,41.452209,67.734853,4.29838
+231,scara,231,train,3,Place the part in the blue socket.,47.461988,-15.305311,5.487803
+231,scara,231,train,0,Place the part in the yellow socket.,-31.368847,62.453188,4.550452
+232,scara,232,train,2,选择红色夹具。,-22.785532,-20.302759,5.103229
+232,scara,232,train,1,选择绿色夹具。,43.753955,68.625757,4.524399
+232,scara,232,train,3,选择蓝色夹具。,50.075973,-15.437312,3.550226
+232,scara,232,train,0,选择黄色夹具。,-29.263254,64.667476,2.445774
+233,scara,233,train,2,Place the part in the red socket.,-24.209064,-20.138053,5.105461
+233,scara,233,train,1,Place the part in the green socket.,43.136905,67.33278,4.186398
+233,scara,233,train,3,Place the part in the blue socket.,48.36502,-16.611565,4.886411
+233,scara,233,train,0,Place the part in the yellow socket.,-29.273798,63.699852,4.477689
+234,scara,234,train,2,选择红色夹具。,-27.759476,-14.501822,-2.858019
+234,scara,234,train,1,选择绿色夹具。,49.867198,64.325862,-3.477177
+234,scara,234,train,3,选择蓝色夹具。,45.733531,-19.464112,-3.796413
+234,scara,234,train,0,选择黄色夹具。,-22.331993,69.082099,-3.605181
+235,scara,235,train,2,Place the part in the red socket.,-27.195037,-17.12019,3.594592
+235,scara,235,train,1,Place the part in the green socket.,38.837105,71.826964,4.918475
+235,scara,235,train,3,Place the part in the blue socket.,46.106797,-11.451091,4.874758
+235,scara,235,train,0,Place the part in the yellow socket.,-34.079294,67.209753,5.27964
+236,scara,236,train,2,选择红色夹具。,-31.13453,-15.108973,-1.275579
+236,scara,236,train,1,选择绿色夹具。,44.360283,68.178381,-1.91623
+236,scara,236,train,3,选择蓝色夹具。,42.808426,-16.270483,0.280682
+236,scara,236,train,0,选择黄色夹具。,-29.507247,69.6714,0.340899
+237,scara,237,train,2,Place the part in the red socket.,-25.871266,-14.50262,-0.379406
+237,scara,237,train,1,Place the part in the green socket.,48.588492,67.842905,-2.582866
+237,scara,237,train,3,Place the part in the blue socket.,46.902822,-15.186752,-1.422722
+237,scara,237,train,0,Place the part in the yellow socket.,-25.216745,68.914471,0.051365
+238,scara,238,train,2,选择红色夹具。,-28.336276,-16.19239,0.394461
+238,scara,238,train,1,选择绿色夹具。,42.431393,68.210868,1.225191
+238,scara,238,train,3,选择蓝色夹具。,43.678572,-14.920321,0.723466
+238,scara,238,train,0,选择黄色夹具。,-29.585968,67.483358,1.514989
+239,scara,239,train,2,Place the part in the red socket.,-25.528563,-17.653578,-0.934805
+239,scara,239,train,1,Place the part in the green socket.,48.837872,65.104778,0.41376
+239,scara,239,train,3,Place the part in the blue socket.,47.685259,-17.950776,0.51993
+239,scara,239,train,0,Place the part in the yellow socket.,-25.349209,66.943837,-1.183835
+240,scara,240,train,0,选择红色夹具。,-32.64222,64.868365,4.514655
+240,scara,240,train,3,选择绿色夹具。,45.533744,-14.635376,3.051952
+240,scara,240,train,1,选择蓝色夹具。,39.936472,69.177229,2.214342
+240,scara,240,train,2,选择黄色夹具。,-26.962764,-19.760243,4.897613
+241,scara,241,train,0,Place the part in the red socket.,-31.870151,64.944685,2.59878
+241,scara,241,train,3,Place the part in the green socket.,45.984061,-13.45416,3.209679
+241,scara,241,train,1,Place the part in the blue socket.,39.797361,70.79295,4.334441
+241,scara,241,train,2,Place the part in the yellow socket.,-26.462516,-18.908301,3.475075
+242,scara,242,train,0,选择红色夹具。,-23.242359,66.411505,-2.914305
+242,scara,242,train,3,选择绿色夹具。,45.426314,-22.526057,-3.048395
+242,scara,242,train,1,选择蓝色夹具。,49.576001,61.491124,-3.805706
+242,scara,242,train,2,选择黄色夹具。,-28.265198,-17.775044,-4.28591
+243,scara,243,train,0,Place the part in the red socket.,-31.32564,62.37278,5.810166
+243,scara,243,train,3,Place the part in the green socket.,48.478091,-15.388482,6.086972
+243,scara,243,train,1,Place the part in the blue socket.,41.483072,68.457934,6.117222
+243,scara,243,train,2,Place the part in the yellow socket.,-25.343306,-21.315345,3.853967
+244,scara,244,train,0,选择红色夹具。,-26.937502,66.639416,1.020413
+244,scara,244,train,3,选择绿色夹具。,48.673927,-15.879317,2.199388
+244,scara,244,train,1,选择蓝色夹具。,44.858029,68.17259,2.626285
+244,scara,244,train,2,选择黄色夹具。,-24.355014,-18.532543,0.410216
+245,scara,245,train,0,Place the part in the red socket.,-32.352852,62.738234,1.756345
+245,scara,245,train,3,Place the part in the green socket.,45.025635,-18.024602,3.263671
+245,scara,245,train,1,Place the part in the blue socket.,41.616528,66.118239,1.347275
+245,scara,245,train,2,Place the part in the yellow socket.,-28.290342,-21.145532,1.859021
+246,scara,246,train,0,选择红色夹具。,-34.026088,64.377658,5.720598
+246,scara,246,train,3,选择绿色夹具。,45.392227,-13.428732,3.917086
+246,scara,246,train,1,选择蓝色夹具。,39.234573,70.542831,3.995075
+246,scara,246,train,2,选择黄色夹具。,-26.529578,-19.386398,3.808918
+247,scara,247,train,0,Place the part in the red socket.,-28.428555,65.83306,2.061137
+247,scara,247,train,3,Place the part in the green socket.,50.406928,-13.865862,3.28368
+247,scara,247,train,1,Place the part in the blue socket.,44.496548,71.080783,1.979237
+247,scara,247,train,2,Place the part in the yellow socket.,-22.558144,-17.439883,4.002954
+248,scara,248,train,0,选择红色夹具。,-30.312011,69.974911,1.199367
+248,scara,248,train,3,选择绿色夹具。,41.952354,-14.108125,-1.327533
+248,scara,248,train,1,选择蓝色夹具。,42.65099,69.987579,0.469039
+248,scara,248,train,2,选择黄色夹具。,-29.948106,-14.412214,-0.888674
+249,scara,249,train,0,Place the part in the red socket.,-31.663478,62.690934,4.408126
+249,scara,249,train,3,Place the part in the green socket.,47.007651,-16.325309,5.443817
+249,scara,249,train,1,Place the part in the blue socket.,40.87852,68.304248,3.411192
+249,scara,249,train,2,Place the part in the yellow socket.,-26.092914,-21.201223,5.25983
+250,scara,250,train,0,选择红色夹具。,-27.031619,66.701302,-1.936069
+250,scara,250,train,3,选择绿色夹具。,41.517613,-20.996996,-4.34683
+250,scara,250,train,1,选择蓝色夹具。,46.014,62.272073,-3.011158
+250,scara,250,train,2,选择黄色夹具。,-30.840685,-18.169571,-3.184323
+251,scara,251,train,0,Place the part in the red socket.,-33.979552,67.169149,3.427466
+251,scara,251,train,3,Place the part in the green socket.,43.777499,-13.334413,4.324425
+251,scara,251,train,1,Place the part in the blue socket.,40.146566,70.285127,3.386437
+251,scara,251,train,2,Place the part in the yellow socket.,-29.233059,-17.165204,2.973452
+252,scara,252,train,0,选择红色夹具。,-21.819781,67.232989,-2.68168
+252,scara,252,train,3,选择绿色夹具。,45.682235,-21.844247,-4.077523
+252,scara,252,train,1,选择蓝色夹具。,50.083505,61.771175,-4.605498
+252,scara,252,train,2,选择黄色夹具。,-28.170936,-16.810802,-4.350461
+253,scara,253,train,0,Place the part in the red socket.,-26.498894,63.186831,-0.40575
+253,scara,253,train,3,Place the part in the green socket.,47.382674,-19.184493,1.067986
+253,scara,253,train,1,Place the part in the blue socket.,45.996922,63.668792,0.410506
+253,scara,253,train,2,Place the part in the yellow socket.,-24.70742,-21.214905,1.231758
+254,scara,254,train,0,选择红色夹具。,-33.746614,67.309425,2.327685
+254,scara,254,train,3,选择绿色夹具。,42.020837,-13.958824,2.086222
+254,scara,254,train,1,选择蓝色夹具。,38.639028,71.028287,3.610913
+254,scara,254,train,2,选择黄色夹具。,-30.64037,-15.906363,0.914568
+255,scara,255,train,0,Place the part in the red socket.,-27.267955,66.796296,0.457273
+255,scara,255,train,3,Place the part in the green socket.,44.295,-18.289983,-1.480003
+255,scara,255,train,1,Place the part in the blue socket.,44.53094,66.609421,-1.319394
+255,scara,255,train,2,Place the part in the yellow socket.,-28.816977,-17.681067,-0.509252
+256,scara,256,train,0,选择红色夹具。,-31.943143,64.745168,3.300735
+256,scara,256,train,3,选择绿色夹具。,44.941918,-15.040318,1.505793
+256,scara,256,train,1,选择蓝色夹具。,40.427835,69.188887,3.98
+256,scara,256,train,2,选择黄色夹具。,-27.734551,-18.514404,1.739764
+257,scara,257,train,0,Place the part in the red socket.,-31.740289,62.609542,4.448209
+257,scara,257,train,3,Place the part in the green socket.,46.90224,-15.824119,2.720009
+257,scara,257,train,1,Place the part in the blue socket.,41.339928,68.858979,5.09836
+257,scara,257,train,2,Place the part in the yellow socket.,-26.884445,-19.982054,2.704415
+258,scara,258,train,0,选择红色夹具。,-30.632634,62.397879,4.122768
+258,scara,258,train,3,选择绿色夹具。,48.401115,-17.018363,4.161176
+258,scara,258,train,1,选择蓝色夹具。,42.222922,67.286447,4.660094
+258,scara,258,train,2,选择黄色夹具。,-24.896824,-21.416643,3.693882
+259,scara,259,train,0,Place the part in the red socket.,-25.405404,64.846355,-1.106832
+259,scara,259,train,3,Place the part in the green socket.,46.546711,-20.385785,-1.779384
+259,scara,259,train,1,Place the part in the blue socket.,47.605835,63.929667,-0.816766
+259,scara,259,train,2,Place the part in the yellow socket.,-26.536244,-18.71817,-2.122152
+260,scara,260,train,2,Place the part in the red socket.,-23.98915,-20.592016,5.093172
+260,scara,260,train,0,Place the part in the green socket.,-28.534122,62.125271,3.194164
+260,scara,260,train,3,Place the part in the blue socket.,49.673435,-16.931793,4.774302
+260,scara,260,train,1,Place the part in the yellow socket.,43.636675,67.563444,4.517724
+261,scara,261,train,2,选择红色夹具。,-28.577597,-21.300087,3.84802
+261,scara,261,train,0,选择绿色夹具。,-34.505904,62.523247,2.633939
+261,scara,261,train,3,选择蓝色夹具。,43.416321,-17.742686,2.543341
+261,scara,261,train,1,选择黄色夹具。,39.736375,66.178032,2.689837
+262,scara,262,train,2,Place the part in the red socket.,-30.576763,-19.678943,3.659974
+262,scara,262,train,0,Place the part in the green socket.,-34.089512,63.247293,3.245428
+262,scara,262,train,3,Place the part in the blue socket.,43.222283,-16.315773,3.548174
+262,scara,262,train,1,Place the part in the yellow socket.,38.3815,67.397661,1.642419
+263,scara,263,train,2,选择红色夹具。,-31.177779,-13.537737,-2.702908
+263,scara,263,train,0,选择绿色夹具。,-24.9974,69.980426,-3.311308
+263,scara,263,train,3,选择蓝色夹具。,41.200808,-18.957878,-3.058521
+263,scara,263,train,1,选择黄色夹具。,47.948146,64.155515,-3.790424
+264,scara,264,train,2,Place the part in the red socket.,-29.716788,-15.443668,-0.678414
+264,scara,264,train,0,Place the part in the green socket.,-29.955108,69.329203,-0.048016
+264,scara,264,train,3,Place the part in the blue socket.,42.773339,-15.359637,0.859448
+264,scara,264,train,1,Place the part in the yellow socket.,43.126409,69.040214,-1.353119
+265,scara,265,train,2,选择红色夹具。,-28.753238,-18.333196,1.646716
+265,scara,265,train,0,选择绿色夹具。,-32.634527,66.568761,3.550378
+265,scara,265,train,3,选择蓝色夹具。,45.411947,-14.712876,2.241792
+265,scara,265,train,1,选择黄色夹具。,40.338021,69.630941,2.317068
+266,scara,266,train,2,Place the part in the red socket.,-31.040223,-19.120099,1.173052
+266,scara,266,train,0,Place the part in the green socket.,-34.591875,65.549173,0.946908
+266,scara,266,train,3,Place the part in the blue socket.,42.614832,-15.969002,1.339181
+266,scara,266,train,1,Place the part in the yellow socket.,38.559515,68.22976,2.305418
+267,scara,267,train,2,选择红色夹具。,-27.022984,-15.673055,-2.99643
+267,scara,267,train,0,选择绿色夹具。,-23.375147,67.970083,-4.343569
+267,scara,267,train,3,选择蓝色夹具。,44.531057,-19.661384,-4.210597
+267,scara,267,train,1,选择黄色夹具。,50.216747,64.137285,-1.942723
+268,scara,268,train,2,Place the part in the red socket.,-25.781247,-19.18209,3.273967
+268,scara,268,train,0,Place the part in the green socket.,-32.622745,64.269268,6.138693
+268,scara,268,train,3,Place the part in the blue socket.,48.211026,-13.631487,4.689604
+268,scara,268,train,1,Place the part in the yellow socket.,40.510578,71.110566,3.455699
+269,scara,269,train,2,选择红色夹具。,-26.891694,-20.695994,3.185494
+269,scara,269,train,0,选择绿色夹具。,-30.052042,64.449254,2.580795
+269,scara,269,train,3,选择蓝色夹具。,47.165931,-16.683989,3.703877
+269,scara,269,train,1,选择黄色夹具。,42.832486,66.148713,2.006628
+270,scara,270,train,2,Place the part in the red socket.,-27.116358,-15.425043,-0.011792
+270,scara,270,train,0,Place the part in the green socket.,-26.918827,69.758218,-0.260774
+270,scara,270,train,3,Place the part in the blue socket.,45.636916,-15.775211,-1.862496
+270,scara,270,train,1,Place the part in the yellow socket.,47.000641,68.112695,-0.962558
+271,scara,271,train,2,选择红色夹具。,-30.76065,-20.346868,1.266447
+271,scara,271,train,0,选择绿色夹具。,-32.002666,63.203388,2.013938
+271,scara,271,train,3,选择蓝色夹具。,41.250326,-19.279397,1.249266
+271,scara,271,train,1,选择黄色夹具。,40.795513,64.085339,-0.257906
+272,scara,272,train,2,Place the part in the red socket.,-28.921125,-13.474102,-3.185283
+272,scara,272,train,0,Place the part in the green socket.,-25.495457,69.804781,-1.525452
+272,scara,272,train,3,Place the part in the blue socket.,43.293425,-17.290699,-1.722817
+272,scara,272,train,1,Place the part in the yellow socket.,46.732672,67.909521,-2.420361
+273,scara,273,train,2,选择红色夹具。,-29.720585,-20.340558,5.357554
+273,scara,273,train,0,选择绿色夹具。,-34.193826,62.291303,5.249273
+273,scara,273,train,3,选择蓝色夹具。,43.724096,-15.590585,4.390793
+273,scara,273,train,1,选择黄色夹具。,38.337936,68.640055,4.168178
+274,scara,274,train,2,Place the part in the red socket.,-28.778186,-18.497291,0.966075
+274,scara,274,train,0,Place the part in the green socket.,-28.404626,65.993173,1.339621
+274,scara,274,train,3,Place the part in the blue socket.,43.783536,-18.793317,-0.898832
+274,scara,274,train,1,Place the part in the yellow socket.,45.082319,66.31272,-0.166805
+275,scara,275,train,2,选择红色夹具。,-30.125314,-22.070508,3.432813
+275,scara,275,train,0,选择绿色夹具。,-34.049806,61.998807,1.658832
+275,scara,275,train,3,选择蓝色夹具。,43.226061,-19.725658,3.348326
+275,scara,275,train,1,选择黄色夹具。,39.784615,65.428926,3.509785
+276,scara,276,train,2,Place the part in the red socket.,-26.488049,-19.195561,3.932728
+276,scara,276,train,0,Place the part in the green socket.,-33.520513,64.212628,3.728696
+276,scara,276,train,3,Place the part in the blue socket.,45.104632,-14.394166,3.383264
+276,scara,276,train,1,Place the part in the yellow socket.,39.745139,70.451936,5.783436
+277,scara,277,train,2,选择红色夹具。,-29.393641,-16.121173,1.41252
+277,scara,277,train,0,选择绿色夹具。,-28.892305,67.00781,1.545089
+277,scara,277,train,3,选择蓝色夹具。,43.376705,-16.144658,0.025481
+277,scara,277,train,1,选择黄色夹具。,43.538141,68.14221,-0.828167
+278,scara,278,train,2,Place the part in the red socket.,-30.498564,-15.657411,-2.213252
+278,scara,278,train,0,Place the part in the green socket.,-27.665249,68.55699,-2.75662
+278,scara,278,train,3,Place the part in the blue socket.,43.249983,-18.919423,-2.299321
+278,scara,278,train,1,Place the part in the yellow socket.,45.375762,66.002709,-1.755736
+279,scara,279,train,2,选择红色夹具。,-25.963074,-16.748702,0.912955
+279,scara,279,train,0,选择绿色夹具。,-27.433751,67.268623,0.426228
+279,scara,279,train,3,选择蓝色夹具。,46.424417,-15.878385,-0.284097
+279,scara,279,train,1,选择黄色夹具。,45.85717,67.27045,0.322937
+280,scara,280,train,1,选择红色夹具。,50.128807,62.524136,-4.409399
+280,scara,280,train,2,选择绿色夹具。,-28.573168,-15.898388,-5.156864
+280,scara,280,train,0,选择蓝色夹具。,-22.339686,69.017863,-5.14387
+280,scara,280,train,3,选择黄色夹具。,44.80946,-21.458389,-4.988604
+281,scara,281,train,1,Place the part in the red socket.,47.777639,64.028616,0.613556
+281,scara,281,train,2,Place the part in the green socket.,-25.608277,-20.284282,0.651435
+281,scara,281,train,0,Place the part in the blue socket.,-25.425843,64.002569,-1.207156
+281,scara,281,train,3,Place the part in the yellow socket.,46.648502,-21.019089,-1.303606
+282,scara,282,train,1,选择红色夹具。,38.974067,67.709379,3.011639
+282,scara,282,train,2,选择绿色夹具。,-28.344413,-22.686849,3.085641
+282,scara,282,train,0,选择蓝色夹具。,-34.057993,62.364313,3.674768
+282,scara,282,train,3,选择黄色夹具。,45.366803,-16.383057,4.662986
+283,scara,283,train,1,Place the part in the red socket.,44.628169,68.867803,3.623809
+283,scara,283,train,2,Place the part in the green socket.,-23.391772,-19.739786,4.849768
+283,scara,283,train,0,Place the part in the blue socket.,-29.361916,64.378376,4.36031
+283,scara,283,train,3,Place the part in the yellow socket.,50.111589,-14.739941,4.199164
+284,scara,284,train,1,选择红色夹具。,44.530272,68.303247,1.514309
+284,scara,284,train,2,选择绿色夹具。,-24.455484,-18.654203,2.123141
+284,scara,284,train,0,选择蓝色夹具。,-27.544458,64.926358,2.916732
+284,scara,284,train,3,选择黄色夹具。,49.597317,-15.323031,3.243584
+285,scara,285,train,1,Place the part in the red socket.,47.447554,67.697812,-2.182139
+285,scara,285,train,2,Place the part in the green socket.,-27.790598,-15.194128,-0.584111
+285,scara,285,train,0,Place the part in the blue socket.,-26.209605,68.790646,-1.156584
+285,scara,285,train,3,Place the part in the yellow socket.,44.340731,-16.032083,-0.969362
+286,scara,286,train,1,选择红色夹具。,43.600262,68.701771,-0.723978
+286,scara,286,train,2,选择绿色夹具。,-29.536944,-17.17342,-0.917855
+286,scara,286,train,0,选择蓝色夹具。,-29.363716,67.940215,1.116475
+286,scara,286,train,3,选择黄色夹具。,43.569449,-16.545232,0.963888
+287,scara,287,train,1,Place the part in the red socket.,46.935311,63.80044,-3.404711
+287,scara,287,train,2,Place the part in the green socket.,-30.659802,-16.324189,-1.950644
+287,scara,287,train,0,Place the part in the blue socket.,-26.828208,66.909252,-4.042316
+287,scara,287,train,3,Place the part in the yellow socket.,43.230726,-20.740755,-1.786911
+288,scara,288,train,1,选择红色夹具。,41.742183,67.43066,-1.214343
+288,scara,288,train,2,选择绿色夹具。,-31.044195,-17.839207,-0.690825
+288,scara,288,train,0,选择蓝色夹具。,-31.224593,66.712537,0.176284
+288,scara,288,train,3,选择黄色夹具。,42.093388,-17.242402,0.497128
+289,scara,289,train,1,Place the part in the red socket.,45.173789,62.932454,-1.339062
+289,scara,289,train,2,Place the part in the green socket.,-29.824935,-19.182238,-2.312741
+289,scara,289,train,0,Place the part in the blue socket.,-28.435967,65.086723,-1.024637
+289,scara,289,train,3,Place the part in the yellow socket.,43.290251,-20.643883,-2.18884
+290,scara,290,train,1,选择红色夹具。,46.485932,64.619553,-1.450367
+290,scara,290,train,2,选择绿色夹具。,-31.237417,-14.20061,-2.835593
+290,scara,290,train,0,选择蓝色夹具。,-26.971467,69.029465,-2.548484
+290,scara,290,train,3,选择黄色夹具。,42.420766,-18.447087,-1.721192
+291,scara,291,train,1,Place the part in the red socket.,40.158153,70.849476,2.233356
+291,scara,291,train,2,Place the part in the green socket.,-27.003035,-17.081775,4.372942
+291,scara,291,train,0,Place the part in the blue socket.,-32.945033,65.767406,4.403047
+291,scara,291,train,3,Place the part in the yellow socket.,44.781829,-13.142065,2.506538
+292,scara,292,train,1,选择红色夹具。,45.391046,67.377318,0.169467
+292,scara,292,train,2,选择绿色夹具。,-28.234806,-17.746638,-1.054734
+292,scara,292,train,0,选择蓝色夹具。,-27.602764,67.207667,0.195746
+292,scara,292,train,3,选择黄色夹具。,45.077622,-16.786542,0.25839
+293,scara,293,train,1,Place the part in the red socket.,44.689089,70.637992,0.356508
+293,scara,293,train,2,Place the part in the green socket.,-24.607826,-15.589029,0.379666
+293,scara,293,train,0,Place the part in the blue socket.,-27.5925,67.645695,2.86816
+293,scara,293,train,3,Place the part in the yellow socket.,47.206171,-14.544178,1.59153
+294,scara,294,train,1,选择红色夹具。,46.63365,66.072201,0.629387
+294,scara,294,train,2,选择绿色夹具。,-27.189649,-16.546132,-0.156787
+294,scara,294,train,0,选择蓝色夹具。,-25.950682,67.93703,0.042105
+294,scara,294,train,3,选择黄色夹具。,46.094981,-17.136059,-0.037379
+295,scara,295,train,1,Place the part in the red socket.,48.410831,65.20104,-0.745636
+295,scara,295,train,2,Place the part in the green socket.,-26.903208,-18.178425,0.298113
+295,scara,295,train,0,Place the part in the blue socket.,-25.925697,66.180307,-0.93409
+295,scara,295,train,3,Place the part in the yellow socket.,46.136809,-19.042526,-0.666841
+296,scara,296,train,1,选择红色夹具。,45.34032,68.862936,3.98587
+296,scara,296,train,2,选择绿色夹具。,-21.971426,-20.117686,5.065317
+296,scara,296,train,0,选择蓝色夹具。,-27.813948,63.174062,5.037964
+296,scara,296,train,3,选择黄色夹具。,51.618979,-15.658656,4.728042
+297,scara,297,train,1,Place the part in the red socket.,43.132633,69.841265,5.568539
+297,scara,297,train,2,Place the part in the green socket.,-21.907336,-19.614329,5.0526
+297,scara,297,train,0,Place the part in the blue socket.,-29.416269,63.863987,6.268897
+297,scara,297,train,3,Place the part in the yellow socket.,50.406625,-13.642475,5.568859
+298,scara,298,train,1,选择红色夹具。,44.272094,63.508235,-3.037769
+298,scara,298,train,2,选择绿色夹具。,-31.452739,-18.476514,-2.093599
+298,scara,298,train,0,选择蓝色夹具。,-28.873996,66.335906,-3.177609
+298,scara,298,train,3,选择黄色夹具。,40.799427,-21.103278,-3.779828
+299,scara,299,train,1,Place the part in the red socket.,40.30138,70.323296,3.903565
+299,scara,299,train,2,Place the part in the green socket.,-26.739209,-18.388619,5.263254
+299,scara,299,train,0,Place the part in the blue socket.,-33.300749,64.6501,3.409452
+299,scara,299,train,3,Place the part in the yellow socket.,46.707342,-12.742174,3.12397
+300,scara,300,train,3,Place the part in the red socket.,45.611891,-12.510473,3.33743
+300,scara,300,train,1,Place the part in the green socket.,40.390967,71.023037,2.171132
+300,scara,300,train,2,Place the part in the blue socket.,-28.033354,-15.242178,2.129622
+300,scara,300,train,0,Place the part in the yellow socket.,-31.363523,67.491986,3.055826
+301,scara,301,train,3,选择红色夹具。,45.828708,-19.27288,0.231614
+301,scara,301,train,1,选择绿色夹具。,45.60031,64.016909,-0.28611
+301,scara,301,train,2,选择蓝色夹具。,-27.62621,-19.968145,-0.978681
+301,scara,301,train,0,选择黄色夹具。,-27.43025,65.008439,0.887327
+302,scara,302,train,3,Place the part in the red socket.,49.360963,-16.101549,5.308691
+302,scara,302,train,1,Place the part in the green socket.,43.427995,67.616106,4.149436
+302,scara,302,train,2,Place the part in the blue socket.,-22.012339,-22.730114,5.558071
+302,scara,302,train,0,Place the part in the yellow socket.,-30.590408,60.806344,5.639169
+303,scara,303,train,3,选择红色夹具。,44.112375,-18.865627,2.964863
+303,scara,303,train,1,选择绿色夹具。,40.830162,64.602775,1.400548
+303,scara,303,train,2,选择蓝色夹具。,-29.597249,-20.280703,0.942792
+303,scara,303,train,0,选择黄色夹具。,-32.617972,63.389128,2.8986
+304,scara,304,train,3,Place the part in the red socket.,43.372762,-18.194601,1.802725
+304,scara,304,train,1,Place the part in the green socket.,41.055713,64.872776,0.328737
+304,scara,304,train,2,Place the part in the blue socket.,-30.529205,-20.295435,1.793018
+304,scara,304,train,0,Place the part in the yellow socket.,-31.437196,63.097521,2.038001
+305,scara,305,train,3,选择红色夹具。,43.992332,-15.604854,5.212883
+305,scara,305,train,1,选择绿色夹具。,38.14326,67.086651,4.69277
+305,scara,305,train,2,选择蓝色夹具。,-29.151344,-21.088971,3.118132
+305,scara,305,train,0,选择黄色夹具。,-34.840258,62.656998,4.772515
+306,scara,306,train,3,Place the part in the red socket.,42.565646,-18.796743,-0.867241
+306,scara,306,train,1,Place the part in the green socket.,42.900806,64.630224,-0.64896
+306,scara,306,train,2,Place the part in the blue socket.,-29.884212,-19.206971,0.482589
+306,scara,306,train,0,Place the part in the yellow socket.,-30.7879,64.121783,0.757466
+307,scara,307,train,3,选择红色夹具。,43.829964,-17.423324,-2.725527
+307,scara,307,train,1,选择绿色夹具。,47.74711,66.131461,-2.530225
+307,scara,307,train,2,选择蓝色夹具。,-28.505416,-15.69219,-1.517975
+307,scara,307,train,0,选择黄色夹具。,-25.514328,69.005124,-3.226097
+308,scara,308,train,3,Place the part in the red socket.,45.08874,-15.945088,-1.071482
+308,scara,308,train,1,Place the part in the green socket.,45.335604,68.458921,-0.282121
+308,scara,308,train,2,Place the part in the blue socket.,-28.878273,-15.368419,-1.175823
+308,scara,308,train,0,Place the part in the yellow socket.,-27.19552,69.325663,0.126083
+309,scara,309,train,3,选择红色夹具。,45.771657,-17.005278,0.291485
+309,scara,309,train,1,选择绿色夹具。,44.498806,66.538683,1.528169
+309,scara,309,train,2,选择蓝色夹具。,-27.099323,-17.897763,-0.003325
+309,scara,309,train,0,选择黄色夹具。,-27.303308,66.871975,1.463397
+310,scara,310,train,3,Place the part in the red socket.,47.792583,-12.477189,4.286427
+310,scara,310,train,1,Place the part in the green socket.,41.239292,71.743582,3.514742
+310,scara,310,train,2,Place the part in the blue socket.,-25.813165,-17.634405,3.138472
+310,scara,310,train,0,Place the part in the yellow socket.,-31.623236,66.691897,3.894887
+311,scara,311,train,3,选择红色夹具。,45.102038,-19.200678,0.098589
+311,scara,311,train,1,选择绿色夹具。,44.837145,64.474686,1.445778
+311,scara,311,train,2,选择蓝色夹具。,-26.519409,-19.87819,0.843505
+311,scara,311,train,0,选择黄色夹具。,-27.617263,64.845163,1.803896
+312,scara,312,train,3,Place the part in the red socket.,45.443652,-18.186854,1.532538
+312,scara,312,train,1,Place the part in the green socket.,40.42907,65.367037,1.50796
+312,scara,312,train,2,Place the part in the blue socket.,-28.552416,-22.65074,3.668465
+312,scara,312,train,0,Place the part in the yellow socket.,-32.790083,61.599625,2.437946
+313,scara,313,train,3,选择红色夹具。,42.18455,-14.006182,1.005798
+313,scara,313,train,1,选择绿色夹具。,41.728195,69.602256,0.13319
+313,scara,313,train,2,选择蓝色夹具。,-30.520721,-14.20272,-0.383765
+313,scara,313,train,0,选择黄色夹具。,-30.120084,69.702471,1.190836
+314,scara,314,train,3,Place the part in the red socket.,46.783253,-20.419385,-2.028036
+314,scara,314,train,1,Place the part in the green socket.,47.208006,62.874732,-1.862261
+314,scara,314,train,2,Place the part in the blue socket.,-27.232617,-19.049331,-2.001064
+314,scara,314,train,0,Place the part in the yellow socket.,-26.802013,63.831887,-1.852417
+315,scara,315,train,3,选择红色夹具。,47.5489,-14.632163,1.268556
+315,scara,315,train,1,选择绿色夹具。,44.556251,69.895392,1.696791
+315,scara,315,train,2,选择蓝色夹具。,-25.286584,-15.935415,1.32224
+315,scara,315,train,0,选择黄色夹具。,-28.257507,67.328934,1.209522
+316,scara,316,train,3,Place the part in the red socket.,42.007237,-13.696105,1.657897
+316,scara,316,train,1,Place the part in the green socket.,41.005405,69.66954,0.548671
+316,scara,316,train,2,Place the part in the blue socket.,-30.224445,-14.680917,1.379047
+316,scara,316,train,0,Place the part in the yellow socket.,-31.435183,69.260063,-0.002118
+317,scara,317,train,3,选择红色夹具。,49.014053,-19.172652,0.675719
+317,scara,317,train,1,选择绿色夹具。,45.505111,65.210885,2.921727
+317,scara,317,train,2,选择蓝色夹具。,-23.83855,-20.644512,1.110302
+317,scara,317,train,0,选择黄色夹具。,-26.964814,63.733191,1.079098
+318,scara,318,train,3,Place the part in the red socket.,41.997474,-16.701028,0.543072
+318,scara,318,train,1,Place the part in the green socket.,42.867092,67.377685,-0.372433
+318,scara,318,train,2,Place the part in the blue socket.,-30.790013,-16.779948,-0.018836
+318,scara,318,train,0,Place the part in the yellow socket.,-30.399859,67.883055,-0.144003
+319,scara,319,train,3,选择红色夹具。,47.495281,-17.425423,-2.346092
+319,scara,319,train,1,选择绿色夹具。,48.621736,67.717155,-1.47028
+319,scara,319,train,2,选择蓝色夹具。,-26.569061,-15.513685,-2.177066
+319,scara,319,train,0,选择黄色夹具。,-23.721612,69.162413,-0.394512
+320,scara,320,val,0,Place the part in the red socket.,-23.290707,67.700146,-2.111225
+320,scara,320,val,2,Place the part in the green socket.,-26.660426,-16.367676,-3.129453
+320,scara,320,val,3,Place the part in the blue socket.,47.052998,-18.429067,-1.692518
+320,scara,320,val,1,Place the part in the yellow socket.,49.767938,65.140909,-2.19249
+321,scara,321,val,0,选择红色夹具。,-22.565476,69.466316,-5.862259
+321,scara,321,val,2,选择绿色夹具。,-28.56154,-13.959231,-3.267357
+321,scara,321,val,3,选择蓝色夹具。,43.321238,-20.206684,-5.082234
+321,scara,321,val,1,选择黄色夹具。,50.717383,63.564377,-5.691142
+322,scara,322,val,0,Place the part in the red socket.,-32.633714,67.364038,2.777192
+322,scara,322,val,2,Place the part in the green socket.,-30.304554,-16.443256,2.229827
+322,scara,322,val,3,Place the part in the blue socket.,42.184152,-14.395234,3.05093
+322,scara,322,val,1,Place the part in the yellow socket.,39.880529,69.730418,2.191821
+323,scara,323,val,0,选择红色夹具。,-26.058642,69.711633,-3.623375
+323,scara,323,val,2,选择绿色夹具。,-30.748314,-15.014494,-3.485641
+323,scara,323,val,3,选择蓝色夹具。,43.230868,-17.335271,-3.637578
+323,scara,323,val,1,选择黄色夹具。,45.979654,66.053286,-2.292124
+324,scara,324,val,0,Place the part in the red socket.,-28.483035,66.051633,2.229223
+324,scara,324,val,2,Place the part in the green socket.,-24.275824,-17.511102,3.708949
+324,scara,324,val,3,Place the part in the blue socket.,48.86322,-14.897734,1.536361
+324,scara,324,val,1,Place the part in the yellow socket.,45.340234,68.5837,3.334126
+325,scara,325,val,0,选择红色夹具。,-32.1276,63.941991,0.532812
+325,scara,325,val,2,选择绿色夹具。,-31.216675,-20.812701,2.132709
+325,scara,325,val,3,选择蓝色夹具。,41.872266,-19.948936,0.100652
+325,scara,325,val,1,选择黄色夹具。,41.267755,64.871198,1.794107
+326,scara,326,val,0,Place the part in the red socket.,-33.527964,65.177841,3.650922
+326,scara,326,val,2,Place the part in the green socket.,-29.772422,-18.634131,1.214122
+326,scara,326,val,3,Place the part in the blue socket.,43.230861,-15.608993,3.589236
+326,scara,326,val,1,Place the part in the yellow socket.,39.041649,68.169868,1.864236
+327,scara,327,val,0,选择红色夹具。,-27.970314,65.399072,-1.046568
+327,scara,327,val,2,选择绿色夹具。,-31.358628,-18.658777,-3.301533
+327,scara,327,val,3,选择蓝色夹具。,41.34004,-21.659632,-1.360833
+327,scara,327,val,1,选择黄色夹具。,44.35701,61.447393,-2.443229
+328,scara,328,val,1,选择红色夹具。,43.976438,63.276019,-0.958671
+328,scara,328,val,0,选择绿色夹具。,-28.735872,64.372852,-1.301284
+328,scara,328,val,2,选择蓝色夹具。,-30.606968,-19.929934,-2.120344
+328,scara,328,val,3,选择黄色夹具。,42.414138,-19.836903,0.066081
+329,scara,329,val,1,Place the part in the red socket.,44.631349,67.05635,-0.424128
+329,scara,329,val,0,Place the part in the green socket.,-28.065645,68.660624,-0.810217
+329,scara,329,val,2,Place the part in the blue socket.,-28.686681,-15.701333,-1.335694
+329,scara,329,val,3,Place the part in the yellow socket.,43.442583,-16.182994,-1.225503
+330,scara,330,val,1,选择红色夹具。,44.318408,62.718026,-0.653918
+330,scara,330,val,0,选择绿色夹具。,-29.05903,63.762657,-0.110415
+330,scara,330,val,2,选择蓝色夹具。,-28.311045,-20.96695,0.253716
+330,scara,330,val,3,选择黄色夹具。,43.69192,-20.511351,-0.451891
+331,scara,331,val,1,Place the part in the red socket.,50.029218,61.171803,-4.566386
+331,scara,331,val,0,Place the part in the green socket.,-23.215181,66.817742,-4.28868
+331,scara,331,val,2,Place the part in the blue socket.,-28.388391,-17.271671,-3.340123
+331,scara,331,val,3,Place the part in the yellow socket.,43.662656,-21.849599,-3.363476
+332,scara,332,val,1,选择红色夹具。,43.704887,65.948191,1.376641
+332,scara,332,val,0,选择绿色夹具。,-30.406923,62.019587,1.452709
+332,scara,332,val,2,选择蓝色夹具。,-26.389684,-21.290241,1.389038
+332,scara,332,val,3,选择黄色夹具。,46.923453,-18.021586,4.059231
+333,scara,333,val,1,Place the part in the red socket.,48.667649,65.245351,-5.025004
+333,scara,333,val,0,Place the part in the green socket.,-24.007916,69.901584,-4.484621
+333,scara,333,val,2,Place the part in the blue socket.,-30.287248,-12.540964,-5.089667
+333,scara,333,val,3,Place the part in the yellow socket.,43.656546,-17.778526,-5.084207
+334,scara,334,val,1,选择红色夹具。,40.043255,65.214616,1.7962
+334,scara,334,val,0,选择绿色夹具。,-32.893294,62.767464,1.431608
+334,scara,334,val,2,选择蓝色夹具。,-30.935658,-21.427143,1.012743
+334,scara,334,val,3,选择黄色夹具。,42.718566,-19.831597,2.795257
+335,scara,335,val,1,Place the part in the red socket.,40.52196,71.577073,4.549203
+335,scara,335,val,0,Place the part in the green socket.,-32.529344,65.603332,3.538171
+335,scara,335,val,2,Place the part in the blue socket.,-25.204193,-18.927608,6.1213
+335,scara,335,val,3,Place the part in the yellow socket.,47.675951,-11.762742,4.033068
+336,scara,336,val,3,Place the part in the red socket.,44.904611,-18.41029,-0.023756
+336,scara,336,val,1,Place the part in the green socket.,46.412331,65.913003,0.337452
+336,scara,336,val,0,Place the part in the blue socket.,-26.993859,67.297889,0.451036
+336,scara,336,val,2,Place the part in the yellow socket.,-28.446744,-16.555565,-1.889785
+337,scara,337,val,3,选择红色夹具。,44.596231,-11.824807,2.789869
+337,scara,337,val,1,选择绿色夹具。,40.120925,70.992395,3.238917
+337,scara,337,val,0,选择蓝色夹具。,-32.588346,68.313906,3.280846
+337,scara,337,val,2,选择黄色夹具。,-29.703731,-14.664908,1.711825
+338,scara,338,val,3,Place the part in the red socket.,43.885311,-15.648108,0.751393
+338,scara,338,val,1,Place the part in the green socket.,43.405003,69.188107,1.003345
+338,scara,338,val,0,Place the part in the blue socket.,-29.874889,68.990255,-0.10884
+338,scara,338,val,2,Place the part in the yellow socket.,-29.976711,-14.214472,-1.499062
+339,scara,339,val,3,选择红色夹具。,48.516006,-18.494206,3.558575
+339,scara,339,val,1,选择绿色夹具。,44.94142,65.379256,0.888636
+339,scara,339,val,0,选择蓝色夹具。,-27.407293,62.543475,0.814512
+339,scara,339,val,2,选择黄色夹具。,-24.097818,-20.616245,2.008816
+340,scara,340,val,3,Place the part in the red socket.,47.042084,-18.981513,1.057736
+340,scara,340,val,1,Place the part in the green socket.,45.316547,65.054888,1.759666
+340,scara,340,val,0,Place the part in the blue socket.,-27.572641,62.935607,0.054679
+340,scara,340,val,2,Place the part in the yellow socket.,-25.864445,-20.783524,2.240685
+341,scara,341,val,3,选择红色夹具。,44.485601,-14.170148,3.666636
+341,scara,341,val,1,选择绿色夹具。,39.340477,69.609447,1.901304
+341,scara,341,val,0,选择蓝色夹具。,-32.20954,66.085474,3.193283
+341,scara,341,val,2,选择黄色夹具。,-28.046675,-18.571184,3.164876
+342,scara,342,val,3,Place the part in the red socket.,43.520654,-20.257992,-4.562802
+342,scara,342,val,1,Place the part in the green socket.,47.831679,62.181402,-3.042681
+342,scara,342,val,0,Place the part in the blue socket.,-23.542592,68.295624,-5.140846
+342,scara,342,val,2,Place the part in the yellow socket.,-29.539022,-16.064478,-2.714536
+343,scara,343,val,3,选择红色夹具。,49.806217,-18.027924,2.85918
+343,scara,343,val,1,选择绿色夹具。,44.413785,66.658692,3.097467
+343,scara,343,val,0,选择蓝色夹具。,-27.560614,61.975275,2.679259
+343,scara,343,val,2,选择黄色夹具。,-22.868566,-21.809038,2.947269
+344,scara,344,val,2,选择红色夹具。,-28.625384,-16.572882,1.504671
+344,scara,344,val,3,选择绿色夹具。,45.01893,-15.071284,1.147154
+344,scara,344,val,1,选择蓝色夹具。,42.331936,68.303556,0.648566
+344,scara,344,val,0,选择黄色夹具。,-29.486404,67.433583,0.638077
+345,scara,345,val,2,Place the part in the red socket.,-25.953529,-16.645851,1.103971
+345,scara,345,val,3,Place the part in the green socket.,47.721745,-16.573345,0.835431
+345,scara,345,val,1,Place the part in the blue socket.,46.684753,67.699682,-0.397729
+345,scara,345,val,0,Place the part in the yellow socket.,-25.705296,67.214934,0.288239
+346,scara,346,val,2,选择红色夹具。,-27.00486,-18.58412,3.203216
+346,scara,346,val,3,选择绿色夹具。,46.18791,-15.599641,2.472736
+346,scara,346,val,1,选择蓝色夹具。,43.99402,68.719412,2.866173
+346,scara,346,val,0,选择黄色夹具。,-28.697213,65.762554,3.038017
+347,scara,347,val,2,Place the part in the red socket.,-28.277304,-15.343625,0.262627
+347,scara,347,val,3,Place the part in the green socket.,44.106265,-13.24467,0.780602
+347,scara,347,val,1,Place the part in the blue socket.,43.13705,70.362653,1.996941
+347,scara,347,val,0,Place the part in the yellow socket.,-29.598362,68.82081,1.077964
+348,scara,348,val,2,选择红色夹具。,-28.7452,-18.199684,-1.369258
+348,scara,348,val,3,选择绿色夹具。,44.284986,-21.097207,-0.718434
+348,scara,348,val,1,选择蓝色夹具。,47.252338,63.931274,-1.121203
+348,scara,348,val,0,选择黄色夹具。,-25.765828,65.715973,-1.578141
+349,scara,349,val,2,Place the part in the red socket.,-27.071772,-19.356202,2.18559
+349,scara,349,val,3,Place the part in the green socket.,45.324837,-16.47825,1.073511
+349,scara,349,val,1,Place the part in the blue socket.,43.297767,66.272404,1.357303
+349,scara,349,val,0,Place the part in the yellow socket.,-29.78492,64.325358,2.970035
+350,scara,350,val,2,选择红色夹具。,-25.109653,-18.803483,1.530892
+350,scara,350,val,3,选择绿色夹具。,47.008302,-17.77155,1.528212
+350,scara,350,val,1,选择蓝色夹具。,46.537148,66.586897,-0.28426
+350,scara,350,val,0,选择黄色夹具。,-26.372044,66.28911,0.04697
+351,scara,351,val,2,Place the part in the red socket.,-24.894556,-13.690552,2.210624
+351,scara,351,val,3,Place the part in the green socket.,48.866081,-12.743282,0.993214
+351,scara,351,val,1,Place the part in the blue socket.,47.761053,70.574925,2.072781
+351,scara,351,val,0,Place the part in the yellow socket.,-25.414245,69.485282,-0.248256
+352,scara,352,test,0,把零件送到红色位置。,-31.504935,65.299217,4.036709
+352,scara,352,test,3,把零件送到绿色位置。,45.103479,-14.793431,1.468121
+352,scara,352,test,2,把零件送到蓝色位置。,-28.100139,-19.204096,1.293687
+352,scara,352,test,1,把零件送到黄色位置。,41.332973,67.809399,2.148046
+353,scara,353,test,0,Move it to the red slot.,-33.33406,64.661552,2.408474
+353,scara,353,test,3,Move it to the green slot.,44.570502,-15.061049,3.578615
+353,scara,353,test,2,Move it to the blue slot.,-29.094191,-19.099327,4.635951
+353,scara,353,test,1,Move it to the yellow slot.,39.80973,69.619676,3.381599
+354,scara,354,test,0,把零件送到红色位置。,-27.44044,63.55038,-0.295593
+354,scara,354,test,3,把零件送到绿色位置。,46.894438,-19.519312,0.94644
+354,scara,354,test,2,把零件送到蓝色位置。,-25.699749,-21.095526,-0.458608
+354,scara,354,test,1,把零件送到黄色位置。,46.122254,64.654562,1.580681
+355,scara,355,test,0,Move it to the red slot.,-30.765847,63.137654,0.400046
+355,scara,355,test,3,Move it to the green slot.,43.915206,-20.582668,-0.611057
+355,scara,355,test,2,Move it to the blue slot.,-29.42789,-21.233858,1.761664
+355,scara,355,test,1,Move it to the yellow slot.,42.700032,64.761647,-0.108316
+356,scara,356,test,0,把零件送到红色位置。,-26.946613,66.738601,1.532347
+356,scara,356,test,3,把零件送到绿色位置。,49.481558,-13.743554,2.000936
+356,scara,356,test,2,把零件送到蓝色位置。,-23.382047,-16.562826,2.600204
+356,scara,356,test,1,把零件送到黄色位置。,45.875663,70.194446,2.166996
+357,scara,357,test,0,Move it to the red slot.,-28.684077,65.627852,2.631827
+357,scara,357,test,3,Move it to the green slot.,49.990857,-12.641661,4.427678
+357,scara,357,test,2,Move it to the blue slot.,-22.955255,-17.338034,4.105873
+357,scara,357,test,1,Move it to the yellow slot.,42.971127,70.657601,4.321799
+358,scara,358,test,0,把零件送到红色位置。,-34.715276,63.854122,0.647433
+358,scara,358,test,3,把零件送到绿色位置。,41.333025,-17.604173,1.983747
+358,scara,358,test,2,把零件送到蓝色位置。,-30.676661,-19.231933,0.794885
+358,scara,358,test,1,把零件送到黄色位置。,38.699974,67.271096,2.074888
+359,scara,359,test,0,Move it to the red slot.,-33.549798,65.487594,2.385181
+359,scara,359,test,3,Move it to the green slot.,41.653791,-16.509345,1.719266
+359,scara,359,test,2,Move it to the blue slot.,-30.45178,-18.757634,0.107729
+359,scara,359,test,1,Move it to the yellow slot.,39.241226,68.040227,1.179369
+360,scara,360,test,1,Move it to the red slot.,45.127304,71.596363,2.451796
+360,scara,360,test,0,Move it to the green slot.,-26.890258,68.665766,2.58199
+360,scara,360,test,3,Move it to the blue slot.,48.78159,-12.998928,2.132514
+360,scara,360,test,2,Move it to the yellow slot.,-24.73971,-14.156575,3.120651
+361,scara,361,test,1,把零件送到红色位置。,43.839703,66.572994,-0.443107
+361,scara,361,test,0,把零件送到绿色位置。,-28.691782,67.974889,-2.367419
+361,scara,361,test,3,把零件送到蓝色位置。,43.07454,-16.305305,0.145747
+361,scara,361,test,2,把零件送到黄色位置。,-29.90487,-16.097437,-0.22893
+362,scara,362,test,1,Move it to the red slot.,45.745662,70.834255,0.23131
+362,scara,362,test,0,Move it to the green slot.,-27.412071,69.014473,-0.43149
+362,scara,362,test,3,Move it to the blue slot.,46.681678,-13.803239,-0.002588
+362,scara,362,test,2,Move it to the yellow slot.,-26.555954,-14.940733,1.776233
+363,scara,363,test,1,把零件送到红色位置。,47.469732,63.330838,-2.824869
+363,scara,363,test,0,把零件送到绿色位置。,-25.067159,64.986948,-0.294664
+363,scara,363,test,3,把零件送到蓝色位置。,45.394591,-20.47581,-1.540962
+363,scara,363,test,2,把零件送到黄色位置。,-27.240799,-18.957285,-2.596159
+364,scara,364,test,1,Move it to the red slot.,45.392072,70.185532,2.637424
+364,scara,364,test,0,Move it to the green slot.,-27.834093,66.326613,1.685208
+364,scara,364,test,3,Move it to the blue slot.,49.382113,-13.921782,3.67211
+364,scara,364,test,2,Move it to the yellow slot.,-23.933821,-18.74517,4.132393
+365,scara,365,test,1,把零件送到红色位置。,42.565096,70.935225,1.127873
+365,scara,365,test,0,把零件送到绿色位置。,-30.272196,68.929657,2.555731
+365,scara,365,test,3,把零件送到蓝色位置。,45.768179,-13.551418,-0.234618
+365,scara,365,test,2,把零件送到黄色位置。,-27.331763,-14.859484,0.009676
+366,scara,366,test,1,Move it to the red slot.,44.879721,65.744098,4.113684
+366,scara,366,test,0,Move it to the green slot.,-27.879395,61.450875,3.627339
+366,scara,366,test,3,Move it to the blue slot.,49.62674,-17.810883,2.391329
+366,scara,366,test,2,Move it to the yellow slot.,-22.001789,-22.496966,3.063305
+367,scara,367,test,1,把零件送到红色位置。,47.521351,66.127545,-0.290165
+367,scara,367,test,0,把零件送到绿色位置。,-26.378125,65.560713,-0.50291
+367,scara,367,test,3,把零件送到蓝色位置。,48.168552,-18.804982,-0.76415
+367,scara,367,test,2,把零件送到黄色位置。,-25.842988,-19.497076,1.163187
+368,scara,368,test,2,把零件送到红色位置。,-28.817303,-17.706899,2.216382
+368,scara,368,test,1,把零件送到绿色位置。,39.4061,69.885274,3.857595
+368,scara,368,test,0,把零件送到蓝色位置。,-33.441685,66.722559,3.847436
+368,scara,368,test,3,把零件送到黄色位置。,43.951086,-13.936322,2.144003
+369,scara,369,test,2,Move it to the red slot.,-25.955421,-18.966724,-0.907762
+369,scara,369,test,1,Move it to the green slot.,47.342657,62.609591,-0.197068
+369,scara,369,test,0,Move it to the blue slot.,-25.605848,64.144553,-2.356256
+369,scara,369,test,3,Move it to the yellow slot.,46.581839,-21.376922,-0.387374
+370,scara,370,test,2,把零件送到红色位置。,-28.346584,-18.069538,1.438354
+370,scara,370,test,1,把零件送到绿色位置。,44.383044,65.869593,-0.890039
+370,scara,370,test,0,把零件送到蓝色位置。,-28.674284,66.580267,0.741839
+370,scara,370,test,3,把零件送到黄色位置。,44.463729,-17.48397,-0.836073
+371,scara,371,test,2,Move it to the red slot.,-25.371591,-19.429864,3.859622
+371,scara,371,test,1,Move it to the green slot.,44.224125,68.774556,2.962525
+371,scara,371,test,0,Move it to the blue slot.,-29.919748,64.53492,2.330214
+371,scara,371,test,3,Move it to the yellow slot.,47.372587,-15.684929,1.702728
+372,scara,372,test,2,把零件送到红色位置。,-28.028509,-21.151335,-1.157492
+372,scara,372,test,1,把零件送到绿色位置。,45.741419,63.183191,0.256609
+372,scara,372,test,0,把零件送到蓝色位置。,-28.17891,63.226233,-1.441148
+372,scara,372,test,3,把零件送到黄色位置。,44.201511,-21.550396,0.794106
+373,scara,373,test,2,Move it to the red slot.,-21.243191,-21.638571,5.634965
+373,scara,373,test,1,Move it to the green slot.,44.001741,68.094943,3.679617
+373,scara,373,test,0,Move it to the blue slot.,-28.506628,61.939671,4.766634
+373,scara,373,test,3,Move it to the yellow slot.,51.736034,-15.308906,6.19002
+374,scara,374,test,2,把零件送到红色位置。,-27.439167,-17.726377,3.022302
+374,scara,374,test,1,把零件送到绿色位置。,42.044882,69.030296,2.633674
+374,scara,374,test,0,把零件送到蓝色位置。,-30.851693,65.703947,2.052597
+374,scara,374,test,3,把零件送到黄色位置。,44.993048,-14.955116,2.22368
+375,scara,375,test,2,Move it to the red slot.,-28.63284,-21.386978,1.969025
+375,scara,375,test,1,Move it to the green slot.,41.943034,64.332065,0.596732
+375,scara,375,test,0,Move it to the blue slot.,-31.144082,61.848853,1.988399
+375,scara,375,test,3,Move it to the yellow slot.,44.275414,-18.897851,1.962107
+376,scara,376,test,3,Move it to the red slot.,46.454507,-13.327802,4.585774
+376,scara,376,test,2,Move it to the green slot.,-25.652058,-18.636068,2.690181
+376,scara,376,test,1,Move it to the blue slot.,41.168471,70.66684,4.313072
+376,scara,376,test,0,Move it to the yellow slot.,-31.342458,65.282324,4.527567
+377,scara,377,test,3,把零件送到红色位置。,44.13101,-16.560638,-0.566371
+377,scara,377,test,2,把零件送到绿色位置。,-29.222908,-16.588743,-0.957941
+377,scara,377,test,1,把零件送到蓝色位置。,45.593797,67.485996,-0.90027
+377,scara,377,test,0,把零件送到黄色位置。,-28.062523,68.362094,-0.568451
+378,scara,378,test,3,Move it to the red slot.,44.122877,-18.766765,-2.398393
+378,scara,378,test,2,Move it to the green slot.,-29.779625,-14.08701,-2.210275
+378,scara,378,test,1,Move it to the blue slot.,48.376568,64.685059,-1.855253
+378,scara,378,test,0,Move it to the yellow slot.,-24.671153,68.663941,-2.236948
+379,scara,379,test,3,把零件送到红色位置。,43.405775,-20.448074,-2.441864
+379,scara,379,test,2,把零件送到绿色位置。,-29.107058,-16.738661,-4.266334
+379,scara,379,test,1,把零件送到蓝色位置。,48.400993,63.636125,-4.947187
+379,scara,379,test,0,把零件送到黄色位置。,-24.485443,68.313297,-2.130091
+380,scara,380,test,3,Move it to the red slot.,46.198127,-17.169515,4.186934
+380,scara,380,test,2,Move it to the green slot.,-26.374666,-21.817839,3.592473
+380,scara,380,test,1,Move it to the blue slot.,40.555925,67.405606,2.873966
+380,scara,380,test,0,Move it to the yellow slot.,-31.601642,61.900822,4.861615
+381,scara,381,test,3,把零件送到红色位置。,45.671424,-16.163557,-0.71562
+381,scara,381,test,2,把零件送到绿色位置。,-27.280738,-14.700236,-0.967936
+381,scara,381,test,1,把零件送到蓝色位置。,46.855953,68.262993,-0.967381
+381,scara,381,test,0,把零件送到黄色位置。,-25.642433,69.091199,0.401846
+382,scara,382,test,3,Move it to the red slot.,44.863597,-14.021333,4.849334
+382,scara,382,test,2,Move it to the green slot.,-28.44705,-20.16286,5.822599
+382,scara,382,test,1,Move it to the blue slot.,37.91519,69.182079,5.329569
+382,scara,382,test,0,Move it to the yellow slot.,-34.702776,63.009807,4.590798
+383,scara,383,test,3,把零件送到红色位置。,43.757815,-21.327843,-1.472131
+383,scara,383,test,2,把零件送到绿色位置。,-29.601259,-19.416833,-2.015638
+383,scara,383,test,1,把零件送到蓝色位置。,46.896972,61.708446,-1.192982
+383,scara,383,test,0,把零件送到黄色位置。,-26.572999,64.688289,-0.838966
+384,scara,384,shift,0,把零件送到红色位置。,-30.203694,63.170012,5.367184
+384,scara,384,shift,3,把零件送到绿色位置。,50.558807,-13.057553,4.555668
+384,scara,384,shift,2,把零件送到蓝色位置。,-21.757075,-19.843115,7.098915
+384,scara,384,shift,1,把零件送到黄色位置。,42.391268,71.026144,6.911323
+385,scara,385,shift,0,Move it to the red slot.,-31.072058,64.157254,5.819698
+385,scara,385,shift,3,Move it to the green slot.,49.762448,-11.483142,4.854237
+385,scara,385,shift,2,Move it to the blue slot.,-23.134549,-18.473972,6.661794
+385,scara,385,shift,1,Move it to the yellow slot.,41.619618,71.974048,5.87788
+386,scara,386,shift,0,把零件送到红色位置。,-32.280428,62.164679,4.698886
+386,scara,386,shift,3,把零件送到绿色位置。,48.416901,-15.14173,6.497477
+386,scara,386,shift,2,把零件送到蓝色位置。,-23.410861,-22.529269,4.950573
+386,scara,386,shift,1,把零件送到黄色位置。,40.498946,68.780016,6.03789
+387,scara,387,shift,0,Move it to the red slot.,-34.210081,63.621412,6.038193
+387,scara,387,shift,3,Move it to the green slot.,47.060998,-13.946904,4.386258
+387,scara,387,shift,2,Move it to the blue slot.,-26.217557,-20.548886,6.265044
+387,scara,387,shift,1,Move it to the yellow slot.,37.871687,70.112075,4.103531
+388,scara,388,shift,0,把零件送到红色位置。,-31.40401,60.909363,5.214151
+388,scara,388,shift,3,把零件送到绿色位置。,50.624246,-15.530735,6.273829
+388,scara,388,shift,2,把零件送到蓝色位置。,-23.11012,-22.564135,4.450418
+388,scara,388,shift,1,把零件送到黄色位置。,41.502691,67.347417,6.262159
+389,scara,389,shift,0,Move it to the red slot.,-33.572599,61.726325,4.885552
+389,scara,389,shift,3,Move it to the green slot.,48.111794,-13.601991,6.656361
+389,scara,389,shift,2,Move it to the blue slot.,-24.477888,-21.968728,5.607123
+389,scara,389,shift,1,Move it to the yellow slot.,39.304584,69.460353,5.984936
+390,scara,390,shift,0,把零件送到红色位置。,-33.371915,63.558558,6.339544
+390,scara,390,shift,3,把零件送到绿色位置。,48.293836,-11.997408,7.246314
+390,scara,390,shift,2,把零件送到蓝色位置。,-23.3997,-19.952588,5.361964
+390,scara,390,shift,1,把零件送到黄色位置。,39.454069,71.372175,7.389882
+391,scara,391,shift,0,Move it to the red slot.,-32.892599,62.405902,5.76847
+391,scara,391,shift,3,Move it to the green slot.,47.172405,-14.725293,5.691852
+391,scara,391,shift,2,Move it to the blue slot.,-24.993017,-21.929906,4.707083
+391,scara,391,shift,1,Move it to the yellow slot.,38.675451,69.052091,6.37072
+392,scara,392,shift,1,Move it to the red slot.,40.910306,68.729097,6.332483
+392,scara,392,shift,0,Move it to the green slot.,-30.527733,60.685519,6.367621
+392,scara,392,shift,3,Move it to the blue slot.,50.460409,-14.758346,6.977079
+392,scara,392,shift,2,Move it to the yellow slot.,-22.294018,-22.795294,5.956734
+393,scara,393,shift,1,把零件送到红色位置。,38.578754,67.675287,4.208067
+393,scara,393,shift,0,把零件送到绿色位置。,-33.726657,61.578038,6.806221
+393,scara,393,shift,3,把零件送到蓝色位置。,47.126473,-16.018059,5.689942
+393,scara,393,shift,2,把零件送到黄色位置。,-26.435415,-22.535645,4.772088
+394,scara,394,shift,1,Move it to the red slot.,38.899101,69.980385,6.931707
+394,scara,394,shift,0,Move it to the green slot.,-33.678315,63.832541,4.933
+394,scara,394,shift,3,Move it to the blue slot.,48.071865,-12.742402,6.882151
+394,scara,394,shift,2,Move it to the yellow slot.,-25.023753,-19.268588,4.808137
+395,scara,395,shift,1,把零件送到红色位置。,40.146802,69.511236,4.580144
+395,scara,395,shift,0,把零件送到绿色位置。,-32.464171,62.767217,4.940703
+395,scara,395,shift,3,把零件送到蓝色位置。,49.719554,-12.490993,7.053435
+395,scara,395,shift,2,把零件送到黄色位置。,-23.070517,-20.286877,6.320327
+396,scara,396,shift,1,Move it to the red slot.,39.772645,68.594773,5.320814
+396,scara,396,shift,0,Move it to the green slot.,-33.360221,62.011123,6.303074
+396,scara,396,shift,3,Move it to the blue slot.,46.154742,-15.169348,4.146341
+396,scara,396,shift,2,Move it to the yellow slot.,-25.411085,-21.458283,3.827797
+397,scara,397,shift,1,把零件送到红色位置。,42.416371,70.948956,5.766121
+397,scara,397,shift,0,把零件送到绿色位置。,-29.467707,64.026179,4.8495
+397,scara,397,shift,3,把零件送到蓝色位置。,51.744153,-11.890406,6.813096
+397,scara,397,shift,2,把零件送到黄色位置。,-20.986178,-20.5931,7.103834
+398,scara,398,shift,1,Move it to the red slot.,40.179832,70.907756,6.160735
+398,scara,398,shift,0,Move it to the green slot.,-31.824425,63.612863,5.81487
+398,scara,398,shift,3,Move it to the blue slot.,49.100854,-12.513871,5.279031
+398,scara,398,shift,2,Move it to the yellow slot.,-23.632315,-19.475263,6.845974
+399,scara,399,shift,1,把零件送到红色位置。,38.191132,71.224596,6.015559
+399,scara,399,shift,0,把零件送到绿色位置。,-34.114135,63.978812,7.103368
+399,scara,399,shift,3,把零件送到蓝色位置。,47.118566,-12.452578,5.508202
+399,scara,399,shift,2,把零件送到黄色位置。,-26.136091,-19.431813,5.885578
+400,scara,400,shift,2,把零件送到红色位置。,-25.581054,-21.210085,5.885763
+400,scara,400,shift,1,把零件送到绿色位置。,38.331595,70.45646,5.408337
+400,scara,400,shift,0,把零件送到蓝色位置。,-34.40282,62.365594,5.315708
+400,scara,400,shift,3,把零件送到黄色位置。,47.70775,-13.120782,5.334701
+401,scara,401,shift,2,Move it to the red slot.,-30.338647,-15.479468,-4.037651
+401,scara,401,shift,1,Move it to the green slot.,49.84466,62.639377,-4.803703
+401,scara,401,shift,0,Move it to the blue slot.,-22.202953,68.251839,-5.180443
+401,scara,401,shift,3,Move it to the yellow slot.,42.326048,-20.677468,-5.452335
+402,scara,402,shift,2,把零件送到红色位置。,-27.897373,-16.055374,-6.374628
+402,scara,402,shift,1,把零件送到绿色位置。,51.97162,60.229967,-4.245405
+402,scara,402,shift,0,把零件送到蓝色位置。,-20.306485,67.451379,-6.797171
+402,scara,402,shift,3,把零件送到黄色位置。,45.120612,-22.312763,-6.239019
+403,scara,403,shift,2,Move it to the red slot.,-23.55055,-21.606593,7.072265
+403,scara,403,shift,1,Move it to the green slot.,38.407753,70.34508,6.327287
+403,scara,403,shift,0,Move it to the blue slot.,-32.914412,61.89723,5.57968
+403,scara,403,shift,3,Move it to the yellow slot.,48.880321,-12.484511,6.134474
+404,scara,404,shift,2,把零件送到红色位置。,-21.462349,-22.266125,5.14723
+404,scara,404,shift,1,把零件送到绿色位置。,42.38699,67.957175,4.784315
+404,scara,404,shift,0,把零件送到蓝色位置。,-29.699557,60.895964,5.08265
+404,scara,404,shift,3,把零件送到黄色位置。,49.970625,-14.863759,6.383239
+405,scara,405,shift,2,Move it to the red slot.,-22.176639,-21.745717,4.712559
+405,scara,405,shift,1,Move it to the green slot.,41.077682,69.224702,5.64682
+405,scara,405,shift,0,Move it to the blue slot.,-31.363267,61.39959,5.009877
+405,scara,405,shift,3,Move it to the yellow slot.,50.556414,-15.1612,6.647448
+406,scara,406,shift,2,把零件送到红色位置。,-22.718939,-19.920963,6.223707
+406,scara,406,shift,1,把零件送到绿色位置。,41.421108,70.462803,4.016733
+406,scara,406,shift,0,把零件送到蓝色位置。,-30.669673,63.314414,5.367892
+406,scara,406,shift,3,把零件送到黄色位置。,49.937138,-13.135181,4.179965
+407,scara,407,shift,2,Move it to the red slot.,-22.928649,-19.012064,6.87314
+407,scara,407,shift,1,Move it to the green slot.,42.011539,71.687754,4.418248
+407,scara,407,shift,0,Move it to the blue slot.,-31.131794,65.376798,6.438049
+407,scara,407,shift,3,Move it to the yellow slot.,49.829104,-11.056094,4.710305
+408,scara,408,shift,3,Move it to the red slot.,47.639841,-13.87607,6.993231
+408,scara,408,shift,2,Move it to the green slot.,-24.167503,-20.102888,4.718384
+408,scara,408,shift,1,Move it to the blue slot.,39.89554,69.300511,5.751281
+408,scara,408,shift,0,Move it to the yellow slot.,-33.235093,63.267537,4.386343
+409,scara,409,shift,3,把零件送到红色位置。,48.683467,-15.013281,5.988856
+409,scara,409,shift,2,把零件送到绿色位置。,-23.10726,-21.179022,3.712349
+409,scara,409,shift,1,把零件送到蓝色位置。,41.898871,68.69502,5.06433
+409,scara,409,shift,0,把零件送到黄色位置。,-30.636524,63.347945,6.200143
+410,scara,410,shift,3,Move it to the red slot.,43.323657,-20.991207,-6.815806
+410,scara,410,shift,2,Move it to the green slot.,-30.642946,-13.287293,-7.510603
+410,scara,410,shift,1,Move it to the blue slot.,50.726834,61.648059,-6.126483
+410,scara,410,shift,0,Move it to the yellow slot.,-20.838491,69.220824,-4.627073
+411,scara,411,shift,3,把零件送到红色位置。,46.547921,-14.659084,5.102892
+411,scara,411,shift,2,把零件送到绿色位置。,-26.940627,-20.942464,6.772632
+411,scara,411,shift,1,把零件送到蓝色位置。,37.69848,68.683977,6.047046
+411,scara,411,shift,0,把零件送到黄色位置。,-34.67092,62.942602,4.745504
+412,scara,412,shift,3,Move it to the red slot.,46.368872,-14.740299,4.497288
+412,scara,412,shift,2,Move it to the green slot.,-26.395048,-20.772521,5.992294
+412,scara,412,shift,1,Move it to the blue slot.,39.266913,68.931128,4.875626
+412,scara,412,shift,0,Move it to the yellow slot.,-33.965918,63.35415,3.752224
+413,scara,413,shift,3,把零件送到红色位置。,48.134618,-14.243118,6.907925
+413,scara,413,shift,2,把零件送到绿色位置。,-24.180386,-21.616628,6.362849
+413,scara,413,shift,1,把零件送到蓝色位置。,39.974693,69.161977,5.725841
+413,scara,413,shift,0,把零件送到黄色位置。,-32.952237,61.818713,6.328652
+414,scara,414,shift,3,Move it to the red slot.,42.8755,-21.391199,-5.743576
+414,scara,414,shift,2,Move it to the green slot.,-30.730421,-13.631281,-6.583191
+414,scara,414,shift,1,Move it to the blue slot.,51.464743,63.261321,-6.492745
+414,scara,414,shift,0,Move it to the yellow slot.,-22.45524,69.694633,-7.056593
+415,scara,415,shift,3,把零件送到红色位置。,48.108898,-11.594847,5.920742
+415,scara,415,shift,2,把零件送到绿色位置。,-24.25725,-20.178625,7.164261
+415,scara,415,shift,1,把零件送到蓝色位置。,39.285233,70.852399,6.673209
+415,scara,415,shift,0,把零件送到黄色位置。,-32.430144,63.363742,6.89615
+416,so101,352,test,0,把零件送到红色位置。,-31.504935,65.299217,4.036709
+416,so101,352,test,3,把零件送到绿色位置。,45.103479,-14.793431,1.468121
+416,so101,352,test,2,把零件送到蓝色位置。,-28.100139,-19.204096,1.293687
+416,so101,352,test,1,把零件送到黄色位置。,41.332973,67.809399,2.148046
+417,so101,353,test,0,Move it to the red slot.,-33.33406,64.661552,2.408474
+417,so101,353,test,3,Move it to the green slot.,44.570502,-15.061049,3.578615
+417,so101,353,test,2,Move it to the blue slot.,-29.094191,-19.099327,4.635951
+417,so101,353,test,1,Move it to the yellow slot.,39.80973,69.619676,3.381599
+418,so101,354,test,0,把零件送到红色位置。,-27.44044,63.55038,-0.295593
+418,so101,354,test,3,把零件送到绿色位置。,46.894438,-19.519312,0.94644
+418,so101,354,test,2,把零件送到蓝色位置。,-25.699749,-21.095526,-0.458608
+418,so101,354,test,1,把零件送到黄色位置。,46.122254,64.654562,1.580681
+419,so101,355,test,0,Move it to the red slot.,-30.765847,63.137654,0.400046
+419,so101,355,test,3,Move it to the green slot.,43.915206,-20.582668,-0.611057
+419,so101,355,test,2,Move it to the blue slot.,-29.42789,-21.233858,1.761664
+419,so101,355,test,1,Move it to the yellow slot.,42.700032,64.761647,-0.108316
+420,so101,356,test,0,把零件送到红色位置。,-26.946613,66.738601,1.532347
+420,so101,356,test,3,把零件送到绿色位置。,49.481558,-13.743554,2.000936
+420,so101,356,test,2,把零件送到蓝色位置。,-23.382047,-16.562826,2.600204
+420,so101,356,test,1,把零件送到黄色位置。,45.875663,70.194446,2.166996
+421,so101,357,test,0,Move it to the red slot.,-28.684077,65.627852,2.631827
+421,so101,357,test,3,Move it to the green slot.,49.990857,-12.641661,4.427678
+421,so101,357,test,2,Move it to the blue slot.,-22.955255,-17.338034,4.105873
+421,so101,357,test,1,Move it to the yellow slot.,42.971127,70.657601,4.321799
+422,so101,358,test,0,把零件送到红色位置。,-34.715276,63.854122,0.647433
+422,so101,358,test,3,把零件送到绿色位置。,41.333025,-17.604173,1.983747
+422,so101,358,test,2,把零件送到蓝色位置。,-30.676661,-19.231933,0.794885
+422,so101,358,test,1,把零件送到黄色位置。,38.699974,67.271096,2.074888
+423,so101,359,test,0,Move it to the red slot.,-33.549798,65.487594,2.385181
+423,so101,359,test,3,Move it to the green slot.,41.653791,-16.509345,1.719266
+423,so101,359,test,2,Move it to the blue slot.,-30.45178,-18.757634,0.107729
+423,so101,359,test,1,Move it to the yellow slot.,39.241226,68.040227,1.179369
+424,so101,360,test,1,Move it to the red slot.,45.127304,71.596363,2.451796
+424,so101,360,test,0,Move it to the green slot.,-26.890258,68.665766,2.58199
+424,so101,360,test,3,Move it to the blue slot.,48.78159,-12.998928,2.132514
+424,so101,360,test,2,Move it to the yellow slot.,-24.73971,-14.156575,3.120651
+425,so101,361,test,1,把零件送到红色位置。,43.839703,66.572994,-0.443107
+425,so101,361,test,0,把零件送到绿色位置。,-28.691782,67.974889,-2.367419
+425,so101,361,test,3,把零件送到蓝色位置。,43.07454,-16.305305,0.145747
+425,so101,361,test,2,把零件送到黄色位置。,-29.90487,-16.097437,-0.22893
+426,so101,362,test,1,Move it to the red slot.,45.745662,70.834255,0.23131
+426,so101,362,test,0,Move it to the green slot.,-27.412071,69.014473,-0.43149
+426,so101,362,test,3,Move it to the blue slot.,46.681678,-13.803239,-0.002588
+426,so101,362,test,2,Move it to the yellow slot.,-26.555954,-14.940733,1.776233
+427,so101,363,test,1,把零件送到红色位置。,47.469732,63.330838,-2.824869
+427,so101,363,test,0,把零件送到绿色位置。,-25.067159,64.986948,-0.294664
+427,so101,363,test,3,把零件送到蓝色位置。,45.394591,-20.47581,-1.540962
+427,so101,363,test,2,把零件送到黄色位置。,-27.240799,-18.957285,-2.596159
+428,so101,364,test,1,Move it to the red slot.,45.392072,70.185532,2.637424
+428,so101,364,test,0,Move it to the green slot.,-27.834093,66.326613,1.685208
+428,so101,364,test,3,Move it to the blue slot.,49.382113,-13.921782,3.67211
+428,so101,364,test,2,Move it to the yellow slot.,-23.933821,-18.74517,4.132393
+429,so101,365,test,1,把零件送到红色位置。,42.565096,70.935225,1.127873
+429,so101,365,test,0,把零件送到绿色位置。,-30.272196,68.929657,2.555731
+429,so101,365,test,3,把零件送到蓝色位置。,45.768179,-13.551418,-0.234618
+429,so101,365,test,2,把零件送到黄色位置。,-27.331763,-14.859484,0.009676
+430,so101,366,test,1,Move it to the red slot.,44.879721,65.744098,4.113684
+430,so101,366,test,0,Move it to the green slot.,-27.879395,61.450875,3.627339
+430,so101,366,test,3,Move it to the blue slot.,49.62674,-17.810883,2.391329
+430,so101,366,test,2,Move it to the yellow slot.,-22.001789,-22.496966,3.063305
+431,so101,367,test,1,把零件送到红色位置。,47.521351,66.127545,-0.290165
+431,so101,367,test,0,把零件送到绿色位置。,-26.378125,65.560713,-0.50291
+431,so101,367,test,3,把零件送到蓝色位置。,48.168552,-18.804982,-0.76415
+431,so101,367,test,2,把零件送到黄色位置。,-25.842988,-19.497076,1.163187
+432,so101,368,test,2,把零件送到红色位置。,-28.817303,-17.706899,2.216382
+432,so101,368,test,1,把零件送到绿色位置。,39.4061,69.885274,3.857595
+432,so101,368,test,0,把零件送到蓝色位置。,-33.441685,66.722559,3.847436
+432,so101,368,test,3,把零件送到黄色位置。,43.951086,-13.936322,2.144003
+433,so101,369,test,2,Move it to the red slot.,-25.955421,-18.966724,-0.907762
+433,so101,369,test,1,Move it to the green slot.,47.342657,62.609591,-0.197068
+433,so101,369,test,0,Move it to the blue slot.,-25.605848,64.144553,-2.356256
+433,so101,369,test,3,Move it to the yellow slot.,46.581839,-21.376922,-0.387374
+434,so101,370,test,2,把零件送到红色位置。,-28.346584,-18.069538,1.438354
+434,so101,370,test,1,把零件送到绿色位置。,44.383044,65.869593,-0.890039
+434,so101,370,test,0,把零件送到蓝色位置。,-28.674284,66.580267,0.741839
+434,so101,370,test,3,把零件送到黄色位置。,44.463729,-17.48397,-0.836073
+435,so101,371,test,2,Move it to the red slot.,-25.371591,-19.429864,3.859622
+435,so101,371,test,1,Move it to the green slot.,44.224125,68.774556,2.962525
+435,so101,371,test,0,Move it to the blue slot.,-29.919748,64.53492,2.330214
+435,so101,371,test,3,Move it to the yellow slot.,47.372587,-15.684929,1.702728
+436,so101,372,test,2,把零件送到红色位置。,-28.028509,-21.151335,-1.157492
+436,so101,372,test,1,把零件送到绿色位置。,45.741419,63.183191,0.256609
+436,so101,372,test,0,把零件送到蓝色位置。,-28.17891,63.226233,-1.441148
+436,so101,372,test,3,把零件送到黄色位置。,44.201511,-21.550396,0.794106
+437,so101,373,test,2,Move it to the red slot.,-21.243191,-21.638571,5.634965
+437,so101,373,test,1,Move it to the green slot.,44.001741,68.094943,3.679617
+437,so101,373,test,0,Move it to the blue slot.,-28.506628,61.939671,4.766634
+437,so101,373,test,3,Move it to the yellow slot.,51.736034,-15.308906,6.19002
+438,so101,374,test,2,把零件送到红色位置。,-27.439167,-17.726377,3.022302
+438,so101,374,test,1,把零件送到绿色位置。,42.044882,69.030296,2.633674
+438,so101,374,test,0,把零件送到蓝色位置。,-30.851693,65.703947,2.052597
+438,so101,374,test,3,把零件送到黄色位置。,44.993048,-14.955116,2.22368
+439,so101,375,test,2,Move it to the red slot.,-28.63284,-21.386978,1.969025
+439,so101,375,test,1,Move it to the green slot.,41.943034,64.332065,0.596732
+439,so101,375,test,0,Move it to the blue slot.,-31.144082,61.848853,1.988399
+439,so101,375,test,3,Move it to the yellow slot.,44.275414,-18.897851,1.962107
+440,so101,376,test,3,Move it to the red slot.,46.454507,-13.327802,4.585774
+440,so101,376,test,2,Move it to the green slot.,-25.652058,-18.636068,2.690181
+440,so101,376,test,1,Move it to the blue slot.,41.168471,70.66684,4.313072
+440,so101,376,test,0,Move it to the yellow slot.,-31.342458,65.282324,4.527567
+441,so101,377,test,3,把零件送到红色位置。,44.13101,-16.560638,-0.566371
+441,so101,377,test,2,把零件送到绿色位置。,-29.222908,-16.588743,-0.957941
+441,so101,377,test,1,把零件送到蓝色位置。,45.593797,67.485996,-0.90027
+441,so101,377,test,0,把零件送到黄色位置。,-28.062523,68.362094,-0.568451
+442,so101,378,test,3,Move it to the red slot.,44.122877,-18.766765,-2.398393
+442,so101,378,test,2,Move it to the green slot.,-29.779625,-14.08701,-2.210275
+442,so101,378,test,1,Move it to the blue slot.,48.376568,64.685059,-1.855253
+442,so101,378,test,0,Move it to the yellow slot.,-24.671153,68.663941,-2.236948
+443,so101,379,test,3,把零件送到红色位置。,43.405775,-20.448074,-2.441864
+443,so101,379,test,2,把零件送到绿色位置。,-29.107058,-16.738661,-4.266334
+443,so101,379,test,1,把零件送到蓝色位置。,48.400993,63.636125,-4.947187
+443,so101,379,test,0,把零件送到黄色位置。,-24.485443,68.313297,-2.130091
+444,so101,380,test,3,Move it to the red slot.,46.198127,-17.169515,4.186934
+444,so101,380,test,2,Move it to the green slot.,-26.374666,-21.817839,3.592473
+444,so101,380,test,1,Move it to the blue slot.,40.555925,67.405606,2.873966
+444,so101,380,test,0,Move it to the yellow slot.,-31.601642,61.900822,4.861615
+445,so101,381,test,3,把零件送到红色位置。,45.671424,-16.163557,-0.71562
+445,so101,381,test,2,把零件送到绿色位置。,-27.280738,-14.700236,-0.967936
+445,so101,381,test,1,把零件送到蓝色位置。,46.855953,68.262993,-0.967381
+445,so101,381,test,0,把零件送到黄色位置。,-25.642433,69.091199,0.401846
+446,so101,382,test,3,Move it to the red slot.,44.863597,-14.021333,4.849334
+446,so101,382,test,2,Move it to the green slot.,-28.44705,-20.16286,5.822599
+446,so101,382,test,1,Move it to the blue slot.,37.91519,69.182079,5.329569
+446,so101,382,test,0,Move it to the yellow slot.,-34.702776,63.009807,4.590798
+447,so101,383,test,3,把零件送到红色位置。,43.757815,-21.327843,-1.472131
+447,so101,383,test,2,把零件送到绿色位置。,-29.601259,-19.416833,-2.015638
+447,so101,383,test,1,把零件送到蓝色位置。,46.896972,61.708446,-1.192982
+447,so101,383,test,0,把零件送到黄色位置。,-26.572999,64.688289,-0.838966
+448,so101,384,shift,0,把零件送到红色位置。,-30.203694,63.170012,5.367184
+448,so101,384,shift,3,把零件送到绿色位置。,50.558807,-13.057553,4.555668
+448,so101,384,shift,2,把零件送到蓝色位置。,-21.757075,-19.843115,7.098915
+448,so101,384,shift,1,把零件送到黄色位置。,42.391268,71.026144,6.911323
+449,so101,385,shift,0,Move it to the red slot.,-31.072058,64.157254,5.819698
+449,so101,385,shift,3,Move it to the green slot.,49.762448,-11.483142,4.854237
+449,so101,385,shift,2,Move it to the blue slot.,-23.134549,-18.473972,6.661794
+449,so101,385,shift,1,Move it to the yellow slot.,41.619618,71.974048,5.87788
+450,so101,386,shift,0,把零件送到红色位置。,-32.280428,62.164679,4.698886
+450,so101,386,shift,3,把零件送到绿色位置。,48.416901,-15.14173,6.497477
+450,so101,386,shift,2,把零件送到蓝色位置。,-23.410861,-22.529269,4.950573
+450,so101,386,shift,1,把零件送到黄色位置。,40.498946,68.780016,6.03789
+451,so101,387,shift,0,Move it to the red slot.,-34.210081,63.621412,6.038193
+451,so101,387,shift,3,Move it to the green slot.,47.060998,-13.946904,4.386258
+451,so101,387,shift,2,Move it to the blue slot.,-26.217557,-20.548886,6.265044
+451,so101,387,shift,1,Move it to the yellow slot.,37.871687,70.112075,4.103531
+452,so101,388,shift,0,把零件送到红色位置。,-31.40401,60.909363,5.214151
+452,so101,388,shift,3,把零件送到绿色位置。,50.624246,-15.530735,6.273829
+452,so101,388,shift,2,把零件送到蓝色位置。,-23.11012,-22.564135,4.450418
+452,so101,388,shift,1,把零件送到黄色位置。,41.502691,67.347417,6.262159
+453,so101,389,shift,0,Move it to the red slot.,-33.572599,61.726325,4.885552
+453,so101,389,shift,3,Move it to the green slot.,48.111794,-13.601991,6.656361
+453,so101,389,shift,2,Move it to the blue slot.,-24.477888,-21.968728,5.607123
+453,so101,389,shift,1,Move it to the yellow slot.,39.304584,69.460353,5.984936
+454,so101,390,shift,0,把零件送到红色位置。,-33.371915,63.558558,6.339544
+454,so101,390,shift,3,把零件送到绿色位置。,48.293836,-11.997408,7.246314
+454,so101,390,shift,2,把零件送到蓝色位置。,-23.3997,-19.952588,5.361964
+454,so101,390,shift,1,把零件送到黄色位置。,39.454069,71.372175,7.389882
+455,so101,391,shift,0,Move it to the red slot.,-32.892599,62.405902,5.76847
+455,so101,391,shift,3,Move it to the green slot.,47.172405,-14.725293,5.691852
+455,so101,391,shift,2,Move it to the blue slot.,-24.993017,-21.929906,4.707083
+455,so101,391,shift,1,Move it to the yellow slot.,38.675451,69.052091,6.37072
+456,so101,392,shift,1,Move it to the red slot.,40.910306,68.729097,6.332483
+456,so101,392,shift,0,Move it to the green slot.,-30.527733,60.685519,6.367621
+456,so101,392,shift,3,Move it to the blue slot.,50.460409,-14.758346,6.977079
+456,so101,392,shift,2,Move it to the yellow slot.,-22.294018,-22.795294,5.956734
+457,so101,393,shift,1,把零件送到红色位置。,38.578754,67.675287,4.208067
+457,so101,393,shift,0,把零件送到绿色位置。,-33.726657,61.578038,6.806221
+457,so101,393,shift,3,把零件送到蓝色位置。,47.126473,-16.018059,5.689942
+457,so101,393,shift,2,把零件送到黄色位置。,-26.435415,-22.535645,4.772088
+458,so101,394,shift,1,Move it to the red slot.,38.899101,69.980385,6.931707
+458,so101,394,shift,0,Move it to the green slot.,-33.678315,63.832541,4.933
+458,so101,394,shift,3,Move it to the blue slot.,48.071865,-12.742402,6.882151
+458,so101,394,shift,2,Move it to the yellow slot.,-25.023753,-19.268588,4.808137
+459,so101,395,shift,1,把零件送到红色位置。,40.146802,69.511236,4.580144
+459,so101,395,shift,0,把零件送到绿色位置。,-32.464171,62.767217,4.940703
+459,so101,395,shift,3,把零件送到蓝色位置。,49.719554,-12.490993,7.053435
+459,so101,395,shift,2,把零件送到黄色位置。,-23.070517,-20.286877,6.320327
+460,so101,396,shift,1,Move it to the red slot.,39.772645,68.594773,5.320814
+460,so101,396,shift,0,Move it to the green slot.,-33.360221,62.011123,6.303074
+460,so101,396,shift,3,Move it to the blue slot.,46.154742,-15.169348,4.146341
+460,so101,396,shift,2,Move it to the yellow slot.,-25.411085,-21.458283,3.827797
+461,so101,397,shift,1,把零件送到红色位置。,42.416371,70.948956,5.766121
+461,so101,397,shift,0,把零件送到绿色位置。,-29.467707,64.026179,4.8495
+461,so101,397,shift,3,把零件送到蓝色位置。,51.744153,-11.890406,6.813096
+461,so101,397,shift,2,把零件送到黄色位置。,-20.986178,-20.5931,7.103834
+462,so101,398,shift,1,Move it to the red slot.,40.179832,70.907756,6.160735
+462,so101,398,shift,0,Move it to the green slot.,-31.824425,63.612863,5.81487
+462,so101,398,shift,3,Move it to the blue slot.,49.100854,-12.513871,5.279031
+462,so101,398,shift,2,Move it to the yellow slot.,-23.632315,-19.475263,6.845974
+463,so101,399,shift,1,把零件送到红色位置。,38.191132,71.224596,6.015559
+463,so101,399,shift,0,把零件送到绿色位置。,-34.114135,63.978812,7.103368
+463,so101,399,shift,3,把零件送到蓝色位置。,47.118566,-12.452578,5.508202
+463,so101,399,shift,2,把零件送到黄色位置。,-26.136091,-19.431813,5.885578
+464,so101,400,shift,2,把零件送到红色位置。,-25.581054,-21.210085,5.885763
+464,so101,400,shift,1,把零件送到绿色位置。,38.331595,70.45646,5.408337
+464,so101,400,shift,0,把零件送到蓝色位置。,-34.40282,62.365594,5.315708
+464,so101,400,shift,3,把零件送到黄色位置。,47.70775,-13.120782,5.334701
+465,so101,401,shift,2,Move it to the red slot.,-30.338647,-15.479468,-4.037651
+465,so101,401,shift,1,Move it to the green slot.,49.84466,62.639377,-4.803703
+465,so101,401,shift,0,Move it to the blue slot.,-22.202953,68.251839,-5.180443
+465,so101,401,shift,3,Move it to the yellow slot.,42.326048,-20.677468,-5.452335
+466,so101,402,shift,2,把零件送到红色位置。,-27.897373,-16.055374,-6.374628
+466,so101,402,shift,1,把零件送到绿色位置。,51.97162,60.229967,-4.245405
+466,so101,402,shift,0,把零件送到蓝色位置。,-20.306485,67.451379,-6.797171
+466,so101,402,shift,3,把零件送到黄色位置。,45.120612,-22.312763,-6.239019
+467,so101,403,shift,2,Move it to the red slot.,-23.55055,-21.606593,7.072265
+467,so101,403,shift,1,Move it to the green slot.,38.407753,70.34508,6.327287
+467,so101,403,shift,0,Move it to the blue slot.,-32.914412,61.89723,5.57968
+467,so101,403,shift,3,Move it to the yellow slot.,48.880321,-12.484511,6.134474
+468,so101,404,shift,2,把零件送到红色位置。,-21.462349,-22.266125,5.14723
+468,so101,404,shift,1,把零件送到绿色位置。,42.38699,67.957175,4.784315
+468,so101,404,shift,0,把零件送到蓝色位置。,-29.699557,60.895964,5.08265
+468,so101,404,shift,3,把零件送到黄色位置。,49.970625,-14.863759,6.383239
+469,so101,405,shift,2,Move it to the red slot.,-22.176639,-21.745717,4.712559
+469,so101,405,shift,1,Move it to the green slot.,41.077682,69.224702,5.64682
+469,so101,405,shift,0,Move it to the blue slot.,-31.363267,61.39959,5.009877
+469,so101,405,shift,3,Move it to the yellow slot.,50.556414,-15.1612,6.647448
+470,so101,406,shift,2,把零件送到红色位置。,-22.718939,-19.920963,6.223707
+470,so101,406,shift,1,把零件送到绿色位置。,41.421108,70.462803,4.016733
+470,so101,406,shift,0,把零件送到蓝色位置。,-30.669673,63.314414,5.367892
+470,so101,406,shift,3,把零件送到黄色位置。,49.937138,-13.135181,4.179965
+471,so101,407,shift,2,Move it to the red slot.,-22.928649,-19.012064,6.87314
+471,so101,407,shift,1,Move it to the green slot.,42.011539,71.687754,4.418248
+471,so101,407,shift,0,Move it to the blue slot.,-31.131794,65.376798,6.438049
+471,so101,407,shift,3,Move it to the yellow slot.,49.829104,-11.056094,4.710305
+472,so101,408,shift,3,Move it to the red slot.,47.639841,-13.87607,6.993231
+472,so101,408,shift,2,Move it to the green slot.,-24.167503,-20.102888,4.718384
+472,so101,408,shift,1,Move it to the blue slot.,39.89554,69.300511,5.751281
+472,so101,408,shift,0,Move it to the yellow slot.,-33.235093,63.267537,4.386343
+473,so101,409,shift,3,把零件送到红色位置。,48.683467,-15.013281,5.988856
+473,so101,409,shift,2,把零件送到绿色位置。,-23.10726,-21.179022,3.712349
+473,so101,409,shift,1,把零件送到蓝色位置。,41.898871,68.69502,5.06433
+473,so101,409,shift,0,把零件送到黄色位置。,-30.636524,63.347945,6.200143
+474,so101,410,shift,3,Move it to the red slot.,43.323657,-20.991207,-6.815806
+474,so101,410,shift,2,Move it to the green slot.,-30.642946,-13.287293,-7.510603
+474,so101,410,shift,1,Move it to the blue slot.,50.726834,61.648059,-6.126483
+474,so101,410,shift,0,Move it to the yellow slot.,-20.838491,69.220824,-4.627073
+475,so101,411,shift,3,把零件送到红色位置。,46.547921,-14.659084,5.102892
+475,so101,411,shift,2,把零件送到绿色位置。,-26.940627,-20.942464,6.772632
+475,so101,411,shift,1,把零件送到蓝色位置。,37.69848,68.683977,6.047046
+475,so101,411,shift,0,把零件送到黄色位置。,-34.67092,62.942602,4.745504
+476,so101,412,shift,3,Move it to the red slot.,46.368872,-14.740299,4.497288
+476,so101,412,shift,2,Move it to the green slot.,-26.395048,-20.772521,5.992294
+476,so101,412,shift,1,Move it to the blue slot.,39.266913,68.931128,4.875626
+476,so101,412,shift,0,Move it to the yellow slot.,-33.965918,63.35415,3.752224
+477,so101,413,shift,3,把零件送到红色位置。,48.134618,-14.243118,6.907925
+477,so101,413,shift,2,把零件送到绿色位置。,-24.180386,-21.616628,6.362849
+477,so101,413,shift,1,把零件送到蓝色位置。,39.974693,69.161977,5.725841
+477,so101,413,shift,0,把零件送到黄色位置。,-32.952237,61.818713,6.328652
+478,so101,414,shift,3,Move it to the red slot.,42.8755,-21.391199,-5.743576
+478,so101,414,shift,2,Move it to the green slot.,-30.730421,-13.631281,-6.583191
+478,so101,414,shift,1,Move it to the blue slot.,51.464743,63.261321,-6.492745
+478,so101,414,shift,0,Move it to the yellow slot.,-22.45524,69.694633,-7.056593
+479,so101,415,shift,3,把零件送到红色位置。,48.108898,-11.594847,5.920742
+479,so101,415,shift,2,把零件送到绿色位置。,-24.25725,-20.178625,7.164261
+479,so101,415,shift,1,把零件送到蓝色位置。,39.285233,70.852399,6.673209
+479,so101,415,shift,0,把零件送到黄色位置。,-32.430144,63.363742,6.89615
