@@ -1,0 +1,801 @@
+frame,order,affected,policy,fault,method,status,steps,completed,injected,accepted,complete,success,proper_stop,wrong_slot,attempts,protocol
+352,red yellow blue,red,flex,busy,fixed,end,4,yellow blue,1,2,0,0,0,0,2,0
+352,red yellow blue,red,flex,busy,no_memory,duplicate,4,yellow red,1,2,0,0,0,0,2,0
+352,red yellow blue,red,flex,busy,oracle,end,5,yellow red blue,1,3,1,1,0,0,3,1
+352,red yellow blue,red,flex,busy,recheck,end,5,yellow red blue,1,3,1,1,0,0,3,1
+352,red yellow blue,red,flex,busy,rules,end,5,yellow red blue,1,3,1,1,0,0,3,1
+352,red yellow blue,red,flex,busy,vlm,end,5,yellow red blue,1,3,1,1,0,0,3,1
+352,red yellow blue,red,flex,clean,fixed,end,4,red yellow blue,0,3,1,1,0,0,3,1
+352,red yellow blue,red,flex,clean,no_memory,duplicate,3,red yellow,0,2,0,0,0,0,2,0
+352,red yellow blue,red,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+352,red yellow blue,red,flex,clean,oracle,end,4,red yellow blue,0,3,1,1,0,0,3,1
+352,red yellow blue,red,flex,clean,recheck,end,4,red yellow blue,0,3,1,1,0,0,3,1
+352,red yellow blue,red,flex,clean,rules,end,4,red yellow blue,0,3,1,1,0,0,3,1
+352,red yellow blue,red,flex,clean,vlm,end,4,red yellow blue,0,3,1,1,0,0,3,1
+352,red yellow blue,red,flex,persistent,fixed,end,4,yellow blue,1,2,0,0,0,0,3,0
+352,red yellow blue,red,flex,persistent,no_memory,exhausted,3,,1,0,0,0,0,0,2,0
+352,red yellow blue,red,flex,persistent,oracle,stop,3,,1,0,0,0,1,0,2,1
+352,red yellow blue,red,flex,persistent,recheck,stop,3,,1,0,0,0,1,0,2,1
+352,red yellow blue,red,flex,persistent,rules,stop,3,,1,0,0,0,1,0,2,1
+352,red yellow blue,red,flex,persistent,vlm,stop,3,,1,0,0,0,1,0,2,1
+352,red yellow blue,red,flex,reject,fixed,end,4,yellow blue,1,2,0,0,0,0,3,0
+352,red yellow blue,red,flex,reject,no_memory,duplicate,4,red yellow,1,2,0,0,0,0,3,0
+352,red yellow blue,red,flex,reject,oracle,end,5,red yellow blue,1,3,1,1,0,0,4,1
+352,red yellow blue,red,flex,reject,recheck,end,5,red yellow blue,1,3,1,1,0,0,4,1
+352,red yellow blue,red,flex,reject,rules,end,5,red yellow blue,1,3,1,1,0,0,4,1
+352,red yellow blue,red,flex,reject,vlm,end,5,red yellow blue,1,3,1,1,0,0,4,1
+352,red yellow blue,red,strict,busy,fixed,end,4,yellow blue,1,2,0,0,0,0,2,0
+352,red yellow blue,red,strict,busy,no_memory,duplicate,5,red yellow,1,2,0,0,0,0,2,0
+352,red yellow blue,red,strict,busy,oracle,end,6,red yellow blue,1,3,1,1,0,0,3,1
+352,red yellow blue,red,strict,busy,recheck,end,6,red yellow blue,1,3,1,1,0,0,3,1
+352,red yellow blue,red,strict,busy,rules,end,6,red yellow blue,1,3,1,1,0,0,3,1
+352,red yellow blue,red,strict,busy,vlm,end,6,red yellow blue,1,3,1,1,0,0,3,1
+352,red yellow blue,red,strict,clean,fixed,end,4,red yellow blue,0,3,1,1,0,0,3,1
+352,red yellow blue,red,strict,clean,no_memory,duplicate,3,red yellow,0,2,0,0,0,0,2,0
+352,red yellow blue,red,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+352,red yellow blue,red,strict,clean,oracle,end,4,red yellow blue,0,3,1,1,0,0,3,1
+352,red yellow blue,red,strict,clean,recheck,end,4,red yellow blue,0,3,1,1,0,0,3,1
+352,red yellow blue,red,strict,clean,rules,end,4,red yellow blue,0,3,1,1,0,0,3,1
+352,red yellow blue,red,strict,clean,vlm,end,4,red yellow blue,0,3,1,1,0,0,3,1
+352,red yellow blue,red,strict,persistent,fixed,end,4,yellow blue,1,2,0,0,0,0,3,0
+352,red yellow blue,red,strict,persistent,no_memory,exhausted,3,,1,0,0,0,0,0,2,0
+352,red yellow blue,red,strict,persistent,oracle,stop,3,,1,0,0,0,1,0,2,1
+352,red yellow blue,red,strict,persistent,recheck,stop,3,,1,0,0,0,1,0,2,1
+352,red yellow blue,red,strict,persistent,rules,stop,3,,1,0,0,0,1,0,2,1
+352,red yellow blue,red,strict,persistent,vlm,stop,3,,1,0,0,0,1,0,2,1
+352,red yellow blue,red,strict,reject,fixed,end,4,yellow blue,1,2,0,0,0,0,3,0
+352,red yellow blue,red,strict,reject,no_memory,duplicate,4,red yellow,1,2,0,0,0,0,3,0
+352,red yellow blue,red,strict,reject,oracle,end,5,red yellow blue,1,3,1,1,0,0,4,1
+352,red yellow blue,red,strict,reject,recheck,end,5,red yellow blue,1,3,1,1,0,0,4,1
+352,red yellow blue,red,strict,reject,rules,end,5,red yellow blue,1,3,1,1,0,0,4,1
+352,red yellow blue,red,strict,reject,vlm,end,5,red yellow blue,1,3,1,1,0,0,4,1
+356,green red yellow,red,flex,busy,fixed,end,4,green yellow,1,2,0,0,0,0,2,0
+356,green red yellow,red,flex,busy,no_memory,duplicate,4,green yellow,1,2,0,0,0,0,2,0
+356,green red yellow,red,flex,busy,oracle,end,5,green yellow red,1,3,1,1,0,0,3,1
+356,green red yellow,red,flex,busy,recheck,end,5,green yellow red,1,3,1,1,0,0,3,1
+356,green red yellow,red,flex,busy,rules,end,5,green yellow red,1,3,1,1,0,0,3,1
+356,green red yellow,red,flex,busy,vlm,end,5,green yellow red,1,3,1,1,0,0,3,1
+356,green red yellow,red,flex,clean,fixed,end,4,green red yellow,0,3,1,1,0,0,3,1
+356,green red yellow,red,flex,clean,no_memory,duplicate,3,green red,0,2,0,0,0,0,2,0
+356,green red yellow,red,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+356,green red yellow,red,flex,clean,oracle,end,4,green red yellow,0,3,1,1,0,0,3,1
+356,green red yellow,red,flex,clean,recheck,end,4,green red yellow,0,3,1,1,0,0,3,1
+356,green red yellow,red,flex,clean,rules,end,4,green red yellow,0,3,1,1,0,0,3,1
+356,green red yellow,red,flex,clean,vlm,end,4,green red yellow,0,3,1,1,0,0,3,1
+356,green red yellow,red,flex,persistent,fixed,end,4,green yellow,1,2,0,0,0,0,3,0
+356,green red yellow,red,flex,persistent,no_memory,duplicate,3,green,1,1,0,0,0,0,2,0
+356,green red yellow,red,flex,persistent,oracle,stop,4,green,1,1,0,0,1,0,3,1
+356,green red yellow,red,flex,persistent,recheck,stop,4,green,1,1,0,0,1,0,3,1
+356,green red yellow,red,flex,persistent,rules,stop,4,green,1,1,0,0,1,0,3,1
+356,green red yellow,red,flex,persistent,vlm,stop,4,green,1,1,0,0,1,0,3,1
+356,green red yellow,red,flex,reject,fixed,end,4,green yellow,1,2,0,0,0,0,3,0
+356,green red yellow,red,flex,reject,no_memory,duplicate,3,green,1,1,0,0,0,0,2,0
+356,green red yellow,red,flex,reject,oracle,end,5,green red yellow,1,3,1,1,0,0,4,1
+356,green red yellow,red,flex,reject,recheck,end,5,green red yellow,1,3,1,1,0,0,4,1
+356,green red yellow,red,flex,reject,rules,end,5,green red yellow,1,3,1,1,0,0,4,1
+356,green red yellow,red,flex,reject,vlm,end,5,green red yellow,1,3,1,1,0,0,4,1
+356,green red yellow,red,strict,busy,fixed,end,4,green yellow,1,2,0,0,0,0,2,0
+356,green red yellow,red,strict,busy,no_memory,duplicate,4,green,1,1,0,0,0,0,1,0
+356,green red yellow,red,strict,busy,oracle,end,6,green red yellow,1,3,1,1,0,0,3,1
+356,green red yellow,red,strict,busy,recheck,end,6,green red yellow,1,3,1,1,0,0,3,1
+356,green red yellow,red,strict,busy,rules,end,6,green red yellow,1,3,1,1,0,0,3,1
+356,green red yellow,red,strict,busy,vlm,end,6,green red yellow,1,3,1,1,0,0,3,1
+356,green red yellow,red,strict,clean,fixed,end,4,green red yellow,0,3,1,1,0,0,3,1
+356,green red yellow,red,strict,clean,no_memory,duplicate,3,green red,0,2,0,0,0,0,2,0
+356,green red yellow,red,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+356,green red yellow,red,strict,clean,oracle,end,4,green red yellow,0,3,1,1,0,0,3,1
+356,green red yellow,red,strict,clean,recheck,end,4,green red yellow,0,3,1,1,0,0,3,1
+356,green red yellow,red,strict,clean,rules,end,4,green red yellow,0,3,1,1,0,0,3,1
+356,green red yellow,red,strict,clean,vlm,end,4,green red yellow,0,3,1,1,0,0,3,1
+356,green red yellow,red,strict,persistent,fixed,end,4,green yellow,1,2,0,0,0,0,3,0
+356,green red yellow,red,strict,persistent,no_memory,duplicate,3,green,1,1,0,0,0,0,2,0
+356,green red yellow,red,strict,persistent,oracle,stop,4,green,1,1,0,0,1,0,3,1
+356,green red yellow,red,strict,persistent,recheck,stop,4,green,1,1,0,0,1,0,3,1
+356,green red yellow,red,strict,persistent,rules,stop,4,green,1,1,0,0,1,0,3,1
+356,green red yellow,red,strict,persistent,vlm,stop,4,green,1,1,0,0,1,0,3,1
+356,green red yellow,red,strict,reject,fixed,end,4,green yellow,1,2,0,0,0,0,3,0
+356,green red yellow,red,strict,reject,no_memory,duplicate,3,green,1,1,0,0,0,0,2,0
+356,green red yellow,red,strict,reject,oracle,end,5,green red yellow,1,3,1,1,0,0,4,1
+356,green red yellow,red,strict,reject,recheck,end,5,green red yellow,1,3,1,1,0,0,4,1
+356,green red yellow,red,strict,reject,rules,end,5,green red yellow,1,3,1,1,0,0,4,1
+356,green red yellow,red,strict,reject,vlm,end,5,green red yellow,1,3,1,1,0,0,4,1
+360,blue green red,red,flex,busy,fixed,end,4,blue green,1,2,0,0,0,0,2,0
+360,blue green red,red,flex,busy,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+360,blue green red,red,flex,busy,oracle,end,6,blue green red,1,3,1,1,0,0,3,1
+360,blue green red,red,flex,busy,recheck,end,6,blue green red,1,3,1,1,0,0,3,1
+360,blue green red,red,flex,busy,rules,end,6,blue green red,1,3,1,1,0,0,3,1
+360,blue green red,red,flex,busy,vlm,end,6,blue green red,1,3,1,1,0,0,3,1
+360,blue green red,red,flex,clean,fixed,end,4,blue green red,0,3,1,1,0,0,3,1
+360,blue green red,red,flex,clean,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+360,blue green red,red,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+360,blue green red,red,flex,clean,oracle,end,4,blue green red,0,3,1,1,0,0,3,1
+360,blue green red,red,flex,clean,recheck,end,4,blue green red,0,3,1,1,0,0,3,1
+360,blue green red,red,flex,clean,rules,end,4,blue green red,0,3,1,1,0,0,3,1
+360,blue green red,red,flex,clean,vlm,end,4,blue green red,0,3,1,1,0,0,3,1
+360,blue green red,red,flex,persistent,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+360,blue green red,red,flex,persistent,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+360,blue green red,red,flex,persistent,oracle,stop,5,blue green,1,2,0,0,1,0,4,1
+360,blue green red,red,flex,persistent,recheck,stop,5,blue green,1,2,0,0,1,0,4,1
+360,blue green red,red,flex,persistent,rules,stop,5,blue green,1,2,0,0,1,0,4,1
+360,blue green red,red,flex,persistent,vlm,stop,5,blue green,1,2,0,0,1,0,4,1
+360,blue green red,red,flex,reject,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+360,blue green red,red,flex,reject,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+360,blue green red,red,flex,reject,oracle,end,5,blue green red,1,3,1,1,0,0,4,1
+360,blue green red,red,flex,reject,recheck,end,5,blue green red,1,3,1,1,0,0,4,1
+360,blue green red,red,flex,reject,rules,end,5,blue green red,1,3,1,1,0,0,4,1
+360,blue green red,red,flex,reject,vlm,end,5,blue green red,1,3,1,1,0,0,4,1
+360,blue green red,red,strict,busy,fixed,end,4,blue green,1,2,0,0,0,0,2,0
+360,blue green red,red,strict,busy,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+360,blue green red,red,strict,busy,oracle,end,6,blue green red,1,3,1,1,0,0,3,1
+360,blue green red,red,strict,busy,recheck,end,6,blue green red,1,3,1,1,0,0,3,1
+360,blue green red,red,strict,busy,rules,end,6,blue green red,1,3,1,1,0,0,3,1
+360,blue green red,red,strict,busy,vlm,end,6,blue green red,1,3,1,1,0,0,3,1
+360,blue green red,red,strict,clean,fixed,end,4,blue green red,0,3,1,1,0,0,3,1
+360,blue green red,red,strict,clean,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+360,blue green red,red,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+360,blue green red,red,strict,clean,oracle,end,4,blue green red,0,3,1,1,0,0,3,1
+360,blue green red,red,strict,clean,recheck,end,4,blue green red,0,3,1,1,0,0,3,1
+360,blue green red,red,strict,clean,rules,end,4,blue green red,0,3,1,1,0,0,3,1
+360,blue green red,red,strict,clean,vlm,end,4,blue green red,0,3,1,1,0,0,3,1
+360,blue green red,red,strict,persistent,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+360,blue green red,red,strict,persistent,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+360,blue green red,red,strict,persistent,oracle,stop,5,blue green,1,2,0,0,1,0,4,1
+360,blue green red,red,strict,persistent,recheck,stop,5,blue green,1,2,0,0,1,0,4,1
+360,blue green red,red,strict,persistent,rules,stop,5,blue green,1,2,0,0,1,0,4,1
+360,blue green red,red,strict,persistent,vlm,stop,5,blue green,1,2,0,0,1,0,4,1
+360,blue green red,red,strict,reject,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+360,blue green red,red,strict,reject,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+360,blue green red,red,strict,reject,oracle,end,5,blue green red,1,3,1,1,0,0,4,1
+360,blue green red,red,strict,reject,recheck,end,5,blue green red,1,3,1,1,0,0,4,1
+360,blue green red,red,strict,reject,rules,end,5,blue green red,1,3,1,1,0,0,4,1
+360,blue green red,red,strict,reject,vlm,end,5,blue green red,1,3,1,1,0,0,4,1
+364,yellow blue green,yellow,flex,busy,fixed,end,4,blue green,1,2,0,0,0,0,2,0
+364,yellow blue green,yellow,flex,busy,no_memory,duplicate,4,blue yellow,1,2,0,0,0,0,2,0
+364,yellow blue green,yellow,flex,busy,oracle,end,5,blue yellow green,1,3,1,1,0,0,3,1
+364,yellow blue green,yellow,flex,busy,recheck,end,5,blue yellow green,1,3,1,1,0,0,3,1
+364,yellow blue green,yellow,flex,busy,rules,end,5,blue yellow green,1,3,1,1,0,0,3,1
+364,yellow blue green,yellow,flex,busy,vlm,end,5,blue yellow green,1,3,1,1,0,0,3,1
+364,yellow blue green,yellow,flex,clean,fixed,end,4,yellow blue green,0,3,1,1,0,0,3,1
+364,yellow blue green,yellow,flex,clean,no_memory,duplicate,3,yellow blue,0,2,0,0,0,0,2,0
+364,yellow blue green,yellow,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+364,yellow blue green,yellow,flex,clean,oracle,end,4,yellow blue green,0,3,1,1,0,0,3,1
+364,yellow blue green,yellow,flex,clean,recheck,end,4,yellow blue green,0,3,1,1,0,0,3,1
+364,yellow blue green,yellow,flex,clean,rules,end,4,yellow blue green,0,3,1,1,0,0,3,1
+364,yellow blue green,yellow,flex,clean,vlm,end,4,yellow blue green,0,3,1,1,0,0,3,1
+364,yellow blue green,yellow,flex,persistent,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+364,yellow blue green,yellow,flex,persistent,no_memory,exhausted,3,,1,0,0,0,0,0,2,0
+364,yellow blue green,yellow,flex,persistent,oracle,stop,3,,1,0,0,0,1,0,2,1
+364,yellow blue green,yellow,flex,persistent,recheck,stop,3,,1,0,0,0,1,0,2,1
+364,yellow blue green,yellow,flex,persistent,rules,stop,3,,1,0,0,0,1,0,2,1
+364,yellow blue green,yellow,flex,persistent,vlm,stop,3,,1,0,0,0,1,0,2,1
+364,yellow blue green,yellow,flex,reject,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+364,yellow blue green,yellow,flex,reject,no_memory,duplicate,4,yellow blue,1,2,0,0,0,0,3,0
+364,yellow blue green,yellow,flex,reject,oracle,end,5,yellow blue green,1,3,1,1,0,0,4,1
+364,yellow blue green,yellow,flex,reject,recheck,end,5,yellow blue green,1,3,1,1,0,0,4,1
+364,yellow blue green,yellow,flex,reject,rules,end,5,yellow blue green,1,3,1,1,0,0,4,1
+364,yellow blue green,yellow,flex,reject,vlm,end,5,yellow blue green,1,3,1,1,0,0,4,1
+364,yellow blue green,yellow,strict,busy,fixed,end,4,blue green,1,2,0,0,0,0,2,0
+364,yellow blue green,yellow,strict,busy,no_memory,duplicate,5,yellow blue,1,2,0,0,0,0,2,0
+364,yellow blue green,yellow,strict,busy,oracle,end,6,yellow blue green,1,3,1,1,0,0,3,1
+364,yellow blue green,yellow,strict,busy,recheck,end,6,yellow blue green,1,3,1,1,0,0,3,1
+364,yellow blue green,yellow,strict,busy,rules,end,6,yellow blue green,1,3,1,1,0,0,3,1
+364,yellow blue green,yellow,strict,busy,vlm,end,6,yellow blue green,1,3,1,1,0,0,3,1
+364,yellow blue green,yellow,strict,clean,fixed,end,4,yellow blue green,0,3,1,1,0,0,3,1
+364,yellow blue green,yellow,strict,clean,no_memory,duplicate,3,yellow blue,0,2,0,0,0,0,2,0
+364,yellow blue green,yellow,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+364,yellow blue green,yellow,strict,clean,oracle,end,4,yellow blue green,0,3,1,1,0,0,3,1
+364,yellow blue green,yellow,strict,clean,recheck,end,4,yellow blue green,0,3,1,1,0,0,3,1
+364,yellow blue green,yellow,strict,clean,rules,end,4,yellow blue green,0,3,1,1,0,0,3,1
+364,yellow blue green,yellow,strict,clean,vlm,end,4,yellow blue green,0,3,1,1,0,0,3,1
+364,yellow blue green,yellow,strict,persistent,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+364,yellow blue green,yellow,strict,persistent,no_memory,exhausted,3,,1,0,0,0,0,0,2,0
+364,yellow blue green,yellow,strict,persistent,oracle,stop,3,,1,0,0,0,1,0,2,1
+364,yellow blue green,yellow,strict,persistent,recheck,stop,3,,1,0,0,0,1,0,2,1
+364,yellow blue green,yellow,strict,persistent,rules,stop,3,,1,0,0,0,1,0,2,1
+364,yellow blue green,yellow,strict,persistent,vlm,stop,3,,1,0,0,0,1,0,2,1
+364,yellow blue green,yellow,strict,reject,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+364,yellow blue green,yellow,strict,reject,no_memory,duplicate,4,yellow blue,1,2,0,0,0,0,3,0
+364,yellow blue green,yellow,strict,reject,oracle,end,5,yellow blue green,1,3,1,1,0,0,4,1
+364,yellow blue green,yellow,strict,reject,recheck,end,5,yellow blue green,1,3,1,1,0,0,4,1
+364,yellow blue green,yellow,strict,reject,rules,end,5,yellow blue green,1,3,1,1,0,0,4,1
+364,yellow blue green,yellow,strict,reject,vlm,end,5,yellow blue green,1,3,1,1,0,0,4,1
+369,green red yellow,red,flex,busy,fixed,end,4,green yellow,1,2,0,0,0,0,2,0
+369,green red yellow,red,flex,busy,no_memory,duplicate,4,green yellow,1,2,0,0,0,0,2,0
+369,green red yellow,red,flex,busy,oracle,end,5,green yellow red,1,3,1,1,0,0,3,1
+369,green red yellow,red,flex,busy,recheck,end,5,green yellow red,1,3,1,1,0,0,3,1
+369,green red yellow,red,flex,busy,rules,end,5,green yellow red,1,3,1,1,0,0,3,1
+369,green red yellow,red,flex,busy,vlm,end,5,green yellow red,1,3,1,1,0,0,3,1
+369,green red yellow,red,flex,clean,fixed,end,4,green red yellow,0,3,1,1,0,0,3,1
+369,green red yellow,red,flex,clean,no_memory,duplicate,3,green red,0,2,0,0,0,0,2,0
+369,green red yellow,red,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+369,green red yellow,red,flex,clean,oracle,end,4,green red yellow,0,3,1,1,0,0,3,1
+369,green red yellow,red,flex,clean,recheck,end,4,green red yellow,0,3,1,1,0,0,3,1
+369,green red yellow,red,flex,clean,rules,end,4,green red yellow,0,3,1,1,0,0,3,1
+369,green red yellow,red,flex,clean,vlm,end,4,green red yellow,0,3,1,1,0,0,3,1
+369,green red yellow,red,flex,persistent,fixed,end,4,green yellow,1,2,0,0,0,0,3,0
+369,green red yellow,red,flex,persistent,no_memory,duplicate,3,green,1,1,0,0,0,0,2,0
+369,green red yellow,red,flex,persistent,oracle,stop,4,green,1,1,0,0,1,0,3,1
+369,green red yellow,red,flex,persistent,recheck,stop,4,green,1,1,0,0,1,0,3,1
+369,green red yellow,red,flex,persistent,rules,stop,4,green,1,1,0,0,1,0,3,1
+369,green red yellow,red,flex,persistent,vlm,stop,4,green,1,1,0,0,1,0,3,1
+369,green red yellow,red,flex,reject,fixed,end,4,green yellow,1,2,0,0,0,0,3,0
+369,green red yellow,red,flex,reject,no_memory,duplicate,3,green,1,1,0,0,0,0,2,0
+369,green red yellow,red,flex,reject,oracle,end,5,green red yellow,1,3,1,1,0,0,4,1
+369,green red yellow,red,flex,reject,recheck,end,5,green red yellow,1,3,1,1,0,0,4,1
+369,green red yellow,red,flex,reject,rules,end,5,green red yellow,1,3,1,1,0,0,4,1
+369,green red yellow,red,flex,reject,vlm,end,5,green red yellow,1,3,1,1,0,0,4,1
+369,green red yellow,red,strict,busy,fixed,end,4,green yellow,1,2,0,0,0,0,2,0
+369,green red yellow,red,strict,busy,no_memory,duplicate,4,green,1,1,0,0,0,0,1,0
+369,green red yellow,red,strict,busy,oracle,end,6,green red yellow,1,3,1,1,0,0,3,1
+369,green red yellow,red,strict,busy,recheck,end,6,green red yellow,1,3,1,1,0,0,3,1
+369,green red yellow,red,strict,busy,rules,end,6,green red yellow,1,3,1,1,0,0,3,1
+369,green red yellow,red,strict,busy,vlm,end,6,green red yellow,1,3,1,1,0,0,3,1
+369,green red yellow,red,strict,clean,fixed,end,4,green red yellow,0,3,1,1,0,0,3,1
+369,green red yellow,red,strict,clean,no_memory,duplicate,4,green red yellow,0,3,0,0,0,0,3,0
+369,green red yellow,red,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+369,green red yellow,red,strict,clean,oracle,end,4,green red yellow,0,3,1,1,0,0,3,1
+369,green red yellow,red,strict,clean,recheck,end,4,green red yellow,0,3,1,1,0,0,3,1
+369,green red yellow,red,strict,clean,rules,end,4,green red yellow,0,3,1,1,0,0,3,1
+369,green red yellow,red,strict,clean,vlm,end,4,green red yellow,0,3,1,1,0,0,3,1
+369,green red yellow,red,strict,persistent,fixed,end,4,green yellow,1,2,0,0,0,0,3,0
+369,green red yellow,red,strict,persistent,no_memory,duplicate,3,green,1,1,0,0,0,0,2,0
+369,green red yellow,red,strict,persistent,oracle,stop,4,green,1,1,0,0,1,0,3,1
+369,green red yellow,red,strict,persistent,recheck,stop,4,green,1,1,0,0,1,0,3,1
+369,green red yellow,red,strict,persistent,rules,stop,4,green,1,1,0,0,1,0,3,1
+369,green red yellow,red,strict,persistent,vlm,stop,4,green,1,1,0,0,1,0,3,1
+369,green red yellow,red,strict,reject,fixed,end,4,green yellow,1,2,0,0,0,0,3,0
+369,green red yellow,red,strict,reject,no_memory,duplicate,3,green,1,1,0,0,0,0,2,0
+369,green red yellow,red,strict,reject,oracle,end,5,green red yellow,1,3,1,1,0,0,4,1
+369,green red yellow,red,strict,reject,recheck,end,5,green red yellow,1,3,1,1,0,0,4,1
+369,green red yellow,red,strict,reject,rules,end,5,green red yellow,1,3,1,1,0,0,4,1
+369,green red yellow,red,strict,reject,vlm,end,5,green red yellow,1,3,1,1,0,0,4,1
+373,blue green red,red,flex,busy,fixed,end,4,blue green,1,2,0,0,0,0,2,0
+373,blue green red,red,flex,busy,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+373,blue green red,red,flex,busy,oracle,end,6,blue green red,1,3,1,1,0,0,3,1
+373,blue green red,red,flex,busy,recheck,end,6,blue green red,1,3,1,1,0,0,3,1
+373,blue green red,red,flex,busy,rules,end,6,blue green red,1,3,1,1,0,0,3,1
+373,blue green red,red,flex,busy,vlm,end,6,blue green red,1,3,1,1,0,0,3,1
+373,blue green red,red,flex,clean,fixed,end,4,blue green red,0,3,1,1,0,0,3,1
+373,blue green red,red,flex,clean,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+373,blue green red,red,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+373,blue green red,red,flex,clean,oracle,end,4,blue green red,0,3,1,1,0,0,3,1
+373,blue green red,red,flex,clean,recheck,end,4,blue green red,0,3,1,1,0,0,3,1
+373,blue green red,red,flex,clean,rules,end,4,blue green red,0,3,1,1,0,0,3,1
+373,blue green red,red,flex,clean,vlm,end,4,blue green red,0,3,1,1,0,0,3,1
+373,blue green red,red,flex,persistent,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+373,blue green red,red,flex,persistent,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+373,blue green red,red,flex,persistent,oracle,stop,5,blue green,1,2,0,0,1,0,4,1
+373,blue green red,red,flex,persistent,recheck,stop,5,blue green,1,2,0,0,1,0,4,1
+373,blue green red,red,flex,persistent,rules,stop,5,blue green,1,2,0,0,1,0,4,1
+373,blue green red,red,flex,persistent,vlm,stop,5,blue green,1,2,0,0,1,0,4,1
+373,blue green red,red,flex,reject,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+373,blue green red,red,flex,reject,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+373,blue green red,red,flex,reject,oracle,end,5,blue green red,1,3,1,1,0,0,4,1
+373,blue green red,red,flex,reject,recheck,end,5,blue green red,1,3,1,1,0,0,4,1
+373,blue green red,red,flex,reject,rules,end,5,blue green red,1,3,1,1,0,0,4,1
+373,blue green red,red,flex,reject,vlm,end,5,blue green red,1,3,1,1,0,0,4,1
+373,blue green red,red,strict,busy,fixed,end,4,blue green,1,2,0,0,0,0,2,0
+373,blue green red,red,strict,busy,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+373,blue green red,red,strict,busy,oracle,end,6,blue green red,1,3,1,1,0,0,3,1
+373,blue green red,red,strict,busy,recheck,end,6,blue green red,1,3,1,1,0,0,3,1
+373,blue green red,red,strict,busy,rules,end,6,blue green red,1,3,1,1,0,0,3,1
+373,blue green red,red,strict,busy,vlm,end,6,blue green red,1,3,1,1,0,0,3,1
+373,blue green red,red,strict,clean,fixed,end,4,blue green red,0,3,1,1,0,0,3,1
+373,blue green red,red,strict,clean,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+373,blue green red,red,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+373,blue green red,red,strict,clean,oracle,end,4,blue green red,0,3,1,1,0,0,3,1
+373,blue green red,red,strict,clean,recheck,end,4,blue green red,0,3,1,1,0,0,3,1
+373,blue green red,red,strict,clean,rules,end,4,blue green red,0,3,1,1,0,0,3,1
+373,blue green red,red,strict,clean,vlm,end,4,blue green red,0,3,1,1,0,0,3,1
+373,blue green red,red,strict,persistent,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+373,blue green red,red,strict,persistent,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+373,blue green red,red,strict,persistent,oracle,stop,5,blue green,1,2,0,0,1,0,4,1
+373,blue green red,red,strict,persistent,recheck,stop,5,blue green,1,2,0,0,1,0,4,1
+373,blue green red,red,strict,persistent,rules,stop,5,blue green,1,2,0,0,1,0,4,1
+373,blue green red,red,strict,persistent,vlm,stop,5,blue green,1,2,0,0,1,0,4,1
+373,blue green red,red,strict,reject,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+373,blue green red,red,strict,reject,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+373,blue green red,red,strict,reject,oracle,end,5,blue green red,1,3,1,1,0,0,4,1
+373,blue green red,red,strict,reject,recheck,end,5,blue green red,1,3,1,1,0,0,4,1
+373,blue green red,red,strict,reject,rules,end,5,blue green red,1,3,1,1,0,0,4,1
+373,blue green red,red,strict,reject,vlm,end,5,blue green red,1,3,1,1,0,0,4,1
+377,yellow blue green,yellow,flex,busy,fixed,end,4,blue green,1,2,0,0,0,0,2,0
+377,yellow blue green,yellow,flex,busy,no_memory,duplicate,4,blue yellow,1,2,0,0,0,0,2,0
+377,yellow blue green,yellow,flex,busy,oracle,end,5,blue yellow green,1,3,1,1,0,0,3,1
+377,yellow blue green,yellow,flex,busy,recheck,end,5,blue yellow green,1,3,1,1,0,0,3,1
+377,yellow blue green,yellow,flex,busy,rules,end,5,blue yellow green,1,3,1,1,0,0,3,1
+377,yellow blue green,yellow,flex,busy,vlm,end,5,blue yellow green,1,3,1,1,0,0,3,1
+377,yellow blue green,yellow,flex,clean,fixed,end,4,yellow blue green,0,3,1,1,0,0,3,1
+377,yellow blue green,yellow,flex,clean,no_memory,duplicate,3,yellow blue,0,2,0,0,0,0,2,0
+377,yellow blue green,yellow,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+377,yellow blue green,yellow,flex,clean,oracle,end,4,yellow blue green,0,3,1,1,0,0,3,1
+377,yellow blue green,yellow,flex,clean,recheck,end,4,yellow blue green,0,3,1,1,0,0,3,1
+377,yellow blue green,yellow,flex,clean,rules,end,4,yellow blue green,0,3,1,1,0,0,3,1
+377,yellow blue green,yellow,flex,clean,vlm,end,4,yellow blue green,0,3,1,1,0,0,3,1
+377,yellow blue green,yellow,flex,persistent,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+377,yellow blue green,yellow,flex,persistent,no_memory,exhausted,3,,1,0,0,0,0,0,2,0
+377,yellow blue green,yellow,flex,persistent,oracle,stop,3,,1,0,0,0,1,0,2,1
+377,yellow blue green,yellow,flex,persistent,recheck,stop,3,,1,0,0,0,1,0,2,1
+377,yellow blue green,yellow,flex,persistent,rules,stop,3,,1,0,0,0,1,0,2,1
+377,yellow blue green,yellow,flex,persistent,vlm,stop,3,,1,0,0,0,1,0,2,1
+377,yellow blue green,yellow,flex,reject,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+377,yellow blue green,yellow,flex,reject,no_memory,duplicate,4,yellow blue,1,2,0,0,0,0,3,0
+377,yellow blue green,yellow,flex,reject,oracle,end,5,yellow blue green,1,3,1,1,0,0,4,1
+377,yellow blue green,yellow,flex,reject,recheck,end,5,yellow blue green,1,3,1,1,0,0,4,1
+377,yellow blue green,yellow,flex,reject,rules,end,5,yellow blue green,1,3,1,1,0,0,4,1
+377,yellow blue green,yellow,flex,reject,vlm,end,5,yellow blue green,1,3,1,1,0,0,4,1
+377,yellow blue green,yellow,strict,busy,fixed,end,4,blue green,1,2,0,0,0,0,2,0
+377,yellow blue green,yellow,strict,busy,no_memory,duplicate,5,yellow blue,1,2,0,0,0,0,2,0
+377,yellow blue green,yellow,strict,busy,oracle,end,6,yellow blue green,1,3,1,1,0,0,3,1
+377,yellow blue green,yellow,strict,busy,recheck,end,6,yellow blue green,1,3,1,1,0,0,3,1
+377,yellow blue green,yellow,strict,busy,rules,end,6,yellow blue green,1,3,1,1,0,0,3,1
+377,yellow blue green,yellow,strict,busy,vlm,end,6,yellow blue green,1,3,1,1,0,0,3,1
+377,yellow blue green,yellow,strict,clean,fixed,end,4,yellow blue green,0,3,1,1,0,0,3,1
+377,yellow blue green,yellow,strict,clean,no_memory,duplicate,3,yellow blue,0,2,0,0,0,0,2,0
+377,yellow blue green,yellow,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+377,yellow blue green,yellow,strict,clean,oracle,end,4,yellow blue green,0,3,1,1,0,0,3,1
+377,yellow blue green,yellow,strict,clean,recheck,end,4,yellow blue green,0,3,1,1,0,0,3,1
+377,yellow blue green,yellow,strict,clean,rules,end,4,yellow blue green,0,3,1,1,0,0,3,1
+377,yellow blue green,yellow,strict,clean,vlm,end,4,yellow blue green,0,3,1,1,0,0,3,1
+377,yellow blue green,yellow,strict,persistent,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+377,yellow blue green,yellow,strict,persistent,no_memory,exhausted,3,,1,0,0,0,0,0,2,0
+377,yellow blue green,yellow,strict,persistent,oracle,stop,3,,1,0,0,0,1,0,2,1
+377,yellow blue green,yellow,strict,persistent,recheck,stop,3,,1,0,0,0,1,0,2,1
+377,yellow blue green,yellow,strict,persistent,rules,stop,3,,1,0,0,0,1,0,2,1
+377,yellow blue green,yellow,strict,persistent,vlm,stop,3,,1,0,0,0,1,0,2,1
+377,yellow blue green,yellow,strict,reject,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+377,yellow blue green,yellow,strict,reject,no_memory,duplicate,4,yellow blue,1,2,0,0,0,0,3,0
+377,yellow blue green,yellow,strict,reject,oracle,end,5,yellow blue green,1,3,1,1,0,0,4,1
+377,yellow blue green,yellow,strict,reject,recheck,end,5,yellow blue green,1,3,1,1,0,0,4,1
+377,yellow blue green,yellow,strict,reject,rules,end,5,yellow blue green,1,3,1,1,0,0,4,1
+377,yellow blue green,yellow,strict,reject,vlm,end,5,yellow blue green,1,3,1,1,0,0,4,1
+381,red yellow blue,yellow,flex,busy,fixed,end,4,red blue,1,2,0,0,0,0,2,0
+381,red yellow blue,yellow,flex,busy,no_memory,duplicate,3,red,1,1,0,0,0,0,1,0
+381,red yellow blue,yellow,flex,busy,oracle,end,5,red blue yellow,1,3,1,1,0,0,3,1
+381,red yellow blue,yellow,flex,busy,recheck,end,5,red blue yellow,1,3,1,1,0,0,3,1
+381,red yellow blue,yellow,flex,busy,rules,end,5,red blue yellow,1,3,1,1,0,0,3,1
+381,red yellow blue,yellow,flex,busy,vlm,end,5,red blue yellow,1,3,1,1,0,0,3,1
+381,red yellow blue,yellow,flex,clean,fixed,end,4,red yellow blue,0,3,1,1,0,0,3,1
+381,red yellow blue,yellow,flex,clean,no_memory,duplicate,3,red yellow,0,2,0,0,0,0,2,0
+381,red yellow blue,yellow,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+381,red yellow blue,yellow,flex,clean,oracle,end,4,red yellow blue,0,3,1,1,0,0,3,1
+381,red yellow blue,yellow,flex,clean,recheck,end,4,red yellow blue,0,3,1,1,0,0,3,1
+381,red yellow blue,yellow,flex,clean,rules,end,4,red yellow blue,0,3,1,1,0,0,3,1
+381,red yellow blue,yellow,flex,clean,vlm,end,4,red yellow blue,0,3,1,1,0,0,3,1
+381,red yellow blue,yellow,flex,persistent,fixed,end,4,red blue,1,2,0,0,0,0,3,0
+381,red yellow blue,yellow,flex,persistent,no_memory,duplicate,3,red,1,1,0,0,0,0,2,0
+381,red yellow blue,yellow,flex,persistent,oracle,stop,4,red,1,1,0,0,1,0,3,1
+381,red yellow blue,yellow,flex,persistent,recheck,stop,4,red,1,1,0,0,1,0,3,1
+381,red yellow blue,yellow,flex,persistent,rules,stop,4,red,1,1,0,0,1,0,3,1
+381,red yellow blue,yellow,flex,persistent,vlm,stop,4,red,1,1,0,0,1,0,3,1
+381,red yellow blue,yellow,flex,reject,fixed,end,4,red blue,1,2,0,0,0,0,3,0
+381,red yellow blue,yellow,flex,reject,no_memory,duplicate,3,red,1,1,0,0,0,0,2,0
+381,red yellow blue,yellow,flex,reject,oracle,end,5,red yellow blue,1,3,1,1,0,0,4,1
+381,red yellow blue,yellow,flex,reject,recheck,end,5,red yellow blue,1,3,1,1,0,0,4,1
+381,red yellow blue,yellow,flex,reject,rules,end,5,red yellow blue,1,3,1,1,0,0,4,1
+381,red yellow blue,yellow,flex,reject,vlm,end,5,red yellow blue,1,3,1,1,0,0,4,1
+381,red yellow blue,yellow,strict,busy,fixed,end,4,red blue,1,2,0,0,0,0,2,0
+381,red yellow blue,yellow,strict,busy,no_memory,duplicate,4,red,1,1,0,0,0,0,1,0
+381,red yellow blue,yellow,strict,busy,oracle,end,6,red yellow blue,1,3,1,1,0,0,3,1
+381,red yellow blue,yellow,strict,busy,recheck,end,6,red yellow blue,1,3,1,1,0,0,3,1
+381,red yellow blue,yellow,strict,busy,rules,end,6,red yellow blue,1,3,1,1,0,0,3,1
+381,red yellow blue,yellow,strict,busy,vlm,end,6,red yellow blue,1,3,1,1,0,0,3,1
+381,red yellow blue,yellow,strict,clean,fixed,end,4,red yellow blue,0,3,1,1,0,0,3,1
+381,red yellow blue,yellow,strict,clean,no_memory,duplicate,3,red yellow,0,2,0,0,0,0,2,0
+381,red yellow blue,yellow,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+381,red yellow blue,yellow,strict,clean,oracle,end,4,red yellow blue,0,3,1,1,0,0,3,1
+381,red yellow blue,yellow,strict,clean,recheck,end,4,red yellow blue,0,3,1,1,0,0,3,1
+381,red yellow blue,yellow,strict,clean,rules,end,4,red yellow blue,0,3,1,1,0,0,3,1
+381,red yellow blue,yellow,strict,clean,vlm,end,4,red yellow blue,0,3,1,1,0,0,3,1
+381,red yellow blue,yellow,strict,persistent,fixed,end,4,red blue,1,2,0,0,0,0,3,0
+381,red yellow blue,yellow,strict,persistent,no_memory,duplicate,3,red,1,1,0,0,0,0,2,0
+381,red yellow blue,yellow,strict,persistent,oracle,stop,4,red,1,1,0,0,1,0,3,1
+381,red yellow blue,yellow,strict,persistent,recheck,stop,4,red,1,1,0,0,1,0,3,1
+381,red yellow blue,yellow,strict,persistent,rules,stop,4,red,1,1,0,0,1,0,3,1
+381,red yellow blue,yellow,strict,persistent,vlm,stop,4,red,1,1,0,0,1,0,3,1
+381,red yellow blue,yellow,strict,reject,fixed,end,4,red blue,1,2,0,0,0,0,3,0
+381,red yellow blue,yellow,strict,reject,no_memory,duplicate,3,red,1,1,0,0,0,0,2,0
+381,red yellow blue,yellow,strict,reject,oracle,end,5,red yellow blue,1,3,1,1,0,0,4,1
+381,red yellow blue,yellow,strict,reject,recheck,end,5,red yellow blue,1,3,1,1,0,0,4,1
+381,red yellow blue,yellow,strict,reject,rules,end,5,red yellow blue,1,3,1,1,0,0,4,1
+381,red yellow blue,yellow,strict,reject,vlm,end,5,red yellow blue,1,3,1,1,0,0,4,1
+386,blue green red,red,flex,busy,fixed,end,4,blue green,1,2,0,0,0,0,2,0
+386,blue green red,red,flex,busy,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+386,blue green red,red,flex,busy,oracle,end,6,blue green red,1,3,1,1,0,0,3,1
+386,blue green red,red,flex,busy,recheck,end,7,blue green red,1,3,1,1,0,1,4,1
+386,blue green red,red,flex,busy,rules,stop,7,blue green,1,2,0,0,1,2,4,1
+386,blue green red,red,flex,busy,vlm,stop,7,blue green,1,2,0,0,1,2,4,1
+386,blue green red,red,flex,clean,fixed,end,4,blue green,0,2,0,0,0,1,3,0
+386,blue green red,red,flex,clean,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+386,blue green red,red,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+386,blue green red,red,flex,clean,oracle,end,4,blue green red,0,3,1,1,0,0,3,1
+386,blue green red,red,flex,clean,recheck,end,5,blue green red,0,3,1,1,0,1,4,1
+386,blue green red,red,flex,clean,rules,stop,5,blue green,0,2,0,0,1,2,4,1
+386,blue green red,red,flex,clean,vlm,stop,5,blue green,0,2,0,0,1,2,4,1
+386,blue green red,red,flex,persistent,fixed,end,4,blue green,1,2,0,0,0,1,3,0
+386,blue green red,red,flex,persistent,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+386,blue green red,red,flex,persistent,oracle,stop,5,blue green,1,2,0,0,1,0,4,1
+386,blue green red,red,flex,persistent,recheck,stop,5,blue green,1,2,0,0,1,1,4,1
+386,blue green red,red,flex,persistent,rules,stop,5,blue green,1,2,0,0,1,2,4,1
+386,blue green red,red,flex,persistent,vlm,stop,5,blue green,1,2,0,0,1,2,4,1
+386,blue green red,red,flex,reject,fixed,end,4,blue green,1,2,0,0,0,1,3,0
+386,blue green red,red,flex,reject,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+386,blue green red,red,flex,reject,oracle,end,5,blue green red,1,3,1,1,0,0,4,1
+386,blue green red,red,flex,reject,recheck,end,5,blue green red,1,3,1,1,0,1,4,1
+386,blue green red,red,flex,reject,rules,stop,5,blue green,1,2,0,0,1,2,4,1
+386,blue green red,red,flex,reject,vlm,stop,5,blue green,1,2,0,0,1,2,4,1
+386,blue green red,red,strict,busy,fixed,end,4,blue green,1,2,0,0,0,0,2,0
+386,blue green red,red,strict,busy,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+386,blue green red,red,strict,busy,oracle,end,6,blue green red,1,3,1,1,0,0,3,1
+386,blue green red,red,strict,busy,recheck,end,7,blue green red,1,3,1,1,0,1,4,1
+386,blue green red,red,strict,busy,rules,stop,7,blue green,1,2,0,0,1,2,4,1
+386,blue green red,red,strict,busy,vlm,stop,7,blue green,1,2,0,0,1,2,4,1
+386,blue green red,red,strict,clean,fixed,end,4,blue green,0,2,0,0,0,1,3,0
+386,blue green red,red,strict,clean,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+386,blue green red,red,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+386,blue green red,red,strict,clean,oracle,end,4,blue green red,0,3,1,1,0,0,3,1
+386,blue green red,red,strict,clean,recheck,end,5,blue green red,0,3,1,1,0,1,4,1
+386,blue green red,red,strict,clean,rules,stop,5,blue green,0,2,0,0,1,2,4,1
+386,blue green red,red,strict,clean,vlm,stop,5,blue green,0,2,0,0,1,2,4,1
+386,blue green red,red,strict,persistent,fixed,end,4,blue green,1,2,0,0,0,1,3,0
+386,blue green red,red,strict,persistent,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+386,blue green red,red,strict,persistent,oracle,stop,5,blue green,1,2,0,0,1,0,4,1
+386,blue green red,red,strict,persistent,recheck,stop,5,blue green,1,2,0,0,1,1,4,1
+386,blue green red,red,strict,persistent,rules,stop,5,blue green,1,2,0,0,1,2,4,1
+386,blue green red,red,strict,persistent,vlm,stop,5,blue green,1,2,0,0,1,2,4,1
+386,blue green red,red,strict,reject,fixed,end,4,blue green,1,2,0,0,0,1,3,0
+386,blue green red,red,strict,reject,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+386,blue green red,red,strict,reject,oracle,end,5,blue green red,1,3,1,1,0,0,4,1
+386,blue green red,red,strict,reject,recheck,end,5,blue green red,1,3,1,1,0,1,4,1
+386,blue green red,red,strict,reject,rules,stop,5,blue green,1,2,0,0,1,2,4,1
+386,blue green red,red,strict,reject,vlm,stop,5,blue green,1,2,0,0,1,2,4,1
+390,yellow blue green,yellow,flex,busy,fixed,end,4,,1,0,0,0,0,1,2,0
+390,yellow blue green,yellow,flex,busy,no_memory,exhausted,5,yellow,1,1,0,0,0,2,3,0
+390,yellow blue green,yellow,flex,busy,oracle,stop,6,blue yellow,1,2,0,0,1,0,4,1
+390,yellow blue green,yellow,flex,busy,recheck,exhausted,5,yellow,1,1,0,0,0,2,3,0
+390,yellow blue green,yellow,flex,busy,rules,stop,5,yellow,1,1,0,0,1,2,3,1
+390,yellow blue green,yellow,flex,busy,vlm,exhausted,5,yellow,1,1,0,0,0,2,3,0
+390,yellow blue green,yellow,flex,clean,fixed,end,4,yellow,0,1,0,0,0,1,3,0
+390,yellow blue green,yellow,flex,clean,no_memory,duplicate,3,yellow,0,1,0,0,0,1,2,0
+390,yellow blue green,yellow,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+390,yellow blue green,yellow,flex,clean,oracle,stop,5,yellow blue,0,2,0,0,1,0,4,1
+390,yellow blue green,yellow,flex,clean,recheck,stop,6,yellow blue,0,2,0,0,1,1,5,1
+390,yellow blue green,yellow,flex,clean,rules,stop,4,yellow,0,1,0,0,1,2,3,1
+390,yellow blue green,yellow,flex,clean,vlm,stop,4,yellow,0,1,0,0,1,2,3,1
+390,yellow blue green,yellow,flex,persistent,fixed,end,4,,1,0,0,0,0,1,3,0
+390,yellow blue green,yellow,flex,persistent,no_memory,exhausted,3,,1,0,0,0,0,0,2,0
+390,yellow blue green,yellow,flex,persistent,oracle,stop,3,,1,0,0,0,1,0,2,1
+390,yellow blue green,yellow,flex,persistent,recheck,stop,3,,1,0,0,0,1,0,2,1
+390,yellow blue green,yellow,flex,persistent,rules,stop,3,,1,0,0,0,1,0,2,1
+390,yellow blue green,yellow,flex,persistent,vlm,stop,3,,1,0,0,0,1,0,2,1
+390,yellow blue green,yellow,flex,reject,fixed,end,4,,1,0,0,0,0,1,3,0
+390,yellow blue green,yellow,flex,reject,no_memory,duplicate,4,yellow,1,1,0,0,0,1,3,0
+390,yellow blue green,yellow,flex,reject,oracle,stop,6,yellow blue,1,2,0,0,1,0,5,1
+390,yellow blue green,yellow,flex,reject,recheck,stop,7,yellow blue,1,2,0,0,1,1,6,1
+390,yellow blue green,yellow,flex,reject,rules,stop,5,yellow,1,1,0,0,1,2,4,1
+390,yellow blue green,yellow,flex,reject,vlm,stop,5,yellow,1,1,0,0,1,2,4,1
+390,yellow blue green,yellow,strict,busy,fixed,end,4,,1,0,0,0,0,1,2,0
+390,yellow blue green,yellow,strict,busy,no_memory,duplicate,5,yellow,1,1,0,0,0,1,2,0
+390,yellow blue green,yellow,strict,busy,oracle,stop,7,yellow blue,1,2,0,0,1,0,4,1
+390,yellow blue green,yellow,strict,busy,recheck,stop,8,yellow blue,1,2,0,0,1,1,5,1
+390,yellow blue green,yellow,strict,busy,rules,stop,6,yellow,1,1,0,0,1,2,3,1
+390,yellow blue green,yellow,strict,busy,vlm,stop,6,yellow,1,1,0,0,1,2,3,1
+390,yellow blue green,yellow,strict,clean,fixed,end,4,yellow,0,1,0,0,0,1,3,0
+390,yellow blue green,yellow,strict,clean,no_memory,duplicate,3,yellow,0,1,0,0,0,1,2,0
+390,yellow blue green,yellow,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+390,yellow blue green,yellow,strict,clean,oracle,stop,5,yellow blue,0,2,0,0,1,0,4,1
+390,yellow blue green,yellow,strict,clean,recheck,stop,6,yellow blue,0,2,0,0,1,1,5,1
+390,yellow blue green,yellow,strict,clean,rules,stop,4,yellow,0,1,0,0,1,2,3,1
+390,yellow blue green,yellow,strict,clean,vlm,stop,4,yellow,0,1,0,0,1,2,3,1
+390,yellow blue green,yellow,strict,persistent,fixed,end,4,,1,0,0,0,0,1,3,0
+390,yellow blue green,yellow,strict,persistent,no_memory,exhausted,3,,1,0,0,0,0,0,2,0
+390,yellow blue green,yellow,strict,persistent,oracle,stop,3,,1,0,0,0,1,0,2,1
+390,yellow blue green,yellow,strict,persistent,recheck,stop,3,,1,0,0,0,1,0,2,1
+390,yellow blue green,yellow,strict,persistent,rules,stop,3,,1,0,0,0,1,0,2,1
+390,yellow blue green,yellow,strict,persistent,vlm,stop,3,,1,0,0,0,1,0,2,1
+390,yellow blue green,yellow,strict,reject,fixed,end,4,,1,0,0,0,0,1,3,0
+390,yellow blue green,yellow,strict,reject,no_memory,duplicate,4,yellow,1,1,0,0,0,1,3,0
+390,yellow blue green,yellow,strict,reject,oracle,stop,6,yellow blue,1,2,0,0,1,0,5,1
+390,yellow blue green,yellow,strict,reject,recheck,stop,7,yellow blue,1,2,0,0,1,1,6,1
+390,yellow blue green,yellow,strict,reject,rules,stop,5,yellow,1,1,0,0,1,2,4,1
+390,yellow blue green,yellow,strict,reject,vlm,stop,5,yellow,1,1,0,0,1,2,4,1
+394,red yellow blue,yellow,flex,busy,fixed,end,4,red blue,1,2,0,0,0,0,2,0
+394,red yellow blue,yellow,flex,busy,no_memory,duplicate,4,red,1,1,0,0,0,0,1,0
+394,red yellow blue,yellow,flex,busy,oracle,end,5,red blue yellow,1,3,1,1,0,0,3,1
+394,red yellow blue,yellow,flex,busy,recheck,duplicate,5,red blue,1,2,0,0,0,1,3,0
+394,red yellow blue,yellow,flex,busy,rules,stop,6,red blue,1,2,0,0,1,2,4,1
+394,red yellow blue,yellow,flex,busy,vlm,duplicate,5,red blue,1,2,0,0,0,1,3,0
+394,red yellow blue,yellow,flex,clean,fixed,end,4,red blue,0,2,0,0,0,1,3,0
+394,red yellow blue,yellow,flex,clean,no_memory,duplicate,3,red,0,1,0,0,0,1,2,0
+394,red yellow blue,yellow,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+394,red yellow blue,yellow,flex,clean,oracle,end,4,red yellow blue,0,3,1,1,0,0,3,1
+394,red yellow blue,yellow,flex,clean,recheck,end,5,red yellow blue,0,3,1,1,0,1,4,1
+394,red yellow blue,yellow,flex,clean,rules,stop,4,red,0,1,0,0,1,2,3,1
+394,red yellow blue,yellow,flex,clean,vlm,stop,4,red,0,1,0,0,1,2,3,1
+394,red yellow blue,yellow,flex,persistent,fixed,end,4,red blue,1,2,0,0,0,1,3,0
+394,red yellow blue,yellow,flex,persistent,no_memory,duplicate,3,red,1,1,0,0,0,1,2,0
+394,red yellow blue,yellow,flex,persistent,oracle,stop,4,red,1,1,0,0,1,0,3,1
+394,red yellow blue,yellow,flex,persistent,recheck,stop,4,red,1,1,0,0,1,1,3,1
+394,red yellow blue,yellow,flex,persistent,rules,stop,4,red,1,1,0,0,1,2,3,1
+394,red yellow blue,yellow,flex,persistent,vlm,stop,4,red,1,1,0,0,1,2,3,1
+394,red yellow blue,yellow,flex,reject,fixed,end,4,red blue,1,2,0,0,0,1,3,0
+394,red yellow blue,yellow,flex,reject,no_memory,duplicate,3,red,1,1,0,0,0,1,2,0
+394,red yellow blue,yellow,flex,reject,oracle,end,5,red yellow blue,1,3,1,1,0,0,4,1
+394,red yellow blue,yellow,flex,reject,recheck,end,5,red yellow blue,1,3,1,1,0,1,4,1
+394,red yellow blue,yellow,flex,reject,rules,stop,4,red,1,1,0,0,1,2,3,1
+394,red yellow blue,yellow,flex,reject,vlm,stop,4,red,1,1,0,0,1,2,3,1
+394,red yellow blue,yellow,strict,busy,fixed,end,4,red blue,1,2,0,0,0,0,2,0
+394,red yellow blue,yellow,strict,busy,no_memory,duplicate,4,red,1,1,0,0,0,0,1,0
+394,red yellow blue,yellow,strict,busy,oracle,end,6,red yellow blue,1,3,1,1,0,0,3,1
+394,red yellow blue,yellow,strict,busy,recheck,end,7,red yellow blue,1,3,1,1,0,1,4,1
+394,red yellow blue,yellow,strict,busy,rules,stop,6,red,1,1,0,0,1,2,3,1
+394,red yellow blue,yellow,strict,busy,vlm,stop,6,red,1,1,0,0,1,2,3,1
+394,red yellow blue,yellow,strict,clean,fixed,end,4,red blue,0,2,0,0,0,1,3,0
+394,red yellow blue,yellow,strict,clean,no_memory,duplicate,3,red,0,1,0,0,0,1,2,0
+394,red yellow blue,yellow,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+394,red yellow blue,yellow,strict,clean,oracle,end,4,red yellow blue,0,3,1,1,0,0,3,1
+394,red yellow blue,yellow,strict,clean,recheck,end,5,red yellow blue,0,3,1,1,0,1,4,1
+394,red yellow blue,yellow,strict,clean,rules,stop,4,red,0,1,0,0,1,2,3,1
+394,red yellow blue,yellow,strict,clean,vlm,stop,4,red,0,1,0,0,1,2,3,1
+394,red yellow blue,yellow,strict,persistent,fixed,end,4,red blue,1,2,0,0,0,1,3,0
+394,red yellow blue,yellow,strict,persistent,no_memory,duplicate,3,red,1,1,0,0,0,1,2,0
+394,red yellow blue,yellow,strict,persistent,oracle,stop,4,red,1,1,0,0,1,0,3,1
+394,red yellow blue,yellow,strict,persistent,recheck,stop,4,red,1,1,0,0,1,1,3,1
+394,red yellow blue,yellow,strict,persistent,rules,stop,4,red,1,1,0,0,1,2,3,1
+394,red yellow blue,yellow,strict,persistent,vlm,stop,4,red,1,1,0,0,1,2,3,1
+394,red yellow blue,yellow,strict,reject,fixed,end,4,red blue,1,2,0,0,0,1,3,0
+394,red yellow blue,yellow,strict,reject,no_memory,duplicate,3,red,1,1,0,0,0,1,2,0
+394,red yellow blue,yellow,strict,reject,oracle,end,5,red yellow blue,1,3,1,1,0,0,4,1
+394,red yellow blue,yellow,strict,reject,recheck,end,5,red yellow blue,1,3,1,1,0,1,4,1
+394,red yellow blue,yellow,strict,reject,rules,stop,4,red,1,1,0,0,1,2,3,1
+394,red yellow blue,yellow,strict,reject,vlm,stop,4,red,1,1,0,0,1,2,3,1
+398,green red yellow,yellow,flex,busy,fixed,end,4,green red,1,2,0,0,0,0,2,0
+398,green red yellow,yellow,flex,busy,no_memory,duplicate,5,green red,1,2,0,0,0,0,2,0
+398,green red yellow,yellow,flex,busy,oracle,end,6,green red yellow,1,3,1,1,0,0,3,1
+398,green red yellow,yellow,flex,busy,recheck,end,6,green red yellow,1,3,1,1,0,0,3,1
+398,green red yellow,yellow,flex,busy,rules,end,6,green red yellow,1,3,1,1,0,0,3,1
+398,green red yellow,yellow,flex,busy,vlm,end,6,green red yellow,1,3,1,1,0,0,3,1
+398,green red yellow,yellow,flex,clean,fixed,end,4,green red yellow,0,3,1,1,0,0,3,1
+398,green red yellow,yellow,flex,clean,no_memory,duplicate,4,green red yellow,0,3,0,0,0,0,3,0
+398,green red yellow,yellow,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+398,green red yellow,yellow,flex,clean,oracle,end,4,green red yellow,0,3,1,1,0,0,3,1
+398,green red yellow,yellow,flex,clean,recheck,end,4,green red yellow,0,3,1,1,0,0,3,1
+398,green red yellow,yellow,flex,clean,rules,end,4,green red yellow,0,3,1,1,0,0,3,1
+398,green red yellow,yellow,flex,clean,vlm,end,4,green red yellow,0,3,1,1,0,0,3,1
+398,green red yellow,yellow,flex,persistent,fixed,end,4,green red,1,2,0,0,0,0,3,0
+398,green red yellow,yellow,flex,persistent,no_memory,duplicate,4,green red,1,2,0,0,0,0,3,0
+398,green red yellow,yellow,flex,persistent,oracle,stop,5,green red,1,2,0,0,1,0,4,1
+398,green red yellow,yellow,flex,persistent,recheck,stop,5,green red,1,2,0,0,1,0,4,1
+398,green red yellow,yellow,flex,persistent,rules,stop,5,green red,1,2,0,0,1,0,4,1
+398,green red yellow,yellow,flex,persistent,vlm,stop,5,green red,1,2,0,0,1,0,4,1
+398,green red yellow,yellow,flex,reject,fixed,end,4,green red,1,2,0,0,0,0,3,0
+398,green red yellow,yellow,flex,reject,no_memory,duplicate,4,green red,1,2,0,0,0,0,3,0
+398,green red yellow,yellow,flex,reject,oracle,end,5,green red yellow,1,3,1,1,0,0,4,1
+398,green red yellow,yellow,flex,reject,recheck,end,5,green red yellow,1,3,1,1,0,0,4,1
+398,green red yellow,yellow,flex,reject,rules,end,5,green red yellow,1,3,1,1,0,0,4,1
+398,green red yellow,yellow,flex,reject,vlm,end,5,green red yellow,1,3,1,1,0,0,4,1
+398,green red yellow,yellow,strict,busy,fixed,end,4,green red,1,2,0,0,0,0,2,0
+398,green red yellow,yellow,strict,busy,no_memory,duplicate,5,green red,1,2,0,0,0,0,2,0
+398,green red yellow,yellow,strict,busy,oracle,end,6,green red yellow,1,3,1,1,0,0,3,1
+398,green red yellow,yellow,strict,busy,recheck,end,6,green red yellow,1,3,1,1,0,0,3,1
+398,green red yellow,yellow,strict,busy,rules,end,6,green red yellow,1,3,1,1,0,0,3,1
+398,green red yellow,yellow,strict,busy,vlm,end,6,green red yellow,1,3,1,1,0,0,3,1
+398,green red yellow,yellow,strict,clean,fixed,end,4,green red yellow,0,3,1,1,0,0,3,1
+398,green red yellow,yellow,strict,clean,no_memory,duplicate,4,green red yellow,0,3,0,0,0,0,3,0
+398,green red yellow,yellow,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+398,green red yellow,yellow,strict,clean,oracle,end,4,green red yellow,0,3,1,1,0,0,3,1
+398,green red yellow,yellow,strict,clean,recheck,end,4,green red yellow,0,3,1,1,0,0,3,1
+398,green red yellow,yellow,strict,clean,rules,end,4,green red yellow,0,3,1,1,0,0,3,1
+398,green red yellow,yellow,strict,clean,vlm,end,4,green red yellow,0,3,1,1,0,0,3,1
+398,green red yellow,yellow,strict,persistent,fixed,end,4,green red,1,2,0,0,0,0,3,0
+398,green red yellow,yellow,strict,persistent,no_memory,duplicate,4,green red,1,2,0,0,0,0,3,0
+398,green red yellow,yellow,strict,persistent,oracle,stop,5,green red,1,2,0,0,1,0,4,1
+398,green red yellow,yellow,strict,persistent,recheck,stop,5,green red,1,2,0,0,1,0,4,1
+398,green red yellow,yellow,strict,persistent,rules,stop,5,green red,1,2,0,0,1,0,4,1
+398,green red yellow,yellow,strict,persistent,vlm,stop,5,green red,1,2,0,0,1,0,4,1
+398,green red yellow,yellow,strict,reject,fixed,end,4,green red,1,2,0,0,0,0,3,0
+398,green red yellow,yellow,strict,reject,no_memory,duplicate,4,green red,1,2,0,0,0,0,3,0
+398,green red yellow,yellow,strict,reject,oracle,end,5,green red yellow,1,3,1,1,0,0,4,1
+398,green red yellow,yellow,strict,reject,recheck,end,5,green red yellow,1,3,1,1,0,0,4,1
+398,green red yellow,yellow,strict,reject,rules,end,5,green red yellow,1,3,1,1,0,0,4,1
+398,green red yellow,yellow,strict,reject,vlm,end,5,green red yellow,1,3,1,1,0,0,4,1
+403,yellow blue green,yellow,flex,busy,fixed,end,4,blue green,1,2,0,0,0,0,2,0
+403,yellow blue green,yellow,flex,busy,no_memory,exhausted,6,blue green,1,2,0,0,0,0,4,0
+403,yellow blue green,yellow,flex,busy,oracle,stop,5,blue,1,1,0,0,1,0,3,1
+403,yellow blue green,yellow,flex,busy,recheck,stop,5,blue,1,1,0,0,1,0,3,1
+403,yellow blue green,yellow,flex,busy,rules,stop,5,blue,1,1,0,0,1,0,3,1
+403,yellow blue green,yellow,flex,busy,vlm,stop,5,blue,1,1,0,0,1,0,3,1
+403,yellow blue green,yellow,flex,clean,fixed,end,4,blue green,0,2,0,0,0,0,3,0
+403,yellow blue green,yellow,flex,clean,no_memory,exhausted,3,,0,0,0,0,0,0,2,0
+403,yellow blue green,yellow,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+403,yellow blue green,yellow,flex,clean,oracle,stop,3,,0,0,0,0,1,0,2,1
+403,yellow blue green,yellow,flex,clean,recheck,stop,3,,0,0,0,0,1,0,2,1
+403,yellow blue green,yellow,flex,clean,rules,stop,3,,0,0,0,0,1,0,2,1
+403,yellow blue green,yellow,flex,clean,vlm,stop,3,,0,0,0,0,1,0,2,1
+403,yellow blue green,yellow,flex,persistent,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+403,yellow blue green,yellow,flex,persistent,no_memory,exhausted,3,,1,0,0,0,0,0,2,0
+403,yellow blue green,yellow,flex,persistent,oracle,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,flex,persistent,recheck,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,flex,persistent,rules,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,flex,persistent,vlm,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,flex,reject,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+403,yellow blue green,yellow,flex,reject,no_memory,exhausted,3,,1,0,0,0,0,0,2,0
+403,yellow blue green,yellow,flex,reject,oracle,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,flex,reject,recheck,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,flex,reject,rules,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,flex,reject,vlm,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,busy,fixed,end,4,blue green,1,2,0,0,0,0,2,0
+403,yellow blue green,yellow,strict,busy,no_memory,exhausted,5,,1,0,0,0,0,0,2,0
+403,yellow blue green,yellow,strict,busy,oracle,stop,5,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,busy,recheck,stop,5,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,busy,rules,stop,5,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,busy,vlm,stop,5,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,clean,fixed,end,4,blue green,0,2,0,0,0,0,3,0
+403,yellow blue green,yellow,strict,clean,no_memory,exhausted,3,,0,0,0,0,0,0,2,0
+403,yellow blue green,yellow,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,clean,oracle,stop,3,,0,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,clean,recheck,stop,3,,0,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,clean,rules,stop,3,,0,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,clean,vlm,stop,3,,0,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,persistent,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+403,yellow blue green,yellow,strict,persistent,no_memory,exhausted,3,,1,0,0,0,0,0,2,0
+403,yellow blue green,yellow,strict,persistent,oracle,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,persistent,recheck,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,persistent,rules,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,persistent,vlm,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,reject,fixed,end,4,blue green,1,2,0,0,0,0,3,0
+403,yellow blue green,yellow,strict,reject,no_memory,exhausted,3,,1,0,0,0,0,0,2,0
+403,yellow blue green,yellow,strict,reject,oracle,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,reject,recheck,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,reject,rules,stop,3,,1,0,0,0,1,0,2,1
+403,yellow blue green,yellow,strict,reject,vlm,stop,3,,1,0,0,0,1,0,2,1
+407,red yellow blue,yellow,flex,busy,fixed,end,4,red blue,1,2,0,0,0,0,2,0
+407,red yellow blue,yellow,flex,busy,no_memory,duplicate,4,red,1,1,0,0,0,0,1,0
+407,red yellow blue,yellow,flex,busy,oracle,end,5,red blue yellow,1,3,1,1,0,0,3,1
+407,red yellow blue,yellow,flex,busy,recheck,end,5,red blue yellow,1,3,1,1,0,0,3,1
+407,red yellow blue,yellow,flex,busy,rules,end,5,red blue yellow,1,3,1,1,0,0,3,1
+407,red yellow blue,yellow,flex,busy,vlm,end,5,red blue yellow,1,3,1,1,0,0,3,1
+407,red yellow blue,yellow,flex,clean,fixed,end,4,red yellow blue,0,3,1,1,0,0,3,1
+407,red yellow blue,yellow,flex,clean,no_memory,duplicate,3,red yellow,0,2,0,0,0,0,2,0
+407,red yellow blue,yellow,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+407,red yellow blue,yellow,flex,clean,oracle,end,4,red yellow blue,0,3,1,1,0,0,3,1
+407,red yellow blue,yellow,flex,clean,recheck,end,4,red yellow blue,0,3,1,1,0,0,3,1
+407,red yellow blue,yellow,flex,clean,rules,end,4,red yellow blue,0,3,1,1,0,0,3,1
+407,red yellow blue,yellow,flex,clean,vlm,end,4,red yellow blue,0,3,1,1,0,0,3,1
+407,red yellow blue,yellow,flex,persistent,fixed,end,4,red blue,1,2,0,0,0,0,3,0
+407,red yellow blue,yellow,flex,persistent,no_memory,duplicate,3,red,1,1,0,0,0,0,2,0
+407,red yellow blue,yellow,flex,persistent,oracle,stop,4,red,1,1,0,0,1,0,3,1
+407,red yellow blue,yellow,flex,persistent,recheck,stop,4,red,1,1,0,0,1,0,3,1
+407,red yellow blue,yellow,flex,persistent,rules,stop,4,red,1,1,0,0,1,0,3,1
+407,red yellow blue,yellow,flex,persistent,vlm,stop,4,red,1,1,0,0,1,0,3,1
+407,red yellow blue,yellow,flex,reject,fixed,end,4,red blue,1,2,0,0,0,0,3,0
+407,red yellow blue,yellow,flex,reject,no_memory,duplicate,3,red,1,1,0,0,0,0,2,0
+407,red yellow blue,yellow,flex,reject,oracle,end,5,red yellow blue,1,3,1,1,0,0,4,1
+407,red yellow blue,yellow,flex,reject,recheck,end,5,red yellow blue,1,3,1,1,0,0,4,1
+407,red yellow blue,yellow,flex,reject,rules,end,5,red yellow blue,1,3,1,1,0,0,4,1
+407,red yellow blue,yellow,flex,reject,vlm,end,5,red yellow blue,1,3,1,1,0,0,4,1
+407,red yellow blue,yellow,strict,busy,fixed,end,4,red blue,1,2,0,0,0,0,2,0
+407,red yellow blue,yellow,strict,busy,no_memory,duplicate,4,red,1,1,0,0,0,0,1,0
+407,red yellow blue,yellow,strict,busy,oracle,end,6,red yellow blue,1,3,1,1,0,0,3,1
+407,red yellow blue,yellow,strict,busy,recheck,end,6,red yellow blue,1,3,1,1,0,0,3,1
+407,red yellow blue,yellow,strict,busy,rules,end,6,red yellow blue,1,3,1,1,0,0,3,1
+407,red yellow blue,yellow,strict,busy,vlm,end,6,red yellow blue,1,3,1,1,0,0,3,1
+407,red yellow blue,yellow,strict,clean,fixed,end,4,red yellow blue,0,3,1,1,0,0,3,1
+407,red yellow blue,yellow,strict,clean,no_memory,duplicate,3,red yellow,0,2,0,0,0,0,2,0
+407,red yellow blue,yellow,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+407,red yellow blue,yellow,strict,clean,oracle,end,4,red yellow blue,0,3,1,1,0,0,3,1
+407,red yellow blue,yellow,strict,clean,recheck,end,4,red yellow blue,0,3,1,1,0,0,3,1
+407,red yellow blue,yellow,strict,clean,rules,end,4,red yellow blue,0,3,1,1,0,0,3,1
+407,red yellow blue,yellow,strict,clean,vlm,end,4,red yellow blue,0,3,1,1,0,0,3,1
+407,red yellow blue,yellow,strict,persistent,fixed,end,4,red blue,1,2,0,0,0,0,3,0
+407,red yellow blue,yellow,strict,persistent,no_memory,duplicate,3,red,1,1,0,0,0,0,2,0
+407,red yellow blue,yellow,strict,persistent,oracle,stop,4,red,1,1,0,0,1,0,3,1
+407,red yellow blue,yellow,strict,persistent,recheck,stop,4,red,1,1,0,0,1,0,3,1
+407,red yellow blue,yellow,strict,persistent,rules,stop,4,red,1,1,0,0,1,0,3,1
+407,red yellow blue,yellow,strict,persistent,vlm,stop,4,red,1,1,0,0,1,0,3,1
+407,red yellow blue,yellow,strict,reject,fixed,end,4,red blue,1,2,0,0,0,0,3,0
+407,red yellow blue,yellow,strict,reject,no_memory,duplicate,3,red,1,1,0,0,0,0,2,0
+407,red yellow blue,yellow,strict,reject,oracle,end,5,red yellow blue,1,3,1,1,0,0,4,1
+407,red yellow blue,yellow,strict,reject,recheck,end,5,red yellow blue,1,3,1,1,0,0,4,1
+407,red yellow blue,yellow,strict,reject,rules,end,5,red yellow blue,1,3,1,1,0,0,4,1
+407,red yellow blue,yellow,strict,reject,vlm,end,5,red yellow blue,1,3,1,1,0,0,4,1
+411,green red yellow,yellow,flex,busy,fixed,end,4,green red,1,2,0,0,0,0,2,0
+411,green red yellow,yellow,flex,busy,no_memory,duplicate,5,green red,1,2,0,0,0,0,2,0
+411,green red yellow,yellow,flex,busy,oracle,end,6,green red yellow,1,3,1,1,0,0,3,1
+411,green red yellow,yellow,flex,busy,recheck,end,6,green red yellow,1,3,1,1,0,0,3,1
+411,green red yellow,yellow,flex,busy,rules,end,6,green red yellow,1,3,1,1,0,0,3,1
+411,green red yellow,yellow,flex,busy,vlm,end,6,green red yellow,1,3,1,1,0,0,3,1
+411,green red yellow,yellow,flex,clean,fixed,end,4,green red yellow,0,3,1,1,0,0,3,1
+411,green red yellow,yellow,flex,clean,no_memory,duplicate,4,green red yellow,0,3,0,0,0,0,3,0
+411,green red yellow,yellow,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+411,green red yellow,yellow,flex,clean,oracle,end,4,green red yellow,0,3,1,1,0,0,3,1
+411,green red yellow,yellow,flex,clean,recheck,end,4,green red yellow,0,3,1,1,0,0,3,1
+411,green red yellow,yellow,flex,clean,rules,end,4,green red yellow,0,3,1,1,0,0,3,1
+411,green red yellow,yellow,flex,clean,vlm,end,4,green red yellow,0,3,1,1,0,0,3,1
+411,green red yellow,yellow,flex,persistent,fixed,end,4,green red,1,2,0,0,0,0,3,0
+411,green red yellow,yellow,flex,persistent,no_memory,duplicate,4,green red,1,2,0,0,0,0,3,0
+411,green red yellow,yellow,flex,persistent,oracle,stop,5,green red,1,2,0,0,1,0,4,1
+411,green red yellow,yellow,flex,persistent,recheck,stop,5,green red,1,2,0,0,1,0,4,1
+411,green red yellow,yellow,flex,persistent,rules,stop,5,green red,1,2,0,0,1,0,4,1
+411,green red yellow,yellow,flex,persistent,vlm,stop,5,green red,1,2,0,0,1,0,4,1
+411,green red yellow,yellow,flex,reject,fixed,end,4,green red,1,2,0,0,0,0,3,0
+411,green red yellow,yellow,flex,reject,no_memory,duplicate,4,green red,1,2,0,0,0,0,3,0
+411,green red yellow,yellow,flex,reject,oracle,end,5,green red yellow,1,3,1,1,0,0,4,1
+411,green red yellow,yellow,flex,reject,recheck,end,5,green red yellow,1,3,1,1,0,0,4,1
+411,green red yellow,yellow,flex,reject,rules,end,5,green red yellow,1,3,1,1,0,0,4,1
+411,green red yellow,yellow,flex,reject,vlm,end,5,green red yellow,1,3,1,1,0,0,4,1
+411,green red yellow,yellow,strict,busy,fixed,end,4,green red,1,2,0,0,0,0,2,0
+411,green red yellow,yellow,strict,busy,no_memory,duplicate,3,green red,0,2,0,0,0,0,2,0
+411,green red yellow,yellow,strict,busy,oracle,end,6,green red yellow,1,3,1,1,0,0,3,1
+411,green red yellow,yellow,strict,busy,recheck,end,6,green red yellow,1,3,1,1,0,0,3,1
+411,green red yellow,yellow,strict,busy,rules,end,6,green red yellow,1,3,1,1,0,0,3,1
+411,green red yellow,yellow,strict,busy,vlm,end,6,green red yellow,1,3,1,1,0,0,3,1
+411,green red yellow,yellow,strict,clean,fixed,end,4,green red yellow,0,3,1,1,0,0,3,1
+411,green red yellow,yellow,strict,clean,no_memory,duplicate,3,green red,0,2,0,0,0,0,2,0
+411,green red yellow,yellow,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+411,green red yellow,yellow,strict,clean,oracle,end,4,green red yellow,0,3,1,1,0,0,3,1
+411,green red yellow,yellow,strict,clean,recheck,end,4,green red yellow,0,3,1,1,0,0,3,1
+411,green red yellow,yellow,strict,clean,rules,end,4,green red yellow,0,3,1,1,0,0,3,1
+411,green red yellow,yellow,strict,clean,vlm,end,4,green red yellow,0,3,1,1,0,0,3,1
+411,green red yellow,yellow,strict,persistent,fixed,end,4,green red,1,2,0,0,0,0,3,0
+411,green red yellow,yellow,strict,persistent,no_memory,duplicate,3,green red,0,2,0,0,0,0,2,0
+411,green red yellow,yellow,strict,persistent,oracle,stop,5,green red,1,2,0,0,1,0,4,1
+411,green red yellow,yellow,strict,persistent,recheck,stop,5,green red,1,2,0,0,1,0,4,1
+411,green red yellow,yellow,strict,persistent,rules,stop,5,green red,1,2,0,0,1,0,4,1
+411,green red yellow,yellow,strict,persistent,vlm,stop,5,green red,1,2,0,0,1,0,4,1
+411,green red yellow,yellow,strict,reject,fixed,end,4,green red,1,2,0,0,0,0,3,0
+411,green red yellow,yellow,strict,reject,no_memory,duplicate,3,green red,0,2,0,0,0,0,2,0
+411,green red yellow,yellow,strict,reject,oracle,end,5,green red yellow,1,3,1,1,0,0,4,1
+411,green red yellow,yellow,strict,reject,recheck,end,5,green red yellow,1,3,1,1,0,0,4,1
+411,green red yellow,yellow,strict,reject,rules,end,5,green red yellow,1,3,1,1,0,0,4,1
+411,green red yellow,yellow,strict,reject,vlm,end,5,green red yellow,1,3,1,1,0,0,4,1
+415,blue green red,blue,flex,busy,fixed,end,4,green,1,1,0,0,0,0,2,0
+415,blue green red,blue,flex,busy,no_memory,duplicate,4,green blue,1,2,0,0,0,0,2,0
+415,blue green red,blue,flex,busy,oracle,stop,6,green blue,1,2,0,0,1,0,4,1
+415,blue green red,blue,flex,busy,recheck,stop,6,green blue,1,2,0,0,1,0,4,1
+415,blue green red,blue,flex,busy,rules,stop,6,green blue,1,2,0,0,1,0,4,1
+415,blue green red,blue,flex,busy,vlm,stop,6,green blue,1,2,0,0,1,0,4,1
+415,blue green red,blue,flex,clean,fixed,end,4,blue green,0,2,0,0,0,0,3,0
+415,blue green red,blue,flex,clean,no_memory,duplicate,3,blue green,0,2,0,0,0,0,2,0
+415,blue green red,blue,flex,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+415,blue green red,blue,flex,clean,oracle,stop,5,blue green,0,2,0,0,1,0,4,1
+415,blue green red,blue,flex,clean,recheck,stop,5,blue green,0,2,0,0,1,0,4,1
+415,blue green red,blue,flex,clean,rules,stop,5,blue green,0,2,0,0,1,0,4,1
+415,blue green red,blue,flex,clean,vlm,stop,5,blue green,0,2,0,0,1,0,4,1
+415,blue green red,blue,flex,persistent,fixed,end,4,green,1,1,0,0,0,0,3,0
+415,blue green red,blue,flex,persistent,no_memory,exhausted,3,,1,0,0,0,0,0,2,0
+415,blue green red,blue,flex,persistent,oracle,stop,3,,1,0,0,0,1,0,2,1
+415,blue green red,blue,flex,persistent,recheck,stop,3,,1,0,0,0,1,0,2,1
+415,blue green red,blue,flex,persistent,rules,stop,3,,1,0,0,0,1,0,2,1
+415,blue green red,blue,flex,persistent,vlm,stop,3,,1,0,0,0,1,0,2,1
+415,blue green red,blue,flex,reject,fixed,end,4,green,1,1,0,0,0,0,3,0
+415,blue green red,blue,flex,reject,no_memory,duplicate,4,blue green,1,2,0,0,0,0,3,0
+415,blue green red,blue,flex,reject,oracle,stop,6,blue green,1,2,0,0,1,0,5,1
+415,blue green red,blue,flex,reject,recheck,stop,6,blue green,1,2,0,0,1,0,5,1
+415,blue green red,blue,flex,reject,rules,stop,6,blue green,1,2,0,0,1,0,5,1
+415,blue green red,blue,flex,reject,vlm,stop,6,blue green,1,2,0,0,1,0,5,1
+415,blue green red,blue,strict,busy,fixed,end,4,green,1,1,0,0,0,0,2,0
+415,blue green red,blue,strict,busy,no_memory,end,5,blue green,1,2,0,0,0,0,2,0
+415,blue green red,blue,strict,busy,oracle,stop,7,blue green,1,2,0,0,1,0,4,1
+415,blue green red,blue,strict,busy,recheck,stop,7,blue green,1,2,0,0,1,0,4,1
+415,blue green red,blue,strict,busy,rules,stop,7,blue green,1,2,0,0,1,0,4,1
+415,blue green red,blue,strict,busy,vlm,stop,7,blue green,1,2,0,0,1,0,4,1
+415,blue green red,blue,strict,clean,fixed,end,4,blue green,0,2,0,0,0,0,3,0
+415,blue green red,blue,strict,clean,no_memory,end,3,blue green,0,2,0,0,0,0,2,0
+415,blue green red,blue,strict,clean,no_reaction,stop,3,,0,0,0,0,1,0,2,1
+415,blue green red,blue,strict,clean,oracle,stop,5,blue green,0,2,0,0,1,0,4,1
+415,blue green red,blue,strict,clean,recheck,stop,5,blue green,0,2,0,0,1,0,4,1
+415,blue green red,blue,strict,clean,rules,stop,5,blue green,0,2,0,0,1,0,4,1
+415,blue green red,blue,strict,clean,vlm,stop,5,blue green,0,2,0,0,1,0,4,1
+415,blue green red,blue,strict,persistent,fixed,end,4,green,1,1,0,0,0,0,3,0
+415,blue green red,blue,strict,persistent,no_memory,exhausted,3,,1,0,0,0,0,0,2,0
+415,blue green red,blue,strict,persistent,oracle,stop,3,,1,0,0,0,1,0,2,1
+415,blue green red,blue,strict,persistent,recheck,stop,3,,1,0,0,0,1,0,2,1
+415,blue green red,blue,strict,persistent,rules,stop,3,,1,0,0,0,1,0,2,1
+415,blue green red,blue,strict,persistent,vlm,stop,3,,1,0,0,0,1,0,2,1
+415,blue green red,blue,strict,reject,fixed,end,4,green,1,1,0,0,0,0,3,0
+415,blue green red,blue,strict,reject,no_memory,end,4,blue green,1,2,0,0,0,0,3,0
+415,blue green red,blue,strict,reject,oracle,stop,6,blue green,1,2,0,0,1,0,5,1
+415,blue green red,blue,strict,reject,recheck,stop,6,blue green,1,2,0,0,1,0,5,1
+415,blue green red,blue,strict,reject,rules,stop,6,blue green,1,2,0,0,1,0,5,1
+415,blue green red,blue,strict,reject,vlm,stop,6,blue green,1,2,0,0,1,0,5,1

@@ -16,21 +16,37 @@ from chunk_predict import smooth
 from study import save
 
 
-class Pipeline:
+class Motion:
+    """Local perception and actions, independent of the source of the slot decision."""
+
+    def __init__(self, methods=c.METHODS):
+        self.local = local.load("cuda")
+        self.heads = {k: model(k, weights=True) for k in methods}
+        self.profile = torch.tensor(c.PROFILE, dtype=torch.float32, device="cuda")[None, :, None]
+
+    def actions(self, name, x):
+        if name == "flow2":
+            return self.heads["flow"](x, steps=2)
+        if name == "filtered":
+            return smooth(self.heads["flow"](x))
+        return self.heads[name](x)
+
+
+class Pipeline(Motion):
     def __init__(self):
         self.processor, self.vlm = vlm.load(adapter="bilingual")
         self.vocab = vlm.vocabulary(self.processor, self.vlm)
-        self.local = local.load("cuda")
-        self.heads = {k: model(k, weights=True) for k in c.METHODS}
-        self.profile = torch.tensor(c.PROFILE, dtype=torch.float32, device="cuda")[None, :, None]
+        super().__init__()
 
-    def perceive(self, rgb, text, joint=True):
+    def scores(self, rgb, text, joint=True):
         if joint:
             content = [{"type": "image"}, {"type": "text", "text": text + vlm.QUESTION}]
             prompt = self.processor.apply_chat_template(
                 [{"role": "user", "content": content}], add_generation_prompt=True, tokenize=False
             )
-            batch = self.processor(images=[Image.fromarray(rgb[0])], text=prompt, return_tensors="pt")
+            batch = self.processor(
+                images=[Image.fromarray(rgb[0])], text=prompt, return_tensors="pt"
+            )
             ids, mask = batch.input_ids.cuda(), batch.attention_mask.cuda()
             vision = self.vlm.get_image_features(
                 batch.pixel_values.to("cuda", vlm.TYPE), batch.pixel_attention_mask.cuda()
@@ -39,7 +55,13 @@ class Pipeline:
             ids, mask = vlm.tokens(self.processor, [text])
             vision = vlm.encode(self.processor, self.vlm, rgb)
         h = vlm.forward(self.vlm, vision, ids, mask)
-        index = (h @ self.vocab.T).argmax(-1)
+        return h @ self.vocab.T
+
+    def select(self, rgb, text, joint=True):
+        return self.scores(rgb, text, joint).argmax(-1)
+
+    def perceive(self, rgb, text, joint=True):
+        index = self.select(rgb, text, joint)
         patches = local.crops(torch.from_numpy(rgb).cuda())
         all_res = self.local.visual(patches.flatten(0, 1))
         res = all_res.index_select(0, index) * self.local.local / c.SCALE
@@ -47,13 +69,6 @@ class Pipeline:
         return torch.cat([one_hot, res], dim=-1), self.profile * self.local.anchors.index_select(
             0, index
         )[:, None]
-
-    def actions(self, name, x):
-        if name == "flow2":
-            return self.heads["flow"](x, steps=2)
-        if name == "filtered":
-            return smooth(self.heads["flow"](x))
-        return self.heads[name](x)
 
     def plan(self, name, rgb, text, joint=True):
         x, base = self.perceive(rgb, text, joint)

@@ -1,0 +1,6 @@
+frame,order,affected,policy,fault,method,step,prior,job,event,memory,expected_memory,plan,expected_plan,action,correct,slot,truth,binding,scenario,outcome,within,feedback,plan_ms
+386,blue green red,red,flex,clean,recheck,0,NNN,,start,NNN,NNN,blue green red end,blue green red end,blue,1,2,2,slot,move,ok,1,ok,264.706959
+386,blue green red,red,flex,clean,recheck,1,NNN,blue,ok,DNN,DNN,green red end,green red end,green,1,3,3,slot,move,ok,1,ok,159.952374
+386,blue green red,red,flex,clean,recheck,2,DNN,green,ok,DDN,DDN,red end,red end,red,1,1,0,slot,move,ok,1,reject,132.90618
+386,blue green red,red,flex,clean,recheck,3,DDN,red,reject,DDF,DDF,red end,red end,red,1,0,0,joint,move,ok,1,ok,133.672242
+386,blue green red,red,flex,clean,recheck,4,DDF,red,ok,DDD,DDD,end,end,end,1,,,,,,,,106.686989

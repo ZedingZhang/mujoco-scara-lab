@@ -1,0 +1,3 @@
+condition,mode,n,correct,seated,within,median_xy_mm,mean_jerk,ticks,p50_ms,p95_ms,misses
+both,dual,64,64,64,62,0.38525,2652.315745,1024,6.406812,8.89237,0
+both,translate,64,64,64,63,0.391371,2652.221429,1024,5.383336,7.966644,0

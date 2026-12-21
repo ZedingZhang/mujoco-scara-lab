@@ -62,7 +62,8 @@ def setup(m, d, spec):
     layout, goals = scene(spec)
     split, g, s, i = spec
     rng = np.random.default_rng([1411, SPLITS.index(split), g, s, i])
-    d.mocap_pos[:, :2] = [p.DROP, p.arm.Y] + goals[:, :2] * 0.001
+    # The first four mocap bodies are sockets. Other bodies can carry moving obstacles.
+    d.mocap_pos[:4, :2] = [p.DROP, p.arm.Y] + goals[:, :2] * 0.001
     for k, (color, yaw) in enumerate(zip(layout, goals[:, 2], strict=True)):
         half = np.deg2rad(yaw) / 2
         d.mocap_quat[k] = [np.cos(half), 0, 0, np.sin(half)]
@@ -75,9 +76,13 @@ def setup(m, d, spec):
 def photo(m, d, v, spec):
     setup(m, d, spec)
     v.update_scene(d, camera="board")
-    rgb = v.render()
+    return sensor(v.render(), spec)
+
+
+def sensor(rgb, spec, frame=0):
     split, g, s, i = spec
-    rng = np.random.default_rng([1412, SPLITS.index(split), g, s, i])
+    seed = [1412, SPLITS.index(split), g, s, i]
+    rng = np.random.default_rng(seed if frame == 0 else [*seed, frame])
     if split == "shift":
         from PIL import Image, ImageFilter
 

@@ -1,0 +1,303 @@
+frame,step,prior,job,event,ref_state,ref_plan,smol_state,smol_plan,astra_state,astra_plan
+0,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+1,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+2,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+3,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+4,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+5,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+6,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+7,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+8,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+9,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+10,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+11,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+12,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+13,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+14,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+15,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+16,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+17,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+18,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+19,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+20,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+21,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+22,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+23,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+24,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+25,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+26,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+27,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+28,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+29,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+30,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+31,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+32,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+33,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+34,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+35,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+36,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+37,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+38,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+39,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+40,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+41,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+42,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+43,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+44,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+45,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+46,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+47,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+48,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+49,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+50,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+51,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+52,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+53,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+54,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+55,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+56,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+57,0,NNN,,start,NNN,green red yellow end,NNN,green red yellow end,NNN,green red yellow end
+58,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+59,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+60,0,NNN,,start,NNN,yellow blue green end,NNN,yellow blue green end,NNN,yellow blue green end
+61,0,NNN,,start,NNN,red yellow blue end,NNN,red yellow blue end,NNN,red yellow blue end
+62,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+63,0,NNN,,start,NNN,blue green red end,NNN,blue green red end,NNN,blue green red end
+0,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+1,1,NNN,red,ok,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+2,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+3,1,NNN,yellow,reject,FNN,yellow blue green end,FNN,yellow blue green end,FNN,yellow blue green end
+4,1,NNN,red,ok,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+5,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+6,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+7,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+8,1,NNN,yellow,ok,DNN,blue green end,DNN,blue green end,DNN,blue green end
+9,1,NNN,yellow,ok,DNN,blue green end,DNN,blue green end,DNN,blue green end
+10,1,NNN,red,ok,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+11,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+12,1,NNN,yellow,reject,FNN,yellow blue green end,FNN,yellow blue green end,FNN,yellow blue green end
+13,1,NNN,red,reject,FNN,red yellow blue end,FNN,red yellow blue end,FNN,red yellow blue end
+14,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+15,1,NNN,red,ok,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+16,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+17,1,NNN,yellow,ok,DNN,blue green end,DNN,blue green end,DNN,blue green end
+18,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+19,1,NNN,red,ok,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+20,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+21,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+22,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+23,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+24,1,NNN,blue,reject,FNN,blue green red end,FNN,blue green red end,FNN,blue green red end
+25,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+26,1,NNN,red,ok,DNN,yellow blue end,NDN,red yellow blue end,DNN,yellow blue end
+27,1,NNN,yellow,ok,DNN,blue green end,DNN,blue green end,DNN,blue green end
+28,1,NNN,yellow,ok,DNN,blue green end,DNN,blue green end,DNN,blue green end
+29,1,NNN,yellow,ok,DNN,blue green end,DNN,blue green end,DNN,blue green end
+30,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+31,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+32,1,NNN,yellow,ok,DNN,blue green end,DNN,blue green end,DNN,blue green end
+33,1,NNN,yellow,ok,DNN,blue green end,DNN,blue green end,DNN,blue green end
+34,1,NNN,yellow,ok,DNN,blue green end,DNN,blue green end,DNN,blue green end
+35,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+36,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+37,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+38,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+39,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+40,1,NNN,red,ok,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+41,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+42,1,NNN,red,ok,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+43,1,NNN,red,ok,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+44,1,NNN,yellow,ok,DNN,blue green end,DNN,blue green end,DNN,blue green end
+45,1,NNN,yellow,ok,DNN,blue green end,DNN,blue green end,DNN,blue green end
+46,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+47,1,NNN,red,ok,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+48,1,NNN,red,ok,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+49,1,NNN,yellow,ok,DNN,blue green end,DNN,blue green end,DNN,blue green end
+50,1,NNN,green,reject,FNN,green red yellow end,NFN,green red yellow end,FNN,green red yellow end
+51,1,NNN,yellow,ok,DNN,blue green end,DNN,blue green end,DNN,blue green end
+52,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+53,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+54,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+55,1,NNN,red,ok,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+56,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+57,1,NNN,green,ok,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+58,1,NNN,red,ok,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+59,1,NNN,red,ok,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+60,1,NNN,yellow,ok,DNN,blue green end,DNN,blue green end,DNN,blue green end
+61,1,NNN,red,ok,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+62,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+63,1,NNN,blue,ok,DNN,green red end,DNN,green red end,DNN,green red end
+0,2,DNN,green,reject,DFN,green red end,DFN,green red end,DFN,green red end
+1,2,DNN,yellow,ok,DDN,blue end,DDN,blue end,DDN,blue end
+2,2,DNN,green,busy,DBN,red green end,DBN,red green end,DBN,red green end
+3,2,FNN,yellow,reject,XNN,stop,XNN,stop,XNN,stop
+4,2,DNN,yellow,busy,DBN,blue yellow end,DBN,blue yellow end,DBN,blue yellow end
+5,2,DNN,red,busy,DBN,yellow red end,DBN,yellow red end,DBN,yellow red end
+6,2,DNN,red,ok,DDN,yellow end,DDN,yellow end,DDN,yellow end
+7,2,DNN,red,busy,DBN,wait red yellow end,DBN,wait red yellow end,DBN,wait red yellow end
+8,2,DNN,blue,busy,DBN,green blue end,DBN,green blue end,DBN,green blue end
+9,2,DNN,blue,ok,DDN,green end,DDN,green end,DDN,green end
+10,2,DNN,yellow,ok,DDN,blue end,DDN,blue end,DDN,blue end
+11,2,DNN,green,busy,DBN,red green end,DBN,red green end,DBN,red green end
+12,2,FNN,yellow,reject,XNN,stop,XNN,stop,XNN,stop
+13,2,FNN,red,reject,XNN,stop,XNN,stop,XNN,stop
+14,2,DNN,red,reject,DFN,red yellow end,DFN,red yellow end,DFN,red yellow end
+15,2,DNN,yellow,ok,DDN,blue end,DDN,blue end,DDN,blue end
+16,2,DNN,green,reject,DFN,green red end,DFN,green red end,DFN,green red end
+17,2,DNN,blue,busy,DBN,wait blue green end,DBN,wait blue green end,DBN,wait blue green end
+18,2,DNN,green,busy,DBN,red green end,DBN,red green end,DBN,red green end
+19,2,DNN,yellow,ok,DDN,blue end,DDN,blue end,DDN,blue end
+20,2,DNN,green,ok,DDN,red end,DDN,red end,DDN,red end
+21,2,DNN,red,busy,DBN,yellow red end,DBN,yellow red end,DBN,yellow red end
+22,2,DNN,red,ok,DDN,yellow end,DDN,yellow end,DDN,yellow end
+23,2,DNN,green,ok,DDN,red end,DDN,red end,DDN,red end
+24,2,FNN,blue,reject,XNN,stop,XNN,stop,XNN,stop
+25,2,DNN,green,busy,DBN,red green end,DBN,red green end,DBN,red green end
+26,2,DNN,yellow,busy,DBN,blue yellow end,DBN,blue yellow end,DBN,blue yellow end
+27,2,DNN,blue,ok,DDN,green end,DDN,green end,DDN,green end
+28,2,DNN,blue,ok,DDN,green end,DDN,green end,DDN,green end
+29,2,DNN,blue,ok,DDN,green end,DDN,green end,DDN,green end
+30,2,DNN,green,ok,DDN,red end,DDN,red end,DDN,red end
+31,2,DNN,red,ok,DDN,yellow end,DDN,yellow end,DDN,yellow end
+32,2,DNN,blue,ok,DDN,green end,DDN,green end,DDN,green end
+33,2,DNN,blue,busy,DBN,green blue end,DBN,green blue end,DBN,green blue end
+34,2,DNN,blue,ok,DDN,green end,DDN,green end,DDN,green end
+35,2,DNN,red,busy,DBN,yellow red end,DBN,yellow red end,DBN,yellow red end
+36,2,DNN,red,busy,DBN,yellow red end,DBN,yellow red end,DBN,yellow red end
+37,2,DNN,green,ok,DDN,red end,DDN,red end,DDN,red end
+38,2,DNN,red,busy,DBN,yellow red end,DBN,yellow red end,DBN,yellow red end
+39,2,DNN,green,busy,DBN,red green end,DBN,red green end,DBN,red green end
+40,2,DNN,yellow,reject,DFN,yellow blue end,DFN,yellow blue end,DFN,yellow blue end
+41,2,DNN,green,busy,DBN,red green end,DBN,red green end,DBN,red green end
+42,2,DNN,yellow,reject,DFN,yellow blue end,DFN,yellow blue end,DFN,yellow blue end
+43,2,DNN,yellow,ok,DDN,blue end,DDN,blue end,DDN,blue end
+44,2,DNN,blue,busy,DBN,green blue end,DBN,green blue end,DBN,green blue end
+45,2,DNN,blue,reject,DFN,blue green end,DFN,blue green end,DFN,blue green end
+46,2,DNN,red,ok,DDN,yellow end,DDN,yellow end,DDN,yellow end
+47,2,DNN,yellow,busy,DBN,blue yellow end,DBN,blue yellow end,DBN,blue yellow end
+48,2,DNN,yellow,busy,DBN,wait yellow blue end,DBN,wait yellow blue end,DBN,wait yellow blue end
+49,2,DNN,blue,busy,DBN,green blue end,DBN,green blue end,DBN,green blue end
+50,2,FNN,green,reject,XNN,stop,NNX,green red yellow end,XNN,stop
+51,2,DNN,blue,busy,DBN,green blue end,DBN,green blue end,DBN,green blue end
+52,2,DNN,green,ok,DDN,red end,DDN,red end,DDN,red end
+53,2,DNN,red,ok,DDN,yellow end,DDN,yellow end,DDN,yellow end
+54,2,DNN,red,ok,DDN,yellow end,DDN,yellow end,DDN,yellow end
+55,2,DNN,yellow,busy,DBN,blue yellow end,DBN,blue yellow end,DBN,blue yellow end
+56,2,DNN,red,reject,DFN,red yellow end,DFN,red yellow end,DFN,red yellow end
+57,2,DNN,red,busy,DBN,yellow red end,DBN,yellow red end,DBN,yellow red end
+58,2,DNN,yellow,busy,DBN,blue yellow end,DBN,blue yellow end,DBN,blue yellow end
+59,2,DNN,yellow,busy,DBN,blue yellow end,DBN,blue yellow end,DBN,blue yellow end
+60,2,DNN,blue,reject,DFN,blue green end,DFN,blue green end,DFN,blue green end
+61,2,DNN,yellow,reject,DFN,yellow blue end,DFN,yellow blue end,DFN,yellow blue end
+62,2,DNN,green,busy,DBN,wait green red end,DBN,wait green red end,DBN,wait green red end
+63,2,DNN,green,ok,DDN,red end,DDN,red end,DDN,red end
+0,3,DFN,green,reject,DXN,stop,DXN,stop,DXN,stop
+1,3,DDN,blue,ok,DDD,end,DDD,end,DDD,end
+2,3,DBN,red,ok,DND,green end,DND,green end,DND,green end
+4,3,DBN,blue,ok,DND,yellow end,DND,yellow end,DND,yellow end
+5,3,DBN,yellow,ok,DND,red end,DND,red end,DND,red end
+6,3,DDN,yellow,ok,DDD,end,DDD,end,DDD,end
+7,3,DBN,,wait,DNN,red yellow end,DNN,red yellow end,DNN,red yellow end
+8,3,DBN,green,ok,DND,blue end,DND,blue end,DND,blue end
+9,3,DDN,green,reject,DDF,green end,DDF,green end,DDF,green end
+10,3,DDN,blue,ok,DDD,end,DDD,end,DDD,end
+11,3,DBN,red,ok,DND,green end,DND,green end,DND,green end
+14,3,DFN,red,reject,DXN,stop,DXN,stop,DXN,stop
+15,3,DDN,blue,ok,DDD,end,DDD,end,DDD,end
+16,3,DFN,green,reject,DXN,stop,DXN,stop,DXN,stop
+17,3,DBN,,wait,DNN,blue green end,DNN,blue green end,DNN,blue green end
+18,3,DBN,red,ok,DND,green end,DND,green end,DND,green end
+19,3,DDN,blue,ok,DDD,end,DDD,end,DDD,end
+20,3,DDN,red,ok,DDD,end,DDD,end,DDD,end
+21,3,DBN,yellow,ok,DND,red end,DND,red end,DND,red end
+22,3,DDN,yellow,ok,DDD,end,DDD,end,DDD,end
+23,3,DDN,red,ok,DDD,end,DDD,end,DDD,end
+25,3,DBN,red,reject,DNF,green red end,DNN,green red end,DNF,green red end
+26,3,DBN,blue,ok,DND,yellow end,DND,yellow end,DND,yellow end
+27,3,DDN,green,ok,DDD,end,DDD,end,DDD,end
+28,3,DDN,green,reject,DDF,green end,DDF,green end,DDF,green end
+29,3,DDN,green,ok,DDD,end,DDD,end,DDD,end
+30,3,DDN,red,ok,DDD,end,DDD,end,DDD,end
+31,3,DDN,yellow,ok,DDD,end,DDD,end,DDD,end
+32,3,DDN,green,ok,DDD,end,DDD,end,DDD,end
+33,3,DBN,green,ok,DND,blue end,DND,blue end,DND,blue end
+34,3,DDN,green,reject,DDF,green end,DDF,green end,DDF,green end
+35,3,DBN,yellow,ok,DND,red end,DND,red end,DND,red end
+36,3,DBN,yellow,ok,DND,red end,DND,red end,DND,red end
+37,3,DDN,red,ok,DDD,end,DDD,end,DDD,end
+38,3,DBN,yellow,ok,DND,red end,DND,red end,DND,red end
+39,3,DBN,red,ok,DND,green end,DND,green end,DND,green end
+40,3,DFN,yellow,reject,DXN,stop,DXN,stop,DXN,stop
+41,3,DBN,red,ok,DND,green end,DND,green end,DND,green end
+42,3,DFN,yellow,reject,DXN,stop,DXN,stop,DXN,stop
+43,3,DDN,blue,ok,DDD,end,DDD,end,DDD,end
+44,3,DBN,green,ok,DND,blue end,DND,blue end,DND,blue end
+45,3,DFN,blue,reject,DXN,stop,DXN,stop,DXN,stop
+46,3,DDN,yellow,ok,DDD,end,DDD,end,DDD,end
+47,3,DBN,blue,ok,DND,yellow end,DND,yellow end,DND,yellow end
+48,3,DBN,,wait,DNN,yellow blue end,DNN,yellow blue end,DNN,yellow blue end
+49,3,DBN,green,ok,DND,blue end,DND,blue end,DND,blue end
+51,3,DBN,green,ok,DND,blue end,DND,blue end,DND,blue end
+52,3,DDN,red,ok,DDD,end,DDD,end,DDD,end
+53,3,DDN,yellow,ok,DDD,end,DDD,end,DDD,end
+54,3,DDN,yellow,ok,DDD,end,DDD,end,DDD,end
+55,3,DBN,blue,ok,DND,yellow end,DND,yellow end,DND,yellow end
+56,3,DFN,red,reject,DXN,stop,DXN,stop,DXN,stop
+57,3,DBN,yellow,ok,DND,red end,DND,red end,DND,red end
+58,3,DBN,blue,ok,DND,yellow end,DND,yellow end,DND,yellow end
+59,3,DBN,blue,ok,DND,yellow end,DND,yellow end,DND,yellow end
+60,3,DFN,blue,reject,DXN,stop,DXN,stop,DXN,stop
+61,3,DFN,yellow,reject,DXN,stop,DXN,stop,DXN,stop
+62,3,DBN,,wait,DNN,green red end,DNN,green red end,DNN,green red end
+63,3,DDN,red,ok,DDD,end,DDD,end,DDD,end
+2,4,DND,green,reject,DFD,green end,DDF,red end,DFD,green end
+4,4,DND,yellow,ok,DDD,end,DDD,end,DDD,end
+5,4,DND,red,reject,DFD,red end,DDF,yellow red end,DFD,red end
+7,4,DNN,red,ok,DDN,yellow end,DDN,yellow end,DDN,yellow end
+8,4,DND,blue,ok,DDD,end,DDD,end,DDD,end
+9,4,DDF,green,reject,DDX,stop,DDX,stop,DDX,stop
+11,4,DND,green,ok,DDD,end,DDD,end,DDD,end
+17,4,DNN,blue,ok,DDN,green end,DDN,green end,DDN,green end
+18,4,DND,green,reject,DFD,green end,DDF,red end,DFD,green end
+21,4,DND,red,ok,DDD,end,DDD,end,DDD,end
+25,4,DNF,green,ok,DDF,red end,DDN,red end,DDF,red end
+26,4,DND,yellow,reject,DFD,yellow end,DDF,blue end,DFD,yellow end
+28,4,DDF,green,reject,DDX,stop,DDX,stop,DDX,stop
+33,4,DND,blue,reject,DFD,blue end,DDF,green end,DFD,blue end
+34,4,DDF,green,reject,DDX,stop,DDX,stop,DDX,stop
+35,4,DND,red,reject,DFD,red end,DDF,yellow end,DFD,red end
+36,4,DND,red,reject,DFD,red end,DDF,yellow end,DFD,red end
+38,4,DND,red,reject,DFD,red end,DDF,yellow end,DFD,red end
+39,4,DND,green,reject,DFD,green end,DDF,red end,DFD,green end
+41,4,DND,green,reject,DFD,green end,DDF,red end,DFD,green end
+44,4,DND,blue,reject,DFD,blue end,DDF,green end,DFD,blue end
+47,4,DND,yellow,ok,DDD,end,DDD,end,DDD,end
+48,4,DNN,yellow,ok,DDN,blue end,DDN,blue end,DDN,blue end
+49,4,DND,blue,reject,DFD,blue end,DDF,green end,DFD,blue end
+51,4,DND,blue,reject,DFD,blue end,DDF,green end,DFD,blue end
+55,4,DND,yellow,reject,DFD,yellow end,DDF,blue end,DFD,yellow end
+57,4,DND,red,ok,DDD,end,DDD,end,DDD,end
+58,4,DND,yellow,reject,DFD,yellow end,DDF,blue end,DFD,yellow end
+59,4,DND,yellow,reject,DFD,yellow end,DDF,blue end,DFD,yellow end
+62,4,DNN,green,ok,DDN,red end,DDN,red end,DDN,red end
+2,5,DFD,green,ok,DDD,end,DDD,end,DDD,end
+5,5,DFD,red,ok,DDD,end,DDD,end,DDD,end
+7,5,DDN,yellow,ok,DDD,end,DDD,end,DDD,end
+17,5,DDN,green,ok,DDD,end,DDD,end,DDD,end
+18,5,DFD,green,ok,DDD,end,DDD,end,DDD,end
+25,5,DDF,red,reject,DDX,stop,DDX,stop,DDX,stop
+26,5,DFD,yellow,reject,DXD,stop,DDX,stop,DXD,stop
+33,5,DFD,blue,ok,DDD,end,DDD,end,DDD,end
+35,5,DFD,red,reject,DXD,stop,DDX,stop,DXD,stop
+36,5,DFD,red,reject,DXD,stop,DDX,stop,DXD,stop
+38,5,DFD,red,ok,DDD,end,DDD,end,DDD,end
+39,5,DFD,green,reject,DXD,stop,DDX,stop,DXD,stop
+41,5,DFD,green,reject,DXD,stop,DDX,stop,DXD,stop
+44,5,DFD,blue,ok,DDD,end,DDD,end,DDD,end
+48,5,DDN,blue,ok,DDD,end,DDD,end,DDD,end
+49,5,DFD,blue,reject,DXD,stop,DDX,stop,DXD,stop
+51,5,DFD,blue,reject,DXD,stop,DDX,stop,DXD,stop
+55,5,DFD,yellow,ok,DDD,end,DDD,end,DDD,end
+58,5,DFD,yellow,reject,DXD,stop,DDX,stop,DXD,stop
+59,5,DFD,yellow,ok,DDD,end,DDD,end,DDD,end
+62,5,DDN,red,ok,DDD,end,DDD,end,DDD,end

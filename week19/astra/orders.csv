@@ -1,0 +1,65 @@
+frame,seed,scene,policy,brake,order,completed,status,success,requests,retries,domain,shifts
+0,53163298,persistent,flex,1,blue green red,blue,stop,0,2,2,test,0
+1,32370968,late,flex,1,red yellow blue,red yellow blue,complete,1,0,0,shift,0
+2,25917558,wall,flex,1,blue green red,blue red green,complete,1,1,0,test,1
+3,6183639,wall,strict,1,yellow blue green,,stop,0,0,0,shift,0
+4,5614584,wall,flex,1,red yellow blue,red blue yellow,complete,1,1,0,shift,0
+5,16687213,wall,flex,1,green red yellow,green yellow red,complete,1,1,0,shift,1
+6,12332341,late,flex,1,green red yellow,green red yellow,complete,1,0,0,test,0
+7,65670061,wall,strict,1,green red yellow,green red yellow,complete,1,1,0,test,0
+8,43382687,wall,flex,1,yellow blue green,yellow green blue,complete,1,1,0,test,0
+9,42737415,clear,flex,1,yellow blue green,yellow blue,stop,0,0,0,shift,0
+10,56172636,clear,flex,1,red yellow blue,red yellow blue,complete,1,0,0,test,0
+11,39503230,wall,flex,1,blue green red,blue red green,complete,1,1,0,test,0
+12,22749611,wall,flex,1,yellow blue green,,stop,0,0,0,shift,0
+13,2082240,wall,strict,1,red yellow blue,,stop,0,0,0,shift,0
+14,39080573,persistent,flex,1,green red yellow,green,stop,0,2,2,shift,0
+15,39451292,combined,flex,1,red yellow blue,red yellow blue,complete,1,0,1,test,0
+16,50460258,persistent,flex,1,blue green red,blue,stop,0,2,2,shift,0
+17,44516623,wall,strict,1,yellow blue green,yellow blue green,complete,1,1,0,test,0
+18,7412746,wall,flex,1,blue green red,blue red green,complete,1,1,0,shift,1
+19,21616916,late,flex,1,red yellow blue,red yellow blue,complete,1,0,0,test,0
+20,63394502,combined,flex,1,blue green red,blue green red,complete,1,0,1,test,0
+21,25505833,wall,flex,1,green red yellow,green yellow red,complete,1,1,0,shift,0
+22,10153897,clear,flex,1,green red yellow,green red yellow,complete,1,0,0,test,0
+23,55175978,clear,flex,1,blue green red,blue green red,complete,1,0,0,test,0
+24,8335090,wall,strict,1,blue green red,,stop,0,0,0,shift,0
+25,2643790,wall,flex,1,blue green red,blue green,stop,0,1,0,shift,0
+26,10986408,wall,flex,1,red yellow blue,red blue,stop,0,1,0,shift,2
+27,56715767,combined,flex,1,yellow blue green,yellow blue green,complete,1,0,1,test,0
+28,59480155,combined,flex,1,yellow blue green,yellow blue,stop,0,0,1,shift,0
+29,34955879,clear,flex,1,yellow blue green,yellow blue green,complete,1,0,0,test,0
+30,5795930,clear,flex,1,blue green red,blue green red,complete,1,0,0,shift,0
+31,65819673,late,flex,1,green red yellow,green red yellow,complete,1,0,0,shift,0
+32,39668851,late,flex,1,yellow blue green,yellow blue green,complete,1,0,0,test,0
+33,33812687,wall,flex,1,yellow blue green,yellow green blue,complete,1,1,0,test,1
+34,29349947,late,flex,1,yellow blue green,yellow blue,stop,0,0,0,shift,0
+35,4930333,wall,flex,1,green red yellow,green yellow,stop,0,1,0,shift,2
+36,24095309,wall,flex,1,green red yellow,green yellow,stop,0,1,0,test,2
+37,47576434,combined,flex,1,blue green red,blue green red,complete,1,0,1,shift,0
+38,48152085,wall,flex,1,green red yellow,green yellow red,complete,1,1,0,test,1
+39,26413522,wall,flex,1,blue green red,blue red,stop,0,1,0,shift,2
+40,57105824,persistent,flex,1,red yellow blue,red,stop,0,2,2,test,0
+41,55399654,wall,flex,1,blue green red,blue red,stop,0,1,0,test,2
+42,40859960,persistent,flex,1,red yellow blue,red,stop,0,2,2,shift,0
+43,43080536,clear,flex,1,red yellow blue,red yellow blue,complete,1,0,0,shift,0
+44,29436671,wall,flex,1,yellow blue green,yellow green blue,complete,1,1,0,shift,1
+45,4255467,persistent,flex,1,yellow blue green,yellow,stop,0,2,2,shift,0
+46,36943973,combined,flex,1,green red yellow,green red yellow,complete,1,0,1,shift,0
+47,31891548,wall,flex,1,red yellow blue,red blue yellow,complete,1,1,0,test,0
+48,66571016,wall,strict,1,red yellow blue,red yellow blue,complete,1,1,0,test,0
+49,19853391,wall,flex,1,yellow blue green,yellow green,stop,0,1,0,shift,2
+50,35492913,wall,strict,1,green red yellow,,stop,0,0,0,shift,0
+51,47439555,wall,flex,1,yellow blue green,yellow green,stop,0,1,0,test,2
+52,20007650,late,flex,1,blue green red,blue green red,complete,1,0,0,shift,0
+53,44001397,clear,flex,1,green red yellow,green red yellow,complete,1,0,0,shift,0
+54,48240241,combined,flex,1,green red yellow,green red yellow,complete,1,0,1,test,0
+55,24872848,wall,flex,1,red yellow blue,red blue yellow,complete,1,1,0,test,1
+56,1059461,persistent,flex,1,green red yellow,green,stop,0,2,2,test,0
+57,62776677,wall,flex,1,green red yellow,green yellow red,complete,1,1,0,test,0
+58,64862684,wall,flex,1,red yellow blue,red blue,stop,0,1,0,test,2
+59,32328840,wall,flex,1,red yellow blue,red blue yellow,complete,1,1,0,shift,1
+60,57156539,persistent,flex,1,yellow blue green,yellow,stop,0,2,2,test,0
+61,20701732,combined,flex,1,red yellow blue,red,stop,0,0,1,shift,0
+62,11914126,wall,strict,1,blue green red,blue green red,complete,1,1,0,test,0
+63,36314058,late,flex,1,blue green red,blue green red,complete,1,0,0,test,0

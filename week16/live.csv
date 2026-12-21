@@ -1,0 +1,9 @@
+frame,initial,revised,target,first_choice,choice,vlm_ms,applied_k,max_ready_ms,misses,outcome,within
+352,把零件送到红色位置。,把零件送到绿色位置。,3,0,3,143.955195,8,17.524172,0,ok,1
+360,Move it to the red slot.,Move it to the green slot.,0,1,0,137.595907,8,14.922487,0,ok,0
+369,Move it to the green slot.,Move it to the blue slot.,0,1,0,141.214628,8,14.767031,0,ok,0
+377,把零件送到绿色位置。,把零件送到蓝色位置。,1,2,1,140.65534,8,14.627953,0,ok,1
+386,把零件送到蓝色位置。,把零件送到黄色位置。,1,2,1,140.194162,8,43.099594,0,ok,1
+394,Move it to the blue slot.,Move it to the yellow slot.,2,3,2,140.608448,8,41.713466,0,ok,1
+403,Move it to the yellow slot.,Move it to the red slot.,2,3,2,139.703058,8,42.073296,0,ok,1
+411,把零件送到黄色位置。,把零件送到红色位置。,3,0,3,137.531724,8,41.126652,0,ok,1

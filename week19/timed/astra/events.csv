@@ -1,0 +1,6 @@
+frame,seed,scene,policy,brake,step,job,event,memory,plan,ms,action,skill,transfer,feedback,slot,truth,outcome,within,grip_z_mm,hold_ms,shifted,xy_mm,yaw_deg
+0,3859706,wall,flex,1,0,,start,NNN,blue green red end,6399.922014,blue,向基座侧绕行,arrived,ok,1,1,ok,1,,,0,0.229176,0.053015
+0,3859706,wall,flex,1,1,blue,ok,DNN,green red end,3140.028623,green,向外侧绕行,ask_busy,busy,,,,,,,0,,
+0,3859706,wall,flex,1,2,green,busy,DBN,red green end,3124.354162,red,向基座侧绕行,arrived,ok,3,3,ok,1,82.439389,3125,0,0.159124,0.008312
+0,3859706,wall,flex,1,3,red,ok,DND,green end,4097.372421,green,向外侧绕行,arrived,ok,2,2,ok,1,,,0,0.124402,0.00777
+0,3859706,wall,flex,1,4,green,ok,DDD,end,4704.702868,end,,,,,,,,,,0,,

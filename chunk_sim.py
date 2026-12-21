@@ -18,16 +18,26 @@ def jerk(path):
     return np.sqrt(np.mean(np.sum(j * j, axis=1)))
 
 
-def execute(m, robot, shot, spec, goal, raw, record=None):
+def execute(m, robot, shot, spec, goal, raw, record=None, *, update=None):
+    """Optionally replace each waypoint using the live branch before interpolation."""
     if raw.shape != (c.K, 3) or not np.isfinite(raw).all():
         raise ValueError("Invalid action chunk")
+    if update is not None:
+        raw = raw.copy()
     path = np.clip(raw, LOW, HIGH)
     actual = [shot.qpos[6:8].copy() * 1000]
 
     def transport(a, command):
         assert np.allclose(path[-1], command)
         # First-order hold, 20 simulation ticks per predicted waypoint.
-        for target in path:
+        for k in range(c.K):
+            if update is not None:
+                point = np.asarray(update(a, k))
+                if point.shape != (3,) or not np.isfinite(point).all():
+                    raise ValueError("Invalid waypoint update")
+                raw[k] = point
+                path[k] = np.clip(point, LOW, HIGH)
+            target = path[k]
             for j in range(1, 21):
                 if (j - 1) % a.period == 0:
                     point = a.pose + (target - a.pose) * ((j - 1 + a.period) / 20)

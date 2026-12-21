@@ -1,0 +1,18 @@
+{
+  "seed": 19010,
+  "cases": [
+    {
+      "spec": [
+        "test",
+        5,
+        3,
+        108713527
+      ],
+      "seed": 3859706,
+      "scene": "wall",
+      "policy": "flex",
+      "shifts": 0,
+      "sha256": "404f106e36103cf2349172c508606f4a703593b52f8178a1fa348d2d8e0f1ce2"
+    }
+  ]
+}

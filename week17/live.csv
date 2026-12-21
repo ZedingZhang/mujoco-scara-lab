@@ -1,0 +1,19 @@
+frame,order,affected,policy,fault,method,step,prior,job,event,memory,expected_memory,plan,expected_plan,action,correct,slot,truth,binding,scenario,outcome,within,feedback,plan_ms
+352,red yellow blue,yellow,flex,clean,vlm,0,NNN,,start,NNN,NNN,red yellow blue end,red yellow blue end,red,1,0,0,slot,move,ok,1,ok,263.710134
+352,red yellow blue,yellow,flex,clean,vlm,1,NNN,red,ok,DNN,DNN,yellow blue end,yellow blue end,yellow,1,1,1,slot,move,ok,1,ok,160.764824
+352,red yellow blue,yellow,flex,clean,vlm,2,DNN,yellow,ok,DDN,DDN,blue end,blue end,blue,1,2,2,slot,move,ok,1,ok,133.271381
+352,red yellow blue,yellow,flex,clean,vlm,3,DDN,blue,ok,DDD,DDD,end,end,end,1,,,,,,,,106.977017
+352,red yellow blue,yellow,flex,busy,vlm,0,NNN,,start,NNN,NNN,red yellow blue end,red yellow blue end,red,1,0,0,slot,move,ok,1,ok,186.95679
+352,red yellow blue,yellow,flex,busy,vlm,1,NNN,red,ok,DNN,DNN,yellow blue end,yellow blue end,yellow,1,,,,,,,busy,159.649413
+352,red yellow blue,yellow,flex,busy,vlm,2,DNN,yellow,busy,DBN,DBN,blue yellow end,blue yellow end,blue,1,2,2,slot,move,ok,1,ok,159.002985
+352,red yellow blue,yellow,flex,busy,vlm,3,DBN,blue,ok,DND,DND,yellow end,yellow end,yellow,1,1,1,slot,move,ok,1,ok,132.648367
+352,red yellow blue,yellow,flex,busy,vlm,4,DND,yellow,ok,DDD,DDD,end,end,end,1,,,,,,,,108.04223
+352,red yellow blue,yellow,flex,reject,vlm,0,NNN,,start,NNN,NNN,red yellow blue end,red yellow blue end,red,1,0,0,slot,move,ok,1,ok,185.389268
+352,red yellow blue,yellow,flex,reject,vlm,1,NNN,red,ok,DNN,DNN,yellow blue end,yellow blue end,yellow,1,1,1,slot,late,ok,0,reject,158.993967
+352,red yellow blue,yellow,flex,reject,vlm,2,DNN,yellow,reject,DFN,DFN,yellow blue end,yellow blue end,yellow,1,1,1,slot,move,ok,1,ok,160.966604
+352,red yellow blue,yellow,flex,reject,vlm,3,DFN,yellow,ok,DDN,DDN,blue end,blue end,blue,1,2,2,slot,move,ok,1,ok,132.369153
+352,red yellow blue,yellow,flex,reject,vlm,4,DDN,blue,ok,DDD,DDD,end,end,end,1,,,,,,,,106.761618
+352,red yellow blue,yellow,flex,persistent,vlm,0,NNN,,start,NNN,NNN,red yellow blue end,red yellow blue end,red,1,0,0,slot,move,ok,1,ok,186.014395
+352,red yellow blue,yellow,flex,persistent,vlm,1,NNN,red,ok,DNN,DNN,yellow blue end,yellow blue end,yellow,1,1,1,slot,late,ok,0,reject,160.266385
+352,red yellow blue,yellow,flex,persistent,vlm,2,DNN,yellow,reject,DFN,DFN,yellow blue end,yellow blue end,yellow,1,1,1,slot,late,ok,0,reject,158.845297
+352,red yellow blue,yellow,flex,persistent,vlm,3,DFN,yellow,reject,DXN,DXN,stop,stop,stop,1,,,,,,,,108.085565
